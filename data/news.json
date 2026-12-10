@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-11-25T03:22:32-03:00",
+  "updatedAt": "2026-12-10T12:00:17-03:00",
   "markets": {
-    "asOf": "Fechamento de 24/11 (B3, câmbio e Nova York; IFIX e nível do Nasdaq 100 não confirmados) · cripto em 25/11, 24h",
+    "asOf": "Fechamento de 09/12 · cripto em 10/12 às 09h",
     "items": [
       {
         "id": "ibov",
         "label": "IBOV",
-        "value": "164.090 pts",
-        "change": -0.43
+        "value": "168.112 pts",
+        "change": 0.23
       },
       {
         "id": "ifix",
         "label": "IFIX",
-        "value": null,
-        "change": null
+        "value": "3.544 pts",
+        "change": -0.71
       },
       {
         "id": "cdi-selic",
@@ -24,63 +24,63 @@
       {
         "id": "sp500",
         "label": "S&P 500",
-        "value": "7.201,09 pts",
-        "change": -0.5
+        "value": "7.258,06 pts",
+        "change": 0.01
       },
       {
         "id": "nasdaq100",
         "label": "Nasdaq 100",
-        "value": null,
-        "change": -1.99
+        "value": "26.852,44 pts",
+        "change": 0.6
       },
       {
         "id": "dow",
         "label": "Dow Jones",
-        "value": "50.018,70 pts",
-        "change": 0.85
+        "value": "50.734,94 pts",
+        "change": -0.01
       },
       {
         "id": "usd",
         "label": "Dólar",
-        "value": "R$ 5,91",
-        "change": -0.26
+        "value": "R$ 5,69",
+        "change": -0.66
       },
       {
         "id": "eur",
         "label": "Euro",
-        "value": "R$ 6,47",
-        "change": -0.75
+        "value": "R$ 6,19",
+        "change": -0.54
       },
       {
         "id": "btc",
         "label": "BTC",
-        "value": "US$ 59.096",
-        "change": 2.54
+        "value": "US$ 47.794",
+        "change": -1.26
       },
       {
         "id": "eth",
         "label": "ETH",
-        "value": "US$ 1.656",
-        "change": 2.89
+        "value": "US$ 1.462",
+        "change": 1.63
       },
       {
         "id": "sol",
         "label": "SOL",
-        "value": "US$ 68,63",
-        "change": 4.54
+        "value": "US$ 59,62",
+        "change": -1.08
       }
     ]
   },
   "weather": {
-    "date": "2026-11-25",
-    "condition": "muitas nuvens, com pancadas de chuva e trovoadas ao longo do dia",
-    "min": 20,
-    "max": 30,
-    "rainChance": 90,
-    "rainMm": 24,
-    "uv": 11,
-    "source": "Meteored",
-    "url": "https://www.meteored.com.br/sao-paulo.htm"
+    "date": "2026-12-10",
+    "condition": "sol e nuvens pela manhã, com pancadas de chuva e trovoadas à tarde e à noite",
+    "min": 19,
+    "max": 31,
+    "rainChance": 85,
+    "rainMm": 25.2,
+    "uv": 3,
+    "source": "Climatempo",
+    "url": "https://www.climatempo.com.br/previsao-do-tempo/cidade/558/saopaulo-sp"
   },
   "categories": [
     {
@@ -88,88 +88,88 @@
       "label": "Notícias",
       "items": [
         {
-          "title": "Lula sanciona ajuste fiscal após aprovação no Congresso",
-          "summary": "Lula sancionou na terça (24) o projeto de lei complementar do ajuste fiscal, já aprovado por Câmara e Senado. O texto corta mais 10% em benefícios fiscais, limita o uso de créditos tributários e reduz de 2,5% para 2% o teto de alta real dos gastos em anos de contenção. O governo estima ganho de R$ 45,1 bilhões a R$ 56,1 bilhões no resultado primário de 2027.",
+          "title": "Após adiamento, Senado marca para esta quinta a votação da PEC do ajuste fiscal",
+          "summary": "Sem acordo na quarta-feira, o Senado deixou para esta quinta a votação da PEC do pacote fiscal. O relator Camilo Santana reduziu o corte nas emendas parlamentares de 30% para 10% e retirou o trecho que permitia usar parte do Fundeb em merenda e transporte escolar.",
           "source": "Jovem Pan",
-          "url": "https://jovempan.com.br/politica/lula-sanciona-ajuste-fiscal-apos-aprovacao-no-senado/",
+          "url": "https://jovempan.com.br/politica/apos-alcolumbre-adiar-senado-vota-nesta-manha-pec-do-ajuste-fiscal/",
+          "time": "hoje, 08:39"
+        },
+        {
+          "title": "Câmara aprova projeto do ajuste com taxação de big techs e alívio ao agro",
+          "summary": "Os deputados aprovaram o texto-base por 361 votos a 122, mantendo a contribuição de 5% sobre big techs e a alta da CSLL dos bancos. O relator retirou o aumento de tributação da atividade rural e incluiu IR de 5% sobre rendimentos de LCI, LCA, CRI e CRA a partir de 2027.",
+          "source": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/camara-aprova-projeto-de-lei-do-ajuste-fiscal/",
           "time": "ontem"
         },
         {
-          "title": "Bolsonaro tem pneumonia bilateral e segue na UTI sem previsão de alta",
-          "summary": "Jair Bolsonaro continua na UTI do Hospital DF Star, em Brasília, com pneumonia bilateral. Internado em 20/11 com obstrução intestinal, ele não deve passar por nova cirurgia, pois a equipe médica optou por tratamento clínico.",
+          "title": "Novos relatórios da PF sobre ministros do STF devem ser encaminhados à PGR",
+          "summary": "A Polícia Federal entregou relatórios complementares do caso Banco Master que apontam indícios de crimes envolvendo Alexandre de Moraes, Dias Toffoli e Kassio Nunes Marques, sem especificar quais. Caberá à PGR avaliar se pede a abertura de inquéritos.",
+          "source": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/novos-relatorios-da-pf-sobre-ministros-do-stf-devem-ser-encaminhados-a-pgr/",
+          "time": "hoje, 03:45"
+        },
+        {
+          "title": "Juros: Banco Central mantém taxa Selic em 13,75% ao ano",
+          "summary": "O Copom manteve a Selic pela segunda reunião seguida, após cinco cortes de 0,25 ponto percentual. A decisão veio em meio à discussão do pacote fiscal e a projeções de inflação acima do teto da meta.",
           "source": "Metrópoles",
-          "url": "https://www.metropoles.com/brasil/bolsonaro-tem-pneumonia-bilateral-e-segue-sem-previsao-de-alta-da-uti",
-          "time": "23/11"
-        },
-        {
-          "title": "Portaria inicia transição do fim da escala 6x1 para a 5x2",
-          "summary": "Uma portaria publicada em edição especial do Diário Oficial dá início à transição para a escala 5x2, decorrente da PEC aprovada em outubro. A partir de 16/12/2026 o limite será de 42 horas semanais, chegando a 40 horas em 16/12/2027, sem redução salarial.",
-          "source": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/economia/seu-bolso/empreendedorismo-e-trabalho/novas-regras-veja-como-serao-as-folgas-com-o-fim-da-escala-6x1/",
+          "url": "https://www.metropoles.com/brasil/juros-copom-mantem-selic-em-1375-ao-ano",
           "time": "ontem"
         },
         {
-          "title": "MP pede intervenção judicial no Corinthians e afastamento de presidente e vice",
-          "summary": "O Ministério Público de São Paulo pediu à Justiça a intervenção no clube, o afastamento de Osmar Stabile e Armando Mendonça e uma comissão de três profissionais para administrá-lo por três meses. A ação não pede o adiamento da eleição de sábado (28), e a decisão agora cabe a um juiz. O clube tem dívida de R$ 2,8 bilhões e está na zona de rebaixamento do Brasileirão.",
-          "source": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/ministerio-publico-pede-intervencao-judicial-no-corinthians/",
+          "title": "Fed eleva juros em meio à pressão de Trump para cortar taxas",
+          "summary": "O banco central dos EUA subiu a taxa em 0,25 ponto, para a faixa de 4% a 4,25% ao ano, como o mercado esperava. A alta ocorreu apesar da pressão de Donald Trump por cortes e reflete a preocupação com a inflação persistente.",
+          "source": "InfoMoney",
+          "url": "https://www.infomoney.com.br/economia/federal-reserve-decisao-juros-eua-dezembro-2026/",
           "time": "ontem"
         },
         {
-          "title": "PF faz três operações contra grupo que teria movimentado R$ 4,3 bi com bets e golpes",
-          "summary": "A Polícia Federal cumpre 72 mandados de busca e de prisão temporária em vários estados, com 130 policiais envolvidos. Os suspeitos teriam usado empresas de fachada e criptoativos para ocultar recursos de fraudes em apostas digitais e golpes virtuais.",
-          "source": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/brasil/pf-mira-grupo-que-movimentou-r-4-3-bi-com-bets-e-fraudes",
-          "time": "ontem"
-        },
-        {
-          "title": "PCC avança sobre mercado imobiliário, energia e clínicas em SP, aponta estudo",
-          "summary": "Relatório da Abin com o Fórum Brasileiro de Segurança Pública diz que a facção ampliou a atuação em São Paulo para imóveis, energia, transporte público, clínicas e extração de madeira, em busca de ocultar lucros. O tráfico de drogas segue como principal fonte de receita, e o estado concentra 40% dos roubos de carga do país.",
-          "source": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/blogs/adriana-de-luca/nacional/sudeste/sp/pcc-avanca-sobre-mercado-imobiliario-energia-e-clinicas-em-sp-diz-estudo/",
-          "time": "ontem"
-        },
-        {
-          "title": "Duas meninas de 8 anos são esfaqueadas em escola de Itaguaí (RJ)",
-          "summary": "O ataque ocorreu na manhã de terça (24) na Escola Municipal das Acácias, e o autor é um adolescente de 14 anos. As duas crianças foram socorridas e já estão com os familiares; o jovem foi apreendido e encaminhado para avaliação psiquiátrica. As causas ainda não foram divulgadas.",
-          "source": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/brasil/duas-criancas-sao-esfaqueadas-em-escola-no-rio",
-          "time": "ontem"
-        },
-        {
-          "title": "Governo eleva projeção de inflação de 2026 de 4,9% para 5,3%",
-          "summary": "A Secretaria de Política Econômica do Ministério da Fazenda também subiu a estimativa para 2027, de 3,8% para 4,5%, citando IPCA acima do previsto e piora nas expectativas. As projeções de crescimento do PIB caíram para 1,9% em 2026 e 1,8% em 2027.",
+          "title": "Lula será diplomado no TSE nesta quinta para mandato que começa em 2027",
+          "summary": "A cerimônia está marcada para as 17h, em Brasília, e também diplomará o vice Geraldo Alckmin. O ato encerra o processo eleitoral de 2026 e habilita os eleitos para a posse em 5 de janeiro.",
           "source": "Metrópoles",
-          "url": "https://www.metropoles.com/brasil/governo-eleva-projecao-de-inflacao-para-o-fim-de-2026-de-49-para-53",
-          "time": "23/11"
+          "url": "https://www.metropoles.com/brasil/lula-sera-diplomado-no-tse-nesta-quinta-para-mandato-que-comeca-em-2027",
+          "time": "hoje, 04:30"
         },
         {
-          "title": "Dois homens são presos após invadir casa de campo do príncipe William e Kate",
-          "summary": "A polícia de Norfolk, na Inglaterra, deteve os suspeitos de roubo e invasão da Anmer Hall, propriedade desocupada na fazenda real de Sandringham. O alerta partiu de uma denúncia de atividade suspeita na noite de segunda (23). Um porta-voz disse que o casal não comenta questões de segurança.",
-          "source": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/mundo/dois-homens-invadem-casa-de-campo-de-principe-william",
-          "time": "ontem"
+          "title": "Parlamento de Israel tem votação prevista para decidir futuro de Netanyahu",
+          "summary": "O Knesset deve votar nesta quinta se Gadi Eisenkot substituirá Benjamin Netanyahu como primeiro-ministro. Eisenkot fechou acordo com o partido ultraortodoxo UTJ, mas possíveis dissidências ainda deixavam o resultado em aberto.",
+          "source": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/parlamento-de-israel-realiza-votacao-que-vai-decidir-futuro-de-netanyahu/",
+          "time": "hoje, 02:07"
         },
         {
-          "title": "Justiça da Itália adia para fevereiro de 2027 julgamento sobre extradição de Zambelli",
-          "summary": "A audiência no Tribunal de Apelação, antes marcada para 24/11, foi remarcada para 2/2/2027. O pedido vem da condenação no STF por perseguir um jornalista armada em 2022, e a defesa cita fibromialgia e episódios de desmaio. Em maio, a Itália já havia negado outro pedido, ligado à condenação por invadir o sistema do CNJ.",
+          "title": "Governo prorroga isenção de tributos federais sobre a gasolina até o fim do ano",
+          "summary": "Decreto publicado no Diário Oficial mantém até 31 de dezembro a suspensão de PIS/Cofins e Cide sobre a gasolina, equivalente a R$ 0,89 por litro. Os benefícios ao etanol hidratado também foram estendidos.",
           "source": "Jovem Pan",
-          "url": "https://jovempan.com.br/politica/justica-da-italia-adia-julgamento-sobre-extradicao-de-zambelli-para-fevereiro-de-2027/",
-          "time": "ontem"
+          "url": "https://jovempan.com.br/economia/macroeconomia/governo-prorroga-isencao-de-tributos-federais-sobre-a-gasolina-ate-o-fim-do-ano/",
+          "time": "hoje, 08:53"
         },
         {
-          "title": "Fachin libera auxílio emergencial a famílias de Brumadinho suspenso pelo STJ",
-          "summary": "O presidente do STF derrubou a decisão do STJ que havia travado o novo repasse, contestado pela Vale. O pedido de suspensão partiu do município, que argumenta que os danos persistem sete anos após o rompimento da barragem, que matou 272 pessoas.",
+          "title": "Chuva forte e ventania persistem no Sul e no Sudeste nesta quinta (10)",
+          "summary": "Mesmo com o ciclone extratropical se afastando para o oceano, há previsão de temporais e rajadas de até 100 km/h nas serras do Sul. Na Grande São Paulo, existe risco de alagamentos e enxurradas.",
+          "source": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/brasil/chuva-forte-e-ventania-persistem-no-sul-e-no-sudeste-nesta-quinta-10",
+          "time": "hoje, 06:54"
+        },
+        {
+          "title": "Homem com explosivos no carro é morto pela PM na Rodovia Fernão Dias, em SP",
+          "summary": "Um suspeito morreu após troca de tiros com a PM durante uma abordagem na madrugada, na zona norte da capital. No carro havia explosivos, drogas e placas de colete balístico; outros dois suspeitos fugiram.",
           "source": "Jovem Pan",
-          "url": "https://jovempan.com.br/brasil/fachin-suspendeu-decisao-do-stj-que-impedia-repassar-auxilio-emergencial-as-familias-de-brumadinho/",
+          "url": "https://jovempan.com.br/brasil/homem-com-explosivos-no-carro-e-morto-pela-pm-na-rodovia-fernao-dias-em-sp/",
+          "time": "hoje, 08:49"
+        },
+        {
+          "title": "Governo fecha acordo com europeus para viabilizar trem-bala entre Rio e SP",
+          "summary": "O governo assinou um acordo de cooperação para avançar nos estudos e buscar financiamento para a ligação de cerca de 417 km entre as duas capitais. Empresas e instituições de países europeus demonstraram interesse no projeto.",
+          "source": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/politica/governo-fecha-acordo-com-europeus-para-viabilizar-trem-bala-entre-rio-e-sp",
           "time": "ontem"
         },
         {
-          "title": "Irã aplica 74 chibatadas em cantora e banda após clipe sem véu",
-          "summary": "Parastoo Ahmadi e três integrantes da banda foram açoitados por um videoclipe em que ela não usava véu. Condenados em junho por ofensa ao pudor público, eles também ficam proibidos de atuar em produções audiovisuais e de deixar o país por dois anos.",
+          "title": "Por 17 votos a 7, deputados aprovam projeto que autoriza GDF a vender o BRB",
+          "summary": "A Câmara Legislativa do DF aprovou em primeiro turno a venda das ações do governo no Banco de Brasília, com preferência pela federalização, mas permitindo a privatização. Ainda faltam o segundo turno e a análise das emendas.",
           "source": "Metrópoles",
-          "url": "https://www.metropoles.com/mundo/ira-acoita-cantora-e-banda-com-74-chicotadas-apos-clipe-sem-veu",
-          "time": "23/11"
+          "url": "https://www.metropoles.com/colunas/grande-angular/cldf-aprova-venda-brb",
+          "time": "ontem"
         }
       ]
     },
@@ -178,108 +178,108 @@
       "label": "Política",
       "items": [
         {
-          "title": "Renan Santos fala sobre mudança de direção tomada para crescer no debate público",
-          "summary": "No vídeo do canal Missão Avança, Renan Santos comenta a mudança de direção adotada para ampliar a presença no debate público, em corte de um pronunciamento feito na segunda (23). O resumo se baseia apenas no título do vídeo.",
-          "source": "Missão Avança",
-          "url": "https://www.youtube.com/watch?v=QibiustSejc",
-          "time": "23/11"
-        },
-        {
-          "title": "Lula abre as pernas pra Faria Lima!? | ANArquia | Ana Hering",
-          "summary": "No programa ANArquia, apresentado por Ana Hering, o vídeo questiona a relação do governo Lula com o mercado financeiro da Faria Lima. O resumo se baseia no título e no nome do programa.",
+          "title": "REDUÇÃO DA MAIORIDADE PENAL APROVADA! | ANArquia | Ana Hering e David Pirajá | 09/12/2026",
+          "summary": "No programa ANArquia, Ana Hering e David Pirajá comentam a redução da maioridade penal. O título do vídeo anuncia a proposta como aprovada.",
           "source": "MBL TV",
-          "url": "https://www.youtube.com/watch?v=sh7HmKsCSdo",
-          "time": "hoje, 10:17"
+          "url": "https://www.youtube.com/watch?v=2lsnt12X410",
+          "time": "ontem"
         },
         {
-          "title": "Bomba! Dólar pode chegar a R$ 8, diz gestora",
-          "summary": "O vídeo do canal MBL Livre repercute a avaliação de uma gestora de que o dólar pode chegar a R$ 8. O resumo se baseia apenas no título.",
+          "title": "LULA VAI DAR GOLPE FINAL NA DIREITA | ANÁLISES RENAIS | 08/12/2026",
+          "summary": "No quadro Análises Renais, Renan Santos discute os próximos passos de Lula em relação à direita. Segundo o título, o presidente prepara um \"golpe final\" contra esse campo político.",
+          "source": "Renan Santos",
+          "url": "https://www.youtube.com/watch?v=m56zKd_5HrQ",
+          "time": "08/12"
+        },
+        {
+          "title": "VOCÊ VAI PAGAR PENSÃO PRA POLÍTICOS NÃO ELEITOS",
+          "summary": "O vídeo do MBL trata do pagamento de pensão a políticos que não se elegeram. Para o canal, a conta ficará com o contribuinte.",
           "source": "MBL - Movimento Brasil Livre",
-          "url": "https://www.youtube.com/watch?v=mEo7L5gLtmI",
-          "time": "hoje, 11:22"
+          "url": "https://www.youtube.com/watch?v=njfBe2sZXGs",
+          "time": "ontem"
         },
         {
-          "title": "Plantão Arthur do Val - o fim da crise no Brasil",
-          "summary": "Em mais uma edição do Plantão Arthur do Val, o apresentador comenta, segundo o título, o desfecho da crise no Brasil. O resumo se baseia apenas no título do vídeo.",
-          "source": "Arthur do Val - MamãeFalei",
-          "url": "https://www.youtube.com/watch?v=1DB2LwpoliY",
-          "time": "hoje, 11:38"
-        },
-        {
-          "title": "Arthur do Val reage aos patriotas \"orando\" por Bolsonaro",
-          "summary": "No corte do canal Missão Brasil, Arthur do Val reage a apoiadores de Jair Bolsonaro que fazem orações pelo ex-presidente, internado em Brasília. As opiniões expressas são de Arthur do Val.",
-          "source": "Missão Brasil",
-          "url": "https://www.youtube.com/watch?v=u27FnCX5LZE",
-          "time": "hoje, 07:00"
-        },
-        {
-          "title": "Caso Banco do Brasil pode virar impeachment?",
-          "summary": "O vídeo do canal MBL Livre levanta a hipótese de que o caso envolvendo o Banco do Brasil possa levar a um pedido de impeachment. O resumo se baseia apenas no título.",
-          "source": "MBL - Movimento Brasil Livre",
-          "url": "https://www.youtube.com/watch?v=LE7eTwFGRNU",
-          "time": "23/11"
-        },
-        {
-          "title": "Quadro de R$ 11,4 mil pro Alcolumbre (você pagou)",
-          "summary": "No vídeo, Arthur do Val critica, a partir do título, a compra de um quadro de R$ 11,4 mil para o presidente do Senado, Davi Alcolumbre, paga com dinheiro público. A crítica é do apresentador.",
-          "source": "Arthur do Val - MamãeFalei",
-          "url": "https://www.youtube.com/watch?v=wJLLKpNRoGE",
-          "time": "23/11"
-        },
-        {
-          "title": "No final Alexandre de Moraes estava certo?",
-          "summary": "No canal de Kim Kataguiri, o deputado questiona, a partir do título, se o ministro Alexandre de Moraes acabou tendo razão em algum episódio recente. O resumo se baseia apenas no título.",
+          "title": "MAIS IMPOSTO! MAIS UMA TAXA DAS BLUSINHAS!",
+          "summary": "No vídeo, Kim Kataguiri critica o que chama de mais um imposto, comparando-o à \"taxa das blusinhas\".",
           "source": "Kim Kataguiri",
-          "url": "https://www.youtube.com/watch?v=F_NMX2Ph3RI",
-          "time": "23/11"
+          "url": "https://www.youtube.com/watch?v=Nt6NdK3AvaA",
+          "time": "08/12"
         },
         {
-          "title": "Renan Santos manda recado importante para a militância",
-          "summary": "O corte do canal Missão Brasil traz um recado de Renan Santos dirigido à militância do Missão/MBL, segundo o título. O resumo se baseia apenas no título do vídeo.",
+          "title": "PSOL PERDE SUA BANCADA PARA O PT | MBL News | 09/12/26",
+          "summary": "A edição do MBL News aborda a perda de parlamentares do PSOL para o PT.",
+          "source": "MBL TV",
+          "url": "https://www.youtube.com/watch?v=9gqYl-D4ox4",
+          "time": "ontem"
+        },
+        {
+          "title": "NIKOLAS FORA DO PL? O LULA É UM CLONE?",
+          "summary": "O vídeo do MBL discute a possibilidade de Nikolas Ferreira deixar o PL. Também comenta a história de que Lula seria um clone.",
+          "source": "MBL - Movimento Brasil Livre",
+          "url": "https://www.youtube.com/watch?v=3JavLZcVm8w",
+          "time": "ontem"
+        },
+        {
+          "title": "PAULO BILYNSKYJ ATACA NOVAMENTE",
+          "summary": "No vídeo, Arthur do Val trata de um novo ataque atribuído, no título, a Paulo Bilynskyj.",
+          "source": "Arthur do Val - MamãeFalei",
+          "url": "https://www.youtube.com/watch?v=HBu4G6n3JVA",
+          "time": "ontem"
+        },
+        {
+          "title": "RENAN SANTOS MANDA RECADO PARA TARCÍSIO DE FREITAS",
+          "summary": "O corte mostra um recado de Renan Santos dirigido a Tarcísio de Freitas.",
           "source": "Missão Brasil",
-          "url": "https://www.youtube.com/watch?v=h5aq__gT1Uo",
-          "time": "23/11"
+          "url": "https://www.youtube.com/watch?v=x0gGpF2xvyA",
+          "time": "08/12"
         },
         {
-          "title": "Lula avalia indicar uma mulher para o STF",
-          "summary": "Entre as cotadas estão as ministras do STJ Regina Helena Costa e Daniela Teixeira e a ministra do TSE Estela Aranha. Lula ainda prefere Jorge Messias, rejeitado pelo Senado em abril, que só poderia ser reenviado em fevereiro de 2027. A indicação pode ser feita antes do fim do ano, porque o próximo Senado tende a ser mais conservador.",
+          "title": "CLEITINHO SOLTA O VERBO E DETONA CANCELADORES BOLSONARISTAS!",
+          "summary": "O corte mostra Cleitinho criticando bolsonaristas que, segundo o título, tentam cancelá-lo.",
+          "source": "Missão Avança",
+          "url": "https://www.youtube.com/watch?v=dh1dfklVbb0",
+          "time": "08/12"
+        },
+        {
+          "title": "Lula convida Freixo para Direitos Humanos; Benedita comandará novo Ministério da Pessoa Idosa",
+          "summary": "Segundo a Jovem Pan, Lula convidou Marcelo Freixo para os Direitos Humanos no próximo mandato. Benedita da Silva foi escolhida para a pasta da Pessoa Idosa, que será criada a partir de 2027.",
           "source": "Jovem Pan",
-          "url": "https://jovempan.com.br/politica/lula-avalia-possibilidade-de-indicar-mulher-para-o-stf/",
+          "url": "https://jovempan.com.br/politica/lula-convida-freixo-para-direitos-humanos-e-escolhe-benedita-para-novo-ministerio-da-pessoa-idosa/",
+          "time": "hoje, 09:14"
+        },
+        {
+          "title": "Flávio Bolsonaro informa endereço nos EUA a Moraes e busca acordo com a PGR",
+          "summary": "A defesa do senador indicou um escritório de advocacia em Miami para notificação e disse ter procurado a PGR para conhecer os termos de um acordo de não persecução penal. O processo trata de suposta calúnia contra Lula.",
+          "source": "Jovem Pan",
+          "url": "https://jovempan.com.br/colunistas/bruno-pinheiro/flavio-bolsonaro-informa-endereco-nos-eua-a-moraes-e-busca-acordo-com-a-pgr/",
           "time": "ontem"
         },
         {
-          "title": "Alckmin sinaliza a aliados preferência pelo Ministério da Fazenda",
-          "summary": "O vice-presidente diz que a decisão cabe a Lula, com quem ainda não tratou do assunto. O atual ministro, Dario Durigan, quer continuar no cargo, e Lula pretende anunciar a nova equipe até 5 de dezembro.",
+          "title": "Comissão Mista aprova texto-base da Lei de Diretrizes Orçamentárias de 2027",
+          "summary": "O texto fixa meta de superávit primário de R$ 73,22 bilhões em 2027 e mantém as emendas individuais e de bancada sujeitas a bloqueio. Os destaques ainda precisam ser analisados antes da votação pelo Congresso.",
+          "source": "InfoMoney",
+          "url": "https://www.infomoney.com.br/politica/comissao-mista-aprova-texto-base-da-lei-de-diretrizes-orcamentarias-de-2027/",
+          "time": "ontem"
+        },
+        {
+          "title": "Putin diz que tropas da Ucrânia estão recuando no front da guerra",
+          "summary": "Na coletiva anual, o presidente russo afirmou que suas forças avançam e condicionou o fim da guerra à tomada de áreas como Donetsk. Ele também ameaçou responder a ataques ucranianos contra embarcações russas.",
           "source": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/blogs/taina-falcao/politica/alckmin-sinaliza-preferencia-por-ministerio-da-fazenda-e-aguarda-lula/",
-          "time": "ontem"
+          "url": "https://www.cnnbrasil.com.br/internacional/putin-diz-que-tropas-da-ucrania-estao-recuando-no-front-da-guerra/",
+          "time": "hoje, 10:05"
         },
         {
-          "title": "Caso Master: Novo pede ao STF afastamento do diretor-geral da PF",
-          "summary": "O partido pede o afastamento temporário de Andrei Rodrigues e do diretor de inteligência Dennis Cali, acusando-os de tentar influenciar as investigações do Banco Master. A legenda também quer manter dois delegados à frente da Operação Compliance Zero.",
-          "source": "Metrópoles",
-          "url": "https://www.metropoles.com/colunas/manoela-alcantara/master-novo-pede-ao-stf-afastamento-de-andrei-rodrigues-da-pf",
-          "time": "23/11"
+          "title": "Parlamento da Coreia do Sul aprova impeachment do presidente da Suprema Corte",
+          "summary": "Com 169 votos entre 180 votantes, os parlamentares aprovaram o afastamento de Jo Hee-de, em decisão inédita na história moderna do país. A oposição boicotou a votação, e o Tribunal Constitucional terá até 180 dias para decidir sobre a remoção.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice",
+          "time": "hoje"
         },
         {
-          "title": "Sarkozy e Carla Bruni serão julgados por conspiração criminosa e suborno de testemunha",
-          "summary": "O novo caso envolve o empresário Ziad Takieddine, que se retratou sobre o financiamento líbio da campanha de 2007. Investigadores afirmam que Sarkozy orquestrou a retratação de 2020, e Bruni é acusada de cumplicidade. Ele deve comparecer ao tribunal na próxima segunda.",
-          "source": "Jovem Pan",
-          "url": "https://jovempan.com.br/mundo/sarkozy-e-esposa-serao-julgados-por-conspiracao-criminosa-e-suborno/",
-          "time": "ontem"
-        },
-        {
-          "title": "Sánchez propõe imposto sobre fortunas acima de 100 milhões de euros na Espanha",
-          "summary": "A proposta do premiê, feita seis dias antes da eleição geral de 29/11, financiaria benefícios familiares, moradia e serviços públicos. As pesquisas mostram o conservador Partido Popular na frente, com o Vox possivelmente decisivo para formar maioria.",
-          "source": "Metrópoles",
-          "url": "https://www.metropoles.com/mundo/sanchez-propoe-imposto-sobre-fortunas-acima-de-r-654-milhoes-na-espanha",
-          "time": "23/11"
-        },
-        {
-          "title": "Carro-bomba fere 23 pessoas diante de prédio do governo em Villavicencio, na Colômbia",
-          "summary": "A explosão ocorreu na noite de segunda (23), sem mortes registradas. Os relatos iniciais apontam dissidentes das Farc, e o ataque coincide com os dez anos do acordo de paz com a antiga guerrilha.",
-          "source": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/mundo/explosao-de-carro-bomba-fere-23-pessoas-na-colombia",
+          "title": "Presidente da Colômbia diz que foi alvo de ataque de drone que matou mulher",
+          "summary": "Abelardo de la Espriella afirmou que o ataque na cidade de Pasto mirava sua segurança e as aeronaves usadas em seus deslocamentos. Uma mulher morreu e outra pessoa ficou em estado crítico.",
+          "source": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/presidente-da-colombia-diz-que-foi-alvo-de-ataque-de-drone-letal/",
           "time": "ontem"
         }
       ]
@@ -289,46 +289,46 @@
       "label": "Economia",
       "items": [
         {
-          "title": "EUA preparam aumento de tarifas sobre produtos da China, da UE e de outras economias",
-          "summary": "Segundo fonte ouvida pela Bloomberg, os EUA devem anunciar tarifas maiores sobre China, União Europeia e mais de uma dúzia de economias. A medida busca substituir taxas derrubadas pela Suprema Corte e se baseia em investigação do USTR sobre excesso de capacidade produtiva. Alíquotas, produtos e data de vigência ainda não estão definidos.",
-          "source": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mundo/eua-preparam-aumento-de-tarifas-sobre-produtos-da-china-e-da-ue-ja-nesta-terca/",
-          "time": "ontem, 12:40"
+          "title": "Dólar sobe a R$ 5,709 após Fed e Copom; pacote fiscal segue no radar",
+          "summary": "Pela manhã, o dólar avançava 0,40% com a perspectiva de juros altos no Brasil e nos EUA. O mercado também acompanhava a tramitação do pacote fiscal e esperava a inflação americana.",
+          "source": "IstoÉ Dinheiro",
+          "url": "https://istoedinheiro.com.br/dolar-hoje-10-12-2026-fed-copom-pacote-fiscal",
+          "time": "hoje, 10:03"
         },
         {
-          "title": "Arrecadação federal cresce 7,3% em outubro e é recorde para o mês",
-          "summary": "A Receita somou R$ 293,975 bilhões em outubro, alta real de 7,28%, o maior valor para o mês desde 1995. No acumulado do ano, a receita chegou a R$ 2,645 trilhões, com avanço real de 7%. O resultado teve reforço de imposto temporário sobre exportação de petróleo e de ganhos atípicos de IRPJ e CSLL.",
-          "source": "InfoMoney",
-          "url": "https://www.infomoney.com.br/economia/arrecadacao-federal-cresce-73-em-outubro-e-e-recorde-para-o-mes-mostra-receita/",
-          "time": "ontem, 11:20"
+          "title": "Inflação nos EUA desacelera em novembro com queda nos custos de energia",
+          "summary": "Os preços ao consumidor subiram 3,7% em 12 meses, em linha com as previsões, e caíram 0,1% em relação a outubro. A gasolina, quase 9% mais barata no mês, foi o principal fator.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/cpi-report-inflation-november-2026/",
+          "time": "hoje"
         },
         {
-          "title": "Venezuela revela dívida de US$ 237,5 bilhões e prepara reestruturação histórica",
-          "summary": "O país informou que sua dívida pública somava US$ 237,5 bilhões em 2025, com US$ 116,5 bilhões em títulos e empréstimos. Governo e PDVSA estão em default desde 2017. Sanções americanas e um grupo de credores com US$ 60 bilhões em títulos dificultam a negociação.",
-          "source": "InfoMoney",
-          "url": "https://www.infomoney.com.br/economia/venezuela-revela-divida-de-us-2375-bilhoes-e-prepara-reestruturacao-historica/",
-          "time": "ontem, 12:43"
+          "title": "IBGE: setor de serviços recua 0,3% em outubro",
+          "summary": "As maiores pressões vieram de informação e comunicação, serviços administrativos e serviços às famílias. Segundo o IBGE, a proibição das bets explica parte da queda, ao reduzir a receita publicitária de veículos e agências.",
+          "source": "Metrópoles",
+          "url": "https://www.metropoles.com/brasil/ibge-setor-de-servicos-recua-03-em-outubro",
+          "time": "hoje, 09:54"
         },
         {
-          "title": "Confiança do consumidor cai em novembro para o menor nível desde agosto de 2022",
-          "summary": "O índice da FGV/Ibre recuou 1,2 ponto, para 83,5 pontos. A queda veio tanto da situação atual, com percepção financeira das famílias abaixo de 70 pontos, quanto das expectativas para a economia local. A FGV associa o quadro às previsões pós-eleitorais.",
-          "source": "InfoMoney",
-          "url": "https://www.infomoney.com.br/economia/confianca-do-consumidor-cai-em-novembro-para-o-menor-nivel-desde-agosto-de-2022/",
-          "time": "ontem, 08:20"
+          "title": "Reforma tributária: Senado aprova alíquota de 10,5% no novo imposto federal",
+          "summary": "A taxa de referência vale para a CBS em 2027, tributo que substituirá o PIS e a Cofins. O relator Eduardo Braga estima que a alíquota média efetiva, com isenções e reduções, será de 7,1%.",
+          "source": "Metrópoles",
+          "url": "https://www.metropoles.com/brasil/reforma-tributaria-senado-aprova-taxa-de-105-para-novo-tributo-federal",
+          "time": "ontem"
         },
         {
-          "title": "Sentimento das empresas alemãs melhora pelo sétimo mês seguido, mostra índice Ifo",
-          "summary": "O índice Ifo subiu para 90,6 pontos em novembro, acima da previsão de 90,3. O componente de expectativas foi a 91,6 e o de condições atuais a 89,4. A pesquisa ouve cerca de 9 mil empresas de indústria, serviços, comércio e construção.",
-          "source": "InfoMoney",
-          "url": "https://www.infomoney.com.br/economia/sentimento-das-empresas-da-alemanha-volta-a-melhorar-em-novembro-mostra-indice-ifo/",
-          "time": "ontem, 08:27"
+          "title": "Comerciários de SP fecham acordo para implementar 5x2 a partir deste mês",
+          "summary": "O acordo com dez setores patronais alcança cerca de 350 mil trabalhadores e começa em 16 de dezembro. A jornada semanal cai de 44 para 42 horas, com a troca da escala 6x1 pela 5x2.",
+          "source": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/seu-bolso/empreendedorismo-e-trabalho/comerciarios-de-sp-fecham-acordo-para-implementar-5x2-a-partir-deste-mes/",
+          "time": "ontem"
         },
         {
-          "title": "Japão promete disciplina fiscal e independência do BC em diretrizes orçamentárias",
-          "summary": "Rascunho de diretrizes do governo japonês prevê política fiscal sustentável e respeito à independência do banco central, em resposta a preocupações do mercado com gastos elevados. O volume de emissão de dívida será apenas 'adequadamente controlado', sem detalhes. A primeira-ministra Sanae Takaichi tenta afastar a imagem de 'dinheiro fácil' após a venda de títulos e do iene neste ano.",
+          "title": "Brasil tem fluxo cambial negativo de US$3,698 bilhões em novembro, diz BC",
+          "summary": "Dados preliminares mostram saída líquida de US$ 8,221 bilhões pelo canal financeiro, parcialmente compensada pela entrada de US$ 4,523 bilhões no comercial. No ano até 4 de dezembro, o saldo segue positivo em US$ 26,747 bilhões.",
           "source": "InfoMoney",
-          "url": "https://www.infomoney.com.br/economia/japao-promete-disciplina-fiscal-e-independencia-do-bc-em-diretrizes-orcamentarias/",
-          "time": "ontem, 08:36"
+          "url": "https://www.infomoney.com.br/mercados/brasil-tem-fluxo-cambial-negativo-de-us3698-bilhoes-em-novembro-diz-bc/",
+          "time": "ontem"
         }
       ]
     },
@@ -337,46 +337,46 @@
       "label": "Programação",
       "items": [
         {
-          "title": "OpenAI e Cisco lançam Shirudo, ferramenta Linux que usa IA para bloquear exploits antes do patch",
-          "summary": "O runtime open source usa 'escudos' baseados em eBPF, sobre o Tetragon da Isovalent, que são assinados e verificados antes de carregar. Em teste controlado, um escudo gerado pelo Codex bloqueou um exploit Java4Shell contra um Elasticsearch em execução, sem reinício.",
-          "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/11/openai-and-cisco-unveil-ai-assisted.html",
+          "title": "Node.js lança correções para 17 falhas de segurança, quatro delas graves",
+          "summary": "As versões 26.15.0, 24.24.0 e 22.24.0 corrigem 17 vulnerabilidades, incluindo uma queda remota via HTTP/2 e problemas na validação de certificados TLS. Versões fora de suporte também são afetadas e não receberão correção.",
+          "source": "Node.js",
+          "url": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases",
           "time": "ontem"
         },
         {
-          "title": "Biblioteca ASP.NET Idunno.AntiCsrf tem falha crítica de RCE explorada ativamente",
-          "summary": "A CVE-2026-131914 (CVSS 9,3) é uma desserialização insegura que permite execução remota de código no processo do IIS com um único POST não autenticado. A biblioteca está abandonada desde 2008 e não tem correção, e a Mandiant recomenda substituí-la.",
-          "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html",
-          "time": "23/11"
-        },
-        {
-          "title": "Falha crítica no ScreenConnect é explorada para sequestrar PCs de técnicos de MSPs",
-          "summary": "A CVE-2026-84869 (CVSS 9,9) permite que um convidado malicioso envie e execute arquivos na máquina do técnico. A Huntress observou ataques entre 20 de outubro e 16 de novembro. A recomendação é atualizar os clientes para a versão 26.6.5 ou superior.",
-          "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-screenconnect.html",
-          "time": "23/11"
-        },
-        {
-          "title": "Microsoft corrige falha no Azure API Management Classic enquanto invasor busca segredos de clientes",
-          "summary": "A agência norueguesa NSM revelou a falha, que afetou empresas como Equinor e Skagerak Energi. A Microsoft diz ter fechado o caminho de acesso em 19 de novembro e que as camadas v2 não são afetadas. Clientes devem identificar e rotacionar credenciais possivelmente expostas.",
-          "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/11/microsoft-fixes-azure-api-management.html",
+          "title": "HashiCorp investiga invasão em sistemas de CI e suspende o HCP Terraform",
+          "summary": "A empresa detectou atividade suspeita em 5 de dezembro e diz não ter encontrado sinais de adulteração nas versões publicadas de seus produtos. A investigação continua, e a recomendação é fixar dependências com arquivos de lock e evitar atualizações automáticas por enquanto.",
+          "source": "HashiCorp Discuss",
+          "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
           "time": "ontem"
         },
         {
-          "title": "Pesquisador do Google mostra como alterar um único bit em arquivo .NET burlou a integridade de código do Windows",
-          "summary": "James Forshaw, do Project Zero, usou uma peculiaridade de carregamento do .NET Framework para contornar proteções do VirtualBox (CVE-2026-87268) e do Windows (CVE-2026-108398). A Oracle corrigiu em setembro e a Microsoft em 13 de outubro.",
-          "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/11/google-researcher-shows-how-single-bit.html",
-          "time": "ontem"
+          "title": "GitHub libera o Copilot Fusion, que escolhe modelos e fluxo a cada etapa do código",
+          "summary": "O recurso, disponível em todos os planos do Copilot, decide modelos, fluxo de trabalho e esforço de raciocínio em tarefas de agentes. Segundo o GitHub, a versão Max lidera o índice de agentes de código da Artificial Analysis com custo por tarefa cerca de 67% menor que o do Claude Code com Opus 5.5.",
+          "source": "GitHub Blog",
+          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+          "time": "07/12"
         },
         {
-          "title": "Falha crítica na biblioteca binary-parser permite injeção de JavaScript no Node.js",
-          "summary": "A CVE-2026-134814 afeta versões anteriores à 2.3.1: quem controla as definições do parser injeta JavaScript executado na compilação. O problema é uma correção incompleta de uma falha de janeiro de 2026, e a recomendação é atualizar.",
-          "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/11/critical-binary-parser-flaw-enables.html",
-          "time": "23/11"
+          "title": "GitHub passa a alertar sobre segredos expostos em logs do Actions",
+          "summary": "A varredura de segredos agora examina os logs de workflows depois de cada execução e cria alertas para credenciais de provedores suportados. O recurso é voltado a clientes Enterprise Cloud com os produtos de segurança do GitHub e não remove o segredo do log, que precisa ser rotacionado.",
+          "source": "GitHub Changelog",
+          "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/",
+          "time": "08/12"
+        },
+        {
+          "title": "Cloudflare lança a versão 1.0 da CLI cf como padrão para novos e antigos projetos",
+          "summary": "A nova ferramenta reúne mais de 2.900 comandos gerados a partir da API, com saída em JSON e opção de simulação. Projetos Wrangler podem migrar para uma configuração tipada em TypeScript com o comando cf migrate.",
+          "source": "Cloudflare Docs",
+          "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+          "time": "08/12"
+        },
+        {
+          "title": "GPUI, framework de interface em Rust do editor Zed, ganha repositório próprio",
+          "summary": "A biblioteca, sob licença Apache 2.0, foi separada do código do Zed e teve nova versão publicada no crates.io. A equipe do Zed continua mantendo o núcleo e agora também há suporte à web via WebAssembly.",
+          "source": "Zed",
+          "url": "https://zed.dev/blog/gpui-own-repository",
+          "time": "ontem"
         }
       ]
     },
@@ -385,46 +385,46 @@
       "label": "IA",
       "items": [
         {
-          "title": "Anthropic lança Claude Ship, com agentes de IA que revisam, corrigem e aprovam alterações em código",
-          "summary": "A ferramenta para repositórios do GitHub combina o Code Review com os agentes PR Steward e Claude Approvals, ainda em beta. Está disponível nos planos Team e Enterprise. A Anthropic avisa que ela pode deixar passar erros e vulnerabilidades e gerar custos extras.",
-          "source": "Olhar Digital",
-          "url": "https://olhardigital.com.br/2026/11/23/inteligencia-artificial/anthropic-lanca-ia-que-revisa-corrige-e-aprova-alteracoes-em-codigos/",
-          "time": "23/11, 21:21"
-        },
-        {
-          "title": "Nvidia reintegra Jensen Huang como CEO menos de duas semanas após sua renúncia",
-          "summary": "O conselho reconduziu Huang a CEO e presidente, e disse ter consultado autoridades do governo e concluído que ele não é risco à segurança nacional. Trump apoiou publicamente a volta. As ações abriram cerca de 30% mais altas.",
+          "title": "Google lança os minis, assistentes de IA do Gemini para tarefas de trabalho",
+          "summary": "Os subagentes funcionam no Gemini corporativo e no Workspace, em versões pessoais ou de equipe, e recebem e-mail e Drive próprios. O agente Gemini também passa a operar em apps de terceiros, como o Slack, e permite escolher o modelo de cada tarefa.",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/23/nvidia-reverses-course-and-brings-jensen-huang-back-as-ceo/",
-          "time": "23/11, 11:21"
+          "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+          "time": "ontem"
         },
         {
-          "title": "Sierra dobra avaliação para US$ 30 bilhões em seis meses",
-          "summary": "A startup de atendimento ao cliente com IA, de Bret Taylor, levantou US$ 1,75 bilhão em rodada Série F liderada por Greenoaks e Lightspeed. Diz atender quase metade das empresas da Fortune 50 e ter dobrado a receita recorrente para US$ 400 milhões em cinco meses.",
+          "title": "Microsoft pede ao Congresso dos EUA poder para barrar modelos de IA perigosos",
+          "summary": "Brad Smith, presidente da empresa, propôs que o governo teste modelos de fronteira antes do lançamento e possa impedir os considerados arriscados demais. A Microsoft quer uma lei bipartidária no primeiro semestre de 2027, embora o governo Trump se oponha à regulação, segundo o Financial Times.",
+          "source": "The Next Web",
+          "url": "https://thenextweb.com/news/microsoft-ai-safety-law-halt-frontier-models-brad-smith",
+          "time": "08/12"
+        },
+        {
+          "title": "Anthropic proíbe uso do Claude para pesquisar falhas em criptografia amplamente usada",
+          "summary": "As novas travas valem para os modelos Mythos 5.2, Opus 5.5 e Fable 5.2 e atingem todos os usuários, inclusive os do programa de verificação em cibersegurança. A empresa admite que parte das pesquisas legítimas pode acabar bloqueada.",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/",
-          "time": "23/11, 11:43"
+          "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+          "time": "08/12"
         },
         {
-          "title": "Modo IA do Google Search passa a acessar Drive e Wallet para respostas personalizadas",
-          "summary": "A Inteligência Pessoal do AI Mode agora conecta-se também a Google Drive, Wallet e app Gemini, além de Gmail, Agenda e Fotos. As conexões são opcionais, e o Modo IA pode ler dados do Wallet, mas não movimentar dinheiro.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/",
-          "time": "23/11"
+          "title": "Instituto britânico diz que Kimi K3.1 Pro se equipara ao Claude Mythos 5 em testes cibernéticos",
+          "summary": "O AI Security Institute afirma que o modelo da Moonshot AI é o primeiro de pesos abertos a atingir esse nível em seus novos ambientes de ataque simulado. O modelo não recusou nenhuma das tarefas, mas o instituto ressalta que os testes não têm defensores ativos.",
+          "source": "UK AI Security Institute",
+          "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+          "time": "08/12"
         },
         {
-          "title": "Cientista-chefe da OpenAI defende limites comuns ao desenvolvimento de IA",
-          "summary": "Jakub Pachocki propôs limites baseados em métricas como perplexidade, mantidos até haver formas confiáveis de monitorar o comportamento da IA, sem valores ou prazo definidos. Sam Altman endossou a ideia, em meio a novo debate regulatório nos EUA.",
-          "source": "InfoMoney",
-          "url": "https://www.infomoney.com.br/business/cientista-chefe-da-openai-defende-limites-para-o-desenvolvimento-de-ia-no-setor/",
-          "time": "22/11"
+          "title": "OpenAI adiciona alertas e pausas de conta no ChatGPT contra riscos de violência",
+          "summary": "O ChatGPT pode exibir avisos, encerrar conversas e suspender o acesso por 24 horas quando houver interesse persistente e preocupante em violência. As medidas foram desenvolvidas com a organização Moonshot, e casos graves podem levar à desativação definitiva.",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+          "time": "ontem"
         },
         {
-          "title": "Personas falsas movidas por IA atuam nas eleições locais de Taiwan",
-          "summary": "Pesquisadores da Vanderbilt identificaram campanha atribuída a grupos alinhados a Pequim, que usa contas falsas começando por temas neutros e depois divulgando mensagens pró-China. As eleições locais ocorrem em 28 de novembro.",
-          "source": "InfoMoney",
-          "url": "https://www.infomoney.com.br/business/global/personas-falsas-impulsionadas-por-ia-tem-estao-em-acao-nas-eleicoes-de-taiwan/",
-          "time": "24/11"
+          "title": "Google lança Gemini 4 Live e tradução de voz em tempo real",
+          "summary": "O novo modelo de voz promete primeira resposta em 0,39 segundo, segundo o Google, e o Live Translate cobre mais de 70 idiomas. A tradução começa mais cedo, mas o atraso por palavra aumentou em relação à versão anterior.",
+          "source": "MarkTechPost",
+          "url": "https://www.marktechpost.com/2026/12/09/google-gemini-4-live-and-live-translate-release/",
+          "time": "ontem"
         }
       ]
     },
@@ -433,46 +433,46 @@
       "label": "Taboão da Serra",
       "items": [
         {
-          "title": "Taboão da Serra torna Rua Beatriz Augusta mão única no Jardim Beatriz",
-          "summary": "A Prefeitura, por meio da Setram, definiu mão única em direção ao centro na Rua Beatriz Augusta, entre a Estrada de São Francisco e a Rua José Copazi. As placas foram instaladas em 19/11 e há 20 dias de adaptação. O secretário Walter Paulo de Oliveira diz que a rua é muito íngreme e que a mudança busca reduzir acidentes.",
+          "title": "Escavações da Linha 4-Amarela chegam a 25 metros na futura estação de Taboão da Serra",
+          "summary": "A escavação de um dos poços da futura estação atingiu 25 metros, e a profundidade final prevista é de 30 a 33 metros, segundo a concessionária Motiva. A abertura dos túneis está programada para o primeiro trimestre de 2027, em uma extensão de 3,3 km com duas estações.",
           "source": "O Taboanense",
-          "url": "https://otaboanense.com.br/prefeitura-de-taboao-da-serra-implanta-mao-unica-de-direcao-na-rua-beatriz-augusta/",
-          "time": "ontem, 17:46"
+          "url": "https://otaboanense.com.br/escavacoes-da-linha-4-amarela-chegam-a-25-metros-na-futura-estacao-de-taboao-da-serra/",
+          "time": "08/12"
         },
         {
-          "title": "Taboão da Serra terá Dia D do Novembro Azul nas 14 UBSs nesta sexta (27)",
-          "summary": "As 14 Unidades Básicas de Saúde terão consultas, orientações e palestras sobre saúde do homem e câncer de próstata a partir das 7h. É preciso levar cartão da UBS, documento com foto e CPF. A matéria lembra que Ministério da Saúde e Inca não recomendam rastreio em homens sem sintomas.",
+          "title": "Menina de 8 anos cai em córrego e é salva por moradores em Taboão da Serra",
+          "summary": "Moradores do Jardim Clementino retiraram da água uma criança que havia caído em um córrego na manhã de terça-feira (8). Ela recebeu os primeiros socorros, foi levada ao Pronto-Socorro Infantil e depois entregue em segurança à mãe.",
           "source": "O Taboanense",
-          "url": "https://otaboanense.com.br/taboao-da-serra-tera-dia-d-do-novembro-azul-nas-14-ubss-com-consultas-e-orientacoes-nesta-sexta-27/",
-          "time": "ontem, 17:05"
+          "url": "https://otaboanense.com.br/menina-de-8-anos-cai-em-corrego-e-e-salva-por-moradores-em-taboao-da-serra/",
+          "time": "hoje, 09:36"
         },
         {
-          "title": "E.C. Taboão enfrenta Stein Cascavel na final da Liga Feminina de Futsal",
-          "summary": "O jogo de ida será sábado (28), às 20h, no Ginásio Zé do Feijão; a volta é em 5/12, em Cascavel (PR). O Taboão busca o segundo título nacional, após o de 2024. A torcida local entra de graça com retirada antecipada de ingressos.",
+          "title": "Taboão da Serra inaugura novo canil com 20 baias e espaço para banho e tosa nesta quinta (10)",
+          "summary": "A Prefeitura inaugura nesta quinta, às 17h30, o Canil do Bem-Estar Animal no Centro de Controle de Zoonoses, no Parque Industrial das Oliveiras. A obra, resultado de um termo de ajustamento de conduta com o Ministério Público, tem baias individuais aquecidas e área para banho e tosa.",
           "source": "O Taboanense",
-          "url": "https://otaboanense.com.br/e-c-taboao-enfrenta-stein-cascavel-em-final-da-liga-feminina-de-futsal-e-busca-segundo-titulo/",
-          "time": "ontem, 16:47"
+          "url": "https://otaboanense.com.br/taboao-da-serra-inaugura-novo-canil-com-20-baias-e-espaco-para-banho-e-tosa-nesta-quinta-10/",
+          "time": "08/12"
         },
         {
-          "title": "Câmara de Taboão entrega Medalha Zumbi dos Palmares a 26 pessoas nesta quarta (25)",
-          "summary": "A sessão solene começa às 18h30 no plenário da Câmara, é aberta ao público e terá transmissão no YouTube. Os homenageados foram aprovados por unanimidade em 11/11 por atuação na cultura afro-brasileira e contra a discriminação. O presidente Carlinhos do Leme chamou a medalha de reconhecimento da história da população negra.",
+          "title": "Natal em Taboão da Serra: Praça Nicola Vivilechio recebe jazz, corais e Papai Noel neste fim de semana",
+          "summary": "De sexta (11) a domingo (13), a partir das 19h, a praça no Jardim Bontempo terá apresentações da Taboão Jazz Band, de corais e da Banda Cucamonga. A programação faz parte do Natal Iluminado, que segue até 20 de dezembro.",
           "source": "O Taboanense",
-          "url": "https://otaboanense.com.br/camara-de-taboao-da-serra-realiza-sessao-solene-para-entrega-da-medalha-zumbi-dos-palmares-acontece-na-quarta-dia-25/",
-          "time": "ontem, 16:24"
+          "url": "https://otaboanense.com.br/natal-em-taboao-da-serra-praca-nicola-vivilechio-recebe-jazz-corais-e-papai-noel-neste-fim-de-semana/",
+          "time": "hoje, 08:05"
         },
         {
-          "title": "Suspeito de furtar fios é achado escondido em elevador de igreja em Taboão",
-          "summary": "Um homem foi encontrado na noite de segunda (23) sobre um elevador desativado de igreja na Avenida José Dini, segurança o viu segurando um alicate. O delegado não prendeu em flagrante por falta de indícios de furto iniciado. Ele nega e diz ter entrado por curiosidade; o caso foi registrado como suspeita de tentativa de furto, com perícia no local.",
+          "title": "Procon Móvel atende consumidores em Taboão da Serra e orienta sobre compras de Natal",
+          "summary": "A unidade móvel atende nesta quinta (10) e sexta (11), das 10h às 16h, na Praça Luiz Gonzaga, no Pirajuçara, ao lado do Poupatempo. O serviço gratuito orienta sobre compras, trocas e cancelamentos e permite registrar reclamações.",
           "source": "O Taboanense",
-          "url": "https://otaboanense.com.br/suspeito-de-furtar-fios-e-encontrado-escondido-em-elevador-de-igreja-em-taboao-da-serra/",
-          "time": "ontem, 15:10"
+          "url": "https://otaboanense.com.br/procon-movel-atende-consumidores-em-taboao-da-serra-e-orienta-sobre-compras-de-natal/",
+          "time": "08/12"
         },
         {
-          "title": "Natal do Shopping Taboão tem Papai Noel acessível, espaço sensorial e sorteio de Jeep",
-          "summary": "O shopping montou trono adaptado para cadeirantes e espaço sensorial para crianças com TEA, com visita gratuita ao Papai Noel. Há árvore de LED de 10 metros e sorteio de um Jeep Avenger híbrido em 14/1/2027, com cupons até 31/12. O superintendente reconhece que a economia pede cautela nas vendas.",
+          "title": "E.C. Taboão vence Stein Cascavel fora de casa e conquista bicampeonato da Liga Feminina de Futsal",
+          "summary": "O time venceu por 2 a 0 em Cascavel (PR) no sábado (5) e fechou a final em 3 a 1 no placar agregado. Betinha e Merlin Salcedo marcaram os gols do segundo título da equipe na competição, após o de 2024.",
           "source": "O Taboanense",
-          "url": "https://otaboanense.com.br/natal-do-shopping-taboao-tem-papai-noel-acessivel-espaco-sensorial-e-sorteio-de-jeep-hibrido/",
-          "time": "23/11"
+          "url": "https://otaboanense.com.br/e-c-taboao-vence-stein-cascavel-fora-de-casa-e-conquista-bicampeonato-da-liga-feminina-de-futsal/",
+          "time": "08/12"
         }
       ]
     },
@@ -481,39 +481,46 @@
       "label": "Tênis",
       "items": [
         {
-          "title": "República Tcheca elimina o Canadá e vai às semifinais da Copa Davis",
-          "summary": "Em Bolonha, Machac venceu Draxl por 6-2, 3-6, 6-2 e Lehecka bateu Auger-Aliassime por 7-6(4) e 6-3, e as duplas não foram disputadas. Os tchecos, bicampeões (2013 e 2014), pegam a Itália ou a Coreia do Sul na semifinal.",
-          "source": "Flashscore Brasil",
-          "url": "https://www.flashscore.com.br/noticias/republica-tcheca-elimina-canada-e-avanca-as-semifinais-da-copa-davis/vBB0W54C/",
+          "title": "Fonseca e Wild estão entre os brasileiros garantidos no Australian Open 2027",
+          "summary": "Os dois entraram direto na chave principal de simples do torneio, que começa em 17 de janeiro. Fonseca, 46º do mundo, diz que o incômodo no joelho esquerdo não deve afetar sua participação, enquanto Sinner está fora após cirurgia.",
+          "source": "Gazeta Esportiva",
+          "url": "https://www.gazetaesportiva.com/mais-esportes/tenis/fonseca-e-wild-estao-entre-os-brasileiros-garantidos-no-australian-open-2027/",
+          "time": "hoje, 00:32"
+        },
+        {
+          "title": "Definido o horário de Alcaraz contra Guto Miguel neste sábado em São Paulo",
+          "summary": "O amistoso do São Paulo Super Match será a segunda partida da noite, a partir das 20h de sábado (12). Antes, às 17h, Venus Williams enfrenta Naná Silva, com transmissão pela Cazé TV.",
+          "source": "Tenis News",
+          "url": "https://www.tenisnews.com.br/horario-alcaraz-guto-sabado/",
           "time": "ontem"
         },
         {
-          "title": "Naná Silva, 16 anos, dá ao Brasil vitória sobre o Canadá na Billie Jean King Cup",
-          "summary": "O Brasil venceu por 3 a 2 em Vitória (ES) e Naná fechou o confronto ao bater Clémence Mercier por 6-2 e 6-4. O resultado garante vaga direta nos Qualifiers de 2027 e é o primeiro triunfo brasileiro em 13 duelos contra o Canadá.",
-          "source": "Flashscore Brasil",
-          "url": "https://www.flashscore.com.br/noticias/tenis-copa-billie-jean-king-grupo-mundial-wta-simples-nana-silva-de-16-anos-da-vitoria-ao-brasil-sobre-canada-na-bjkc-2027/bqC43s0D/",
-          "time": "21/11"
-        },
-        {
-          "title": "ATP aprova aumento de premiação e bônus para tenistas a partir de 2028",
-          "summary": "A remuneração total no circuito masculino passará de US$ 350 milhões, com piso de US$ 1,1 milhão para o top 100. O fundo de bônus dobra para US$ 50 milhões e deixa de exigir participação mínima em cinco Masters 1000. A decisão sobre propostas de duplas foi adiada para o fim de 2026.",
-          "source": "Flashscore Brasil",
-          "url": "https://www.flashscore.com.br/noticias/atp-aprova-mais-dinheiro-para-os-tenistas-a-partir-de-2028/CpTCrys0/",
-          "time": "20/11"
-        },
-        {
-          "title": "Sinner explica opção por cirurgia no joelho e não dá prazo de retorno",
-          "summary": "Operado na terça (24) na Finlândia pelo professor Lasse Lempainen, o italiano trata a banda iliotibial do joelho direito. A imprensa italiana fala em até três meses fora, o que o tiraria do Australian Open. Ele perdeu o topo do ranking para Zverev.",
-          "source": "Flashscore Brasil",
-          "url": "https://www.flashscore.com.br/noticias/tenis-copa-davis-grupo-mundial-equipes-masculinas-sinner-passa-por-cirurgia-e-deve-perder-o-australian-open/nZaIOtYa/",
+          "title": "Madison Keys também está fora do Australian Open",
+          "summary": "A campeã de 2025, hoje 19ª do mundo, não aparece na lista de inscritos e não joga desde o US Open. Ela escreveu que está trabalhando para voltar o quanto antes.",
+          "source": "We Love Tennis",
+          "url": "https://welovetennis.fr/atp-wta/apres-jannik-sinner-nouveau-forfait-de-poids-pour-lopen-daustralie",
           "time": "ontem"
         },
         {
-          "title": "Alcaraz bate Zverev na final e conquista o ATP Finals pela primeira vez",
-          "summary": "O espanhol, 2º cabeça de chave, venceu o líder do ranking por 6-2 e 7-6(7) neste domingo (22), em Turim, e levou seu primeiro título do torneio, segundo o ATP Tour.",
-          "source": "ATP Tour",
-          "url": "https://www.atptour.com/en/news/nitto-atp-finals-2026-results",
-          "time": "22/11"
+          "title": "Victória Barros amplia série invicta e vai às oitavas no Orange Bowl",
+          "summary": "A brasileira venceu a canadense Andrea Cabio por 6/3 e 6/4 e chegou à oitava vitória seguida. Cabeça de chave 2, ela enfrenta nesta quinta a japonesa Ran Wakana.",
+          "source": "Tenis News",
+          "url": "https://www.tenisnews.com.br/barros-vai-oitavas-orange-bowl/",
+          "time": "ontem"
+        },
+        {
+          "title": "Leo Storck vai às quartas no Corcovado Tennis Open e alcança resultado inédito",
+          "summary": "O brasileiro derrotou o compatriota Nicolas Zanellato por 6/4 e 6/4 no Challenger 50 do Rio. Nas quartas, encara o argentino Lorenzo Joaquin Rodriguez.",
+          "source": "Tenis News",
+          "url": "https://www.tenisnews.com.br/storck-vai-quartas-corcovado-open/",
+          "time": "ontem"
+        },
+        {
+          "title": "Landaluce confirma favoritismo na estreia do NextGen Finals",
+          "summary": "O espanhol, 71º do mundo e melhor ranqueado do torneio, venceu o austríaco Joel Schwärzler por 4/1, 4/2 e 4/2 em 1h08. Os dois primeiros de cada grupo avançam às semifinais.",
+          "source": "Tenis News",
+          "url": "https://www.tenisnews.com.br/landaluce-vence-estreia-nextgen-finals/",
+          "time": "ontem"
         }
       ]
     },
@@ -522,46 +529,46 @@
       "label": "Saúde",
       "items": [
         {
-          "title": "Transmissão de sarampo importado é encerrada em São Paulo após três meses sem novos casos",
-          "summary": "O Ministério da Saúde confirmou o fim da transmissão dos casos importados na capital paulista, com primeiros registros em junho. O Brasil tem 70 casos em 2026 e distribuiu mais de 18,5 milhões de doses com componente sarampo. A Opas reconheceu em 17/11 os esforços do país para manter a eliminação.",
-          "source": "Ministério da Saúde",
-          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/novembro/transmissao-de-casos-importados-de-sarampo-e-encerrada-em-sao-paulo-apos-tres-meses-sem-novos-registros",
-          "time": "ontem, 10:11"
+          "title": "Malária no mundo sobe, mas Brasil tem menor nível em 47 anos",
+          "summary": "A OMS contabilizou 287 milhões de casos e 634 mil mortes por malária em 2025, e o mundo não cumpriu a meta de redução. O Brasil registrou 118 mil casos, queda de 15% e o menor número desde 1978, resultado que o Ministério da Saúde atribui à tafenoquina.",
+          "source": "TV Sim Brasil",
+          "url": "https://tvsimbrasil.com.br/brasil/saude/noticia/2026/12/09/malaria-sobe-mundo-brasil-mantem-queda-menor-nivel-47-anos",
+          "time": "ontem"
         },
         {
-          "title": "Brasil e Oxford desenvolvem vacina terapêutica contra o câncer",
-          "summary": "O ministro Alexandre Padilha anunciou em Londres parceria com a Universidade de Oxford e a Fiocruz. O estudo clínico no Brasil deve começar no primeiro semestre de 2027. AstraZeneca e um grupo brasileiro também acordaram uma plataforma nacional de anticorpos monoclonais.",
-          "source": "Ministério da Saúde",
-          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/novembro/brasil-avanca-no-desenvolvimento-de-vacina-terapeutica-contra-o-cancer",
-          "time": "23/11"
+          "title": "Anvisa aprovou primeira semaglutida sintética para controle de peso",
+          "summary": "O registro do Moduclick, da Althaia, anunciado em 30 de novembro, vale para controle de peso, diabetes tipo 2 e esteato-hepatite. A aprovação permite a venda, mas não garante oferta no SUS, que depende de análise da Conitec e decisão do Ministério da Saúde.",
+          "source": "PIRANOT",
+          "url": "https://www.piranot.com.br/2026/12/10/noticias/saude-qualidade-vida/anvisa-aprova-semaglutida-controle-peso/",
+          "time": "hoje"
         },
         {
-          "title": "Ministério da Saúde destina R$ 200 milhões a maternidades de hospitais filantrópicos",
-          "summary": "Os recursos beneficiam 893 unidades que atendem o SUS, em parcela única em 2026, e fazem parte de pacote de R$ 1 bilhão do Agora Tem Especialistas. Os valores variam de R$ 100 mil a R$ 400 mil conforme o número de partos SUS em 2025.",
+          "title": "Ministério defende o Imposto Seletivo para prevenir doenças crônicas",
+          "summary": "Em encontro promovido pela Opas, a pasta defendeu o tributo, que passa a valer em 2027, como instrumento de saúde pública sobre produtos como cigarros, álcool e bebidas açucaradas. O ministério sustenta que a medida deve vir acompanhada de educação, regulação e vigilância.",
           "source": "Ministério da Saúde",
-          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/novembro/ministerio-da-saude-destina-r-200-milhoes-para-maternidades-de-hospitais-filantropicos",
-          "time": "23/11"
+          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-defende-imposto-seletivo-como-estrategia-para-prevenir-doencas-cronicas-e-salvar-vidas",
+          "time": "ontem"
         },
         {
-          "title": "Brasil e Reino Unido trocam experiências para ampliar acesso ao diagnóstico de câncer",
-          "summary": "Padilha visitou o Clatterbridge Cancer Centre, em Liverpool, que atende 14 mil novos pacientes por ano e usa IA para priorizar raios X de tórax. O ministro quer parceria para fortalecer a rede de pesquisa clínica brasileira.",
+          "title": "Saúde destina mais de R$ 1 milhão para ações emergenciais em Santarém (PA) e reforça equipes da Força Nacional do SUS",
+          "summary": "Os recursos servem para enfrentar os efeitos da fumaça das queimadas no município, que decretou emergência. Dez profissionais da Força Nacional do SUS já chegaram e outros 35 eram esperados até sexta (11), com atendimento em aldeias e comunidades tradicionais.",
           "source": "Ministério da Saúde",
-          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/novembro/brasil-e-reino-unido-trocam-experiencias-para-ampliar-o-acesso-ao-diagnostico-e-ao-tratamento-do-cancer",
-          "time": "ontem, 09:56"
+          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/saude-destina-mais-de-r-1-milhao-para-acoes-emergenciais-em-santarem-pa-e-reforca-equipes-da-forca-nacional-do-sus",
+          "time": "ontem"
         },
         {
-          "title": "Saúde assume seis compromissos para proteger crianças e adolescentes contra a violência",
-          "summary": "Apresentados em conferência em Manila, incluem capacitar 10 mil profissionais até 2028 e ações de prevenção em 65% das escolas do PSE até 2030. Também preveem cerca de 45 CAPS infantojuvenis 24h e 15 unidades de acolhimento até 2027.",
-          "source": "Ministério da Saúde",
-          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/novembro/ministerio-da-saude-estabelece-seis-compromissos-para-fortalecer-a-protecao-de-criancas-e-adolescentes-contra-a-violencia",
-          "time": "23/11"
+          "title": "Local de moradia pode afetar o acesso de mulheres a serviços de saúde",
+          "summary": "Estudo da Fiocruz Minas com 5.314 mulheres de 50 anos ou mais mostra que viver em áreas mais pobres reduz a chance de fazer exames de glicose e colesterol, mesmo entre quem tem plano privado. Os dados são de 2015 e 2016, e não houve associação significativa para mamografia, Papanicolau e pressão.",
+          "source": "Agência Fiocruz",
+          "url": "https://agencia.fiocruz.br/local-de-moradia-pode-afetar-o-acesso-de-mulheres-servicos-de-saude",
+          "time": "ontem"
         },
         {
-          "title": "Ministério da Saúde conhece modelo britânico de atendimento a doenças raras",
-          "summary": "Em visita ao King's College Hospital, Padilha viu centros de referência, diagnóstico precoce e atendimento domiciliar. A delegação conheceu o Generation Study, que sequencia o genoma de recém-nascidos para cerca de 200 condições genéticas.",
-          "source": "Ministério da Saúde",
-          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/novembro/ministerio-da-saude-e-especialistas-britanicos-trocam-experiencias-para-fortalecer-atendimento-a-doencas-raras-no-sus",
-          "time": "23/11"
+          "title": "Brasil e Cuba discutem produção de vacina terapêutica contra câncer",
+          "summary": "A Fiocruz propôs ao Instituto Finlay, de Cuba, produzir lotes para estudos clínicos de uma candidata a vacina contra o câncer baseada em RNA mensageiro. O imunizante ainda é experimental, e os países também avaliam combiná-lo com imunoterapia.",
+          "source": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/saude/brasil-e-cuba-discutem-producao-de-vacina-terapeutica-contra-cancer/",
+          "time": "08/12"
         }
       ]
     }
