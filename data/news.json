@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-11T03:21:14-03:00",
+  "updatedAt": "2026-12-12T03:20:52-03:00",
   "markets": {
-    "asOf": "Fechamento de 10/12 · cripto na madrugada de 11/12",
+    "asOf": "Fechamento de 11/12 (Nasdaq 100: 10/12) · cripto às 02:10 de 12/12",
     "items": [
       {
         "id": "ibov",
         "label": "IBOV",
-        "value": "165.566 pts",
-        "change": -1.51
+        "value": "165.174 pts",
+        "change": -0.24
       },
       {
         "id": "ifix",
         "label": "IFIX",
-        "value": "3.515 pts",
-        "change": -0.83
+        "value": "3.507 pts",
+        "change": -0.23
       },
       {
         "id": "cdi-selic",
@@ -24,8 +24,8 @@
       {
         "id": "sp500",
         "label": "S&P 500",
-        "value": "7.046,57 pts",
-        "change": -2.91
+        "value": "7.066,17 pts",
+        "change": 0.28
       },
       {
         "id": "nasdaq100",
@@ -36,49 +36,49 @@
       {
         "id": "dow",
         "label": "Dow Jones",
-        "value": "49.148,59 pts",
-        "change": -3.13
+        "value": "48.993,88 pts",
+        "change": -0.31
       },
       {
         "id": "usd",
         "label": "Dólar",
-        "value": "R$ 5,78",
-        "change": 1.68
+        "value": "R$ 5,75",
+        "change": -0.54
       },
       {
         "id": "eur",
         "label": "Euro",
-        "value": "R$ 6,22",
-        "change": 0.63
+        "value": "R$ 6,20",
+        "change": -0.39
       },
       {
         "id": "btc",
         "label": "BTC",
-        "value": "US$ 46.882",
-        "change": -4.2
+        "value": "US$ 47.631",
+        "change": 1.87
       },
       {
         "id": "eth",
         "label": "ETH",
-        "value": "US$ 1.448",
-        "change": -2.12
+        "value": "US$ 1.460",
+        "change": 0.55
       },
       {
         "id": "sol",
         "label": "SOL",
-        "value": "US$ 58,39",
-        "change": -3.43
+        "value": "US$ 57,96",
+        "change": 0.03
       }
     ]
   },
   "weather": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "condition": "parcialmente nublado, com trovoadas",
     "min": 20,
     "max": 29,
     "rainChance": 90,
-    "rainMm": 4.3,
-    "uv": null,
+    "rainMm": 6.7,
+    "uv": 11,
     "source": "Meteored",
     "url": "https://www.meteored.com.br/sao-paulo.htm"
   },
@@ -88,87 +88,87 @@
       "label": "Notícias",
       "items": [
         {
-          "title": "Câmara aprova PEC do ajuste fiscal de Lula em primeiro turno",
-          "summary": "Os deputados aprovaram a proposta por 356 votos a 116, com três abstenções, mantendo a versão que saiu do Senado. O texto cria gatilhos de contenção de gastos a partir de 2027 caso a dívida bruta cresça em relação ao PIB. O segundo turno estava previsto para esta sexta (11).",
-          "source": "Metrópoles",
-          "url": "https://www.metropoles.com/brasil/camara-aprova-pec-do-ajuste-fiscal-de-lula-em-primeiro-turno",
-          "time": "ontem"
-        },
-        {
-          "title": "Câmara valida mudanças feitas pelo Senado no PL do ajuste fiscal",
-          "summary": "O projeto segue para sanção: cria a Cide-Digital de 5% para grandes plataformas e eleva a CSLL dos bancos de 20% para 25%. LCI, LCA, CRI, CRA e LIG passam a pagar 5% de IR para pessoas físicas, exceto os títulos emitidos até 31 de dezembro de 2026.",
-          "source": "Jovem Pan",
-          "url": "https://jovempan.com.br/politica/camara-valida-mudancas-feitas-pelo-senado-no-pl-do-ajuste-fiscal/",
-          "time": "hoje, 00:13"
-        },
-        {
-          "title": "Master: Fachin envia à PGR relatórios da PF sobre quatro ministros do STF",
-          "summary": "Os documentos tratam de possíveis relações de André Mendonça, Alexandre de Moraes, Kassio Nunes Marques e Dias Toffoli com Daniel Vorcaro, e agora cabe à PGR se manifestar. Sobre Mendonça, a PF apontou falta de elementos de relevância penal. No mesmo dia, Fachin devolveu a ele a relatoria do caso principal.",
-          "source": "Metrópoles",
-          "url": "https://www.metropoles.com/brasil/master-fachin-envia-a-pgr-relatorios-da-pf-sobre-quatro-ministros-do-stf",
-          "time": "ontem"
-        },
-        {
-          "title": "Dino pede sessão extraordinária no STF para julgar fim da escala 6x1",
-          "summary": "O ministro pediu a Fachin uma sessão virtual extraordinária para retomar o julgamento, depois que Luiz Fux retirou o destaque que levaria o caso ao plenário físico. Quatro ministros já votaram por manter a liminar que prevê a primeira etapa da transição para a escala 5x2 a partir de 16 de dezembro.",
+          "title": "Congresso promulga PEC do ajuste fiscal com nova trava para os gastos",
+          "summary": "Poucas horas após a aprovação na Câmara, o Congresso promulgou a emenda, que limita o crescimento das despesas a 1,8% ao ano acima da inflação, ou 2,5% se a dívida não crescer. O texto também prevê cortes no custeio e no fundo eleitoral e libera a volta das doações de empresas a campanhas.",
           "source": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/politica/dino-pede-sessao-extraordinaria-no-stf-para-julgar-fim-da-escala-6x1",
+          "url": "https://sbtnews.sbt.com.br/noticia/politica/congresso-promulga-pec-do-ajuste-com-financiamento-de-campanhas-sem-travas",
           "time": "ontem"
         },
         {
-          "title": "Caixa nega compromisso de compra do BRB, mas confirma tratativas",
-          "summary": "A Caixa diz não ter assumido obrigação de compra ou investimento no Banco de Brasília, mas assinou um acordo de confidencialidade para avaliar negócios. A declaração veio depois de a Câmara Legislativa do DF aprovar projetos que permitem transferir o controle do banco à União ou vendê-lo.",
-          "source": "Band",
-          "url": "https://www.band.com.br/economia/caixa-nega-compromisso-de-compra-do-brb-mas-confirma-tratativas",
+          "title": "PGR pede mais prazo para o início da escala 5x2",
+          "summary": "Paulo Gonet defendeu no STF que os dois meses de adaptação são insuficientes e propôs adiar a primeira etapa, prevista para o dia 16. O parecer trata das ações da CNC e da CNI relatadas por Flávio Dino.",
+          "source": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/politica/pgr-defende-mais-prazo-para-inicio-da-escala-5x2",
           "time": "ontem"
         },
         {
-          "title": "SP decreta emergência por chuvas em dez cidades do interior paulista",
-          "summary": "O decreto vale por 180 dias e abrange municípios das regiões de Campinas e Piracicaba atingidos pelas chuvas de 6 e 7 de dezembro. Segundo a Defesa Civil, há 402 desabrigados e 1.290 desalojados. O pacote inclui crédito de R$ 100 milhões e auxílio de R$ 1 mil por família.",
+          "title": "Portaria amplia a compensação de folgas na escala 5x2",
+          "summary": "O Ministério do Trabalho regulamentou a emenda que garante dois dias de descanso semanal, permitindo que acordos coletivos definam compensações quando as duas folgas não couberem na mesma semana. A jornada máxima cai para 42 horas em 16 de dezembro, e o STF começa a julgar a transição no dia 14.",
+          "source": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-portaria-estende-compensacao-de-folgas-mais-categorias",
+          "time": "ontem"
+        },
+        {
+          "title": "Dino pede que plenário do STF avalie investigar Mendonça",
+          "summary": "Flávio Dino encaminhou a Fachin um pedido para que o plenário analise a abertura de inquérito por suspeita de tráfico de influência ligada ao Instituto Iter. Os investigadores não apontaram evidências de concordância de Mendonça, que classificou o caso como tentativa de intimidação.",
           "source": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/sp-decreta-emergencia-por-chuvas-em-dez-cidades-do-interior-paulista/",
+          "url": "https://www.cnnbrasil.com.br/blogs/luisa-martins/politica/dino-pede-que-plenario-do-stf-avalie-possibilidade-de-investigar-mendonca/",
           "time": "ontem"
         },
         {
-          "title": "Cratera se abre na Freguesia do Ó e deixa dois feridos em SP",
-          "summary": "A abertura surgiu na tarde de quinta-feira na Avenida Santa Marina, na zona norte da capital, e deixou duas pessoas feridas. A área foi isolada, a Sabesp foi acionada para investigar as causas e novas vistorias estavam previstas para esta sexta.",
-          "source": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/brasil/cratera-se-abre-na-freguesia-do-o-e-deixa-dois-feridos-em-sp",
+          "title": "Fachin devolve a Mendonça a relatoria da investigação do Banco Master",
+          "summary": "O presidente do STF entendeu que não se justificava mais manter o processo principal da Operação Compliance Zero na Presidência da Corte. Mendonça volta a conduzir a petição que trata de medidas como a prisão de Daniel Vorcaro e buscas.",
+          "source": "Metrópoles",
+          "url": "https://www.metropoles.com/colunas/manoela-alcantara/fachin-devolve-a-andre-mendonca-relatoria-da-investigacao-do-banco-master",
+          "time": "10/12"
+        },
+        {
+          "title": "Raio mata homem na Praia do Boqueirão, em Praia Grande",
+          "summary": "Um homem de 32 anos morreu após ser atingido durante um temporal na manhã de sexta, e outras duas pessoas ficaram feridas na areia. A cidade registrou 363 raios no dia, segundo a reportagem.",
+          "source": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/homem-morre-apos-ser-atingido-por-raio-em-praia-grande-litoral-de-sp",
           "time": "ontem"
         },
         {
-          "title": "Força máxima do El Niño deve acontecer entre janeiro e março, diz órgão",
-          "summary": "O Centro de Previsão Climática dos EUA considera provável um El Niño de forte a muito forte no início de 2027, antes de perder força. Previsões citadas apontam chuva acima da média no Sudeste do Brasil, com maior risco de inundações.",
+          "title": "Dez pescadores são resgatados e 15 seguem desaparecidos no RS",
+          "summary": "O pesqueiro Alalunga V, com 25 pessoas, sumiu na quarta-feira a leste de Tramandaí. Dez tripulantes foram encontrados à deriva por outra embarcação, e Marinha e FAB continuam as buscas.",
+          "source": "Jovem Pan",
+          "url": "https://jovempan.com.br/brasil/dez-pescadores-sao-resgatados-apos-sumico-de-pesqueiro-no-rs-15-seguem-desaparecidos/",
+          "time": "ontem"
+        },
+        {
+          "title": "Inmet emite alerta laranja de tempestade para quatro estados no domingo",
+          "summary": "O aviso vale para o dia 13 em 769 municípios de Santa Catarina, Rio Grande do Sul, Paraná e Mato Grosso do Sul. Há previsão de chuva intensa, ventos de até 100 km/h e granizo.",
+          "source": "Jovem Pan",
+          "url": "https://jovempan.com.br/brasil/inmet-alerta-laranja-tempestade-13-12-2026/",
+          "time": "10/12"
+        },
+        {
+          "title": "França revista todos os passageiros de voo vindo do Brasil",
+          "summary": "Em operação contra o tráfico de drogas no aeroporto Charles de Gaulle, mais de 150 agentes inspecionaram 268 passageiros e suas bagagens no dia 4. O resultado das revistas não foi divulgado.",
+          "source": "Jovem Pan",
+          "url": "https://jovempan.com.br/mundo/franca-revista-todos-os-passageiros-de-voo-que-saiu-do-brasil-em-operacao-contra-o-trafico/",
+          "time": "10/12"
+        },
+        {
+          "title": "Governo notifica Meta para barrar propaganda camuflada de bets",
+          "summary": "O Ministério da Justiça pediu a retirada de conteúdos que promovem apostas, proibidas por medida provisória. Um ofício de 2 de dezembro identificou 173 perfis, com cerca de 28 milhões de seguidores somados.",
           "source": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mundo/forca-maxima-do-el-nino-deve-acontecer-entre-janeiro-e-marco-diz-orgao/",
+          "url": "https://www.infomoney.com.br/business/governo-notifica-meta-para-barrar-propagandas-de-bets-camufladas-nas-plataformas/",
           "time": "ontem"
         },
         {
-          "title": "Criador do Claude, Dario Amodei é eleito Pessoa do Ano da revista Time",
-          "summary": "A revista escolheu o cofundador e CEO da Anthropic, descrito como um empresário relutante à frente de uma das empresas que mais crescem no mundo. O perfil destaca tanto o otimismo dele com a IA na medicina quanto os alertas sobre os riscos da tecnologia.",
+          "title": "Prefeito do Rio confirma que sancionará taxa de até R$ 20 para turistas",
+          "summary": "A cobrança por diária, aprovada pela Câmara Municipal, será de R$ 20 para estrangeiros e R$ 10 para brasileiros de outros estados, limitada a sete dias. Especialista ouvido pela reportagem avalia que a taxa pode ser questionada na Justiça.",
           "source": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/criador-do-claude-dario-amodei-e-eleito-pessoa-do-ano-da-revista-time/",
+          "url": "https://www.cnnbrasil.com.br/blogs/cleber-rodrigues/politica/prefeito-do-rio-confirma-que-vai-sancionar-taxa-de-ate-r-20-para-turistas/",
           "time": "ontem"
         },
         {
-          "title": "Nestlé anuncia que sofreu ataque hacker; consumidores são afetados",
-          "summary": "A empresa informou que um acesso não autorizado atingiu dados de funcionários, consumidores e parceiros comerciais. Segundo a Nestlé, o incidente foi contido, especialistas externos investigam o caso e as operações não foram afetadas.",
-          "source": "Jovem Pan",
-          "url": "https://jovempan.com.br/mundo/nestle-anuncia-que-sofreu-ataque-hacker-consumidores-sao-afetados/",
-          "time": "ontem"
-        },
-        {
-          "title": "Dirigir aos 16 anos? Veja regras e próximos passos após aprovação em comissão",
-          "summary": "Comissão especial da Câmara aprovou na quarta (9) proposta que permite a jovens de 16 e 17 anos dirigir em vias urbanas, acompanhados de um adulto habilitado há pelo menos dois anos. O texto ainda precisa passar pelo plenário da Câmara e pelo Senado.",
-          "source": "Band",
-          "url": "https://www.band.com.br/nacional/brasil/dirigir-ao-16-anos-veja-regras-e-proximos-passos-apos-aprovacao-em-comissao",
-          "time": "ontem"
-        },
-        {
-          "title": "Morre Don McLean, voz de \"American Pie\" e \"Vincent\", aos 81 anos",
-          "summary": "O cantor e compositor norte-americano morreu em um hospital de Palm Springs, na Califórnia, após uma parada cardíaca ligada a uma doença do coração. Seu maior sucesso, \"American Pie\", de 1971, entrou para o Hall da Fama do Grammy.",
-          "source": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/mundo/morre-don-mc-lean-voz-de-american-pie-e-vincent-aos-81-anos",
+          "title": "Petrobras detalha pagamento de R$ 15,3 bilhões a acionistas",
+          "summary": "A remuneração, de cerca de R$ 1,19 por ação, será paga em duas parcelas, em fevereiro e março de 2027, na forma de juros sobre capital próprio e dividendos.",
+          "source": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/petrobras-petr4-detalha-pagamento-de-r-153-bilhoes-em-dividendos-e-jcp-confira/",
           "time": "ontem"
         }
       ]
@@ -178,108 +178,108 @@
       "label": "Política",
       "items": [
         {
-          "title": "RENAN SAI AMIGAVELMENTE DO MBL | ANÁLISES RENAIS | 10/12/2026",
-          "summary": "Edição de quinta do Análises Renais, no canal de Renan Santos. Segundo o título, o assunto é a saída amigável de Renan do MBL.",
-          "source": "Renan Santos",
-          "url": "https://www.youtube.com/watch?v=DGg9Dp9HDGY",
-          "time": "ontem"
-        },
-        {
-          "title": "CONFUSÃO na VOTAÇÃO do AJUSTE FISCAL!",
-          "summary": "O vídeo de Kim Kataguiri trata da votação do ajuste fiscal. O título destaca que houve confusão durante a análise.",
+          "title": "KIM KATAGUIRI ofereceu ACORDO para o GOVERNO LULA",
+          "summary": "No vídeo, Kim Kataguiri fala sobre uma proposta de acordo que diz ter oferecido ao governo Lula.",
           "source": "Kim Kataguiri",
-          "url": "https://www.youtube.com/watch?v=wc2t8USucbo",
+          "url": "https://www.youtube.com/watch?v=gwikHE-NIAQ",
           "time": "ontem"
         },
         {
-          "title": "Carta aberta ao Tarcísio e ao Nikolas",
-          "summary": "No vídeo, Renan Santos dirige uma carta aberta a Tarcísio de Freitas e a Nikolas Ferreira.",
-          "source": "Renan Santos",
-          "url": "https://www.youtube.com/watch?v=N7HnzF3Qg9o",
-          "time": "ontem"
-        },
-        {
-          "title": "POLÍCIA FEDERAL ATRÁS DO ALEXANDRE DE MORAES? | ANArquia | Ana Hering e Jota Jr | 10/12/2026",
-          "summary": "Edição do programa ANArquia, com Ana Hering e Jota Jr. O título levanta a questão sobre a Polícia Federal e o ministro Alexandre de Moraes.",
+          "title": "AJUSTE FISCAL APROVADO! BRASIL VAI QUEBRAR? | ANArquia",
+          "summary": "Ana Hering e Jota Jr discutem a aprovação do ajuste fiscal e questionam seus efeitos sobre as contas do país.",
           "source": "MBL TV",
-          "url": "https://www.youtube.com/watch?v=HxqcBQbS0Gg",
+          "url": "https://www.youtube.com/watch?v=xVv-9EhWZ2s",
           "time": "ontem"
         },
         {
-          "title": "PLANTÃO ARTHUR DO VAL - O FIM DA FAMÍLIA BOLSONARO",
-          "summary": "Em plantão no seu canal, Arthur do Val aborda a família Bolsonaro. Pelo título, ele sustenta que se trata do fim do clã.",
-          "source": "Arthur do Val - MamãeFalei",
-          "url": "https://www.youtube.com/watch?v=pus7kcgFzYE",
-          "time": "ontem"
-        },
-        {
-          "title": "RENAN SANTOS comenta MANOBRA do GOVERNO que pode MELAR o FIM da ESCALA 6X1",
-          "summary": "No corte, Renan Santos comenta o que o canal descreve como uma manobra do governo capaz de atrapalhar o fim da escala 6x1.",
-          "source": "Missão Brasil",
-          "url": "https://www.youtube.com/watch?v=uOCmOvW8lgc",
-          "time": "ontem"
-        },
-        {
-          "title": "KIM APROVA PROJETO EM DEFESA DO CONSUMIDOR!",
-          "summary": "O canal de Kim Kataguiri anuncia a aprovação de um projeto do deputado voltado à defesa do consumidor.",
+          "title": "Depois do fundão eleitoral os deputados viraram santos?",
+          "summary": "Kim Kataguiri comenta o fundo eleitoral e questiona, no título do vídeo, a postura dos deputados.",
           "source": "Kim Kataguiri",
-          "url": "https://www.youtube.com/watch?v=vHNWckAtGN4",
+          "url": "https://www.youtube.com/watch?v=EIFFFNvJG6Y",
           "time": "ontem"
         },
         {
-          "title": "RENAN RESPONDE A VÍDEO DE ANA ELISA SOBRE REDUÇÃO DA MAIORIDADE PENAL",
-          "summary": "No vídeo, Renan Santos responde a uma gravação de Ana Elisa sobre a redução da maioridade penal.",
+          "title": "PL quer lançar Pavanato como candidato a prefeito de São Paulo",
+          "summary": "O canal do MBL comenta a possibilidade de o PL lançar Pavanato à prefeitura da capital paulista.",
           "source": "MBL - Movimento Brasil Livre",
-          "url": "https://www.youtube.com/watch?v=Wx63WSg2WAI",
+          "url": "https://www.youtube.com/watch?v=obsk7sH9lqE",
           "time": "ontem"
         },
         {
-          "title": "O PROBLEMA DO BRASIL É CULTURAL, E A FALTA DE AUTORIDADE SÓ PIORA A SITUAÇÃO",
-          "summary": "O vídeo do MBL defende que o problema do Brasil é cultural e que a falta de autoridade agrava o quadro.",
+          "title": "ARTHUR DO VAL faz alerta sobre os perigos da reforma fiscal do governo Lula",
+          "summary": "No corte, Arthur do Val critica o que considera riscos ocultos da reforma fiscal defendida pelo governo.",
+          "source": "Missão Avança",
+          "url": "https://www.youtube.com/watch?v=OORTZdvA36I",
+          "time": "ontem"
+        },
+        {
+          "title": "ARTHUR DO VAL (MamãeFalei) comenta taxação do iFood",
+          "summary": "Trecho em que Arthur do Val dá sua opinião sobre a taxação envolvendo o iFood.",
+          "source": "Missão Brasil",
+          "url": "https://www.youtube.com/watch?v=ciHk_I8_XpE",
+          "time": "ontem"
+        },
+        {
+          "title": "ERIKA HILTON mente e culpa a direita pela mudança no fim da escala 6x1",
+          "summary": "O canal do MBL acusa a deputada Erika Hilton de mentir ao responsabilizar a direita por alterações no fim da escala 6x1.",
           "source": "MBL - Movimento Brasil Livre",
-          "url": "https://www.youtube.com/watch?v=n95YNkRqejg",
-          "time": "ontem"
+          "url": "https://www.youtube.com/watch?v=75BB3v425VA",
+          "time": "10/12"
         },
         {
-          "title": "Presidente do PT expõe irritação com Camilo sobre financiamento privado",
-          "summary": "Edinho Silva disse que o partido está insatisfeito com o trecho da PEC do ajuste que abre caminho para a volta das doações de empresas a campanhas. Segundo ele, nem o PT nem o Planalto foram avisados da inclusão feita pelo relator, o senador petista Camilo Santana.",
-          "source": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/politica/presidente-do-pt-expoe-irritacao-com-camilo-sobre-financiamento-privado",
-          "time": "ontem"
+          "title": "VALDEMAR quer buscar Flávio Bolsonaro | MBL News",
+          "summary": "Lucas Mehero e Junito comentam a movimentação de Valdemar Costa Neto em relação a Flávio Bolsonaro.",
+          "source": "MBL TV",
+          "url": "https://www.youtube.com/watch?v=bHayE_N5BKE",
+          "time": "10/12"
         },
         {
-          "title": "Lula diz que enviará PL dos supersalários ao Congresso nesta semana",
-          "summary": "Na diplomação no TSE, o presidente afirmou que pretende mandar o projeto possivelmente ainda nesta semana e admitiu que haverá resistência, inclusive no PT. Ele também defendeu uma reforma política e mudanças no Judiciário, além de criticar os fundos eleitoral e partidário.",
-          "source": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/politica/lula-diz-que-enviara-pl-dos-supersalarios-ao-congresso-nesta-semana",
-          "time": "ontem"
+          "title": "Sou a favor da redução da maioridade penal e explico o motivo",
+          "summary": "Renan Santos apresenta sua posição favorável à redução da maioridade penal.",
+          "source": "Renan Santos",
+          "url": "https://www.youtube.com/watch?v=bJ2KQioCpdc",
+          "time": "10/12"
         },
         {
-          "title": "Governo fará esforço para votar MP que encerra bets, afirma Alckmin",
-          "summary": "O vice-presidente disse que o governo vai trabalhar para instalar as comissões e aprovar a medida provisória. Segundo ele, o dinheiro que ia para apostas passou a ir para o consumo.",
-          "source": "Band",
-          "url": "https://www.band.com.br/politica/governo-fara-esforco-para-votar-mp-que-encerra-bets-afirma-alckmin",
-          "time": "ontem"
-        },
-        {
-          "title": "Eisenkot derrota Netanyahu e vira primeiro-ministro de Israel",
-          "summary": "Gadi Eisenkot venceu o voto de confiança no Knesset com 58 votos, apoiado pelos ultraortodoxos do UTJ e por partidos árabes, encerrando o governo de Benjamin Netanyahu. Visto como mais moderado, ele é contrário à criação de um Estado palestino.",
-          "source": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/mundo/eisenkot-destitui-netanyahu-e-se-torna-novo-primeiro-ministro-de-israel",
-          "time": "ontem"
-        },
-        {
-          "title": "Trump diz que EUA vão prorrogar trégua comercial com China",
-          "summary": "O presidente americano afirmou que vai estender o acordo, que vence em 10 de janeiro. Ele e Xi Jinping devem tratar do tema na cúpula do G20, na Flórida, em meio a atritos sobre a exportação de chips de IA.",
+          "title": "Lula convida Isnaldo Bulhões para articulação política e Reginaldo Lopes para a Secom",
+          "summary": "Segundo aliados, os convites foram feitos em meio a reuniões no Alvorada com líderes do PT e do Centrão. Se confirmado, será a primeira vez em 17 anos que a articulação política sai das mãos do PT.",
           "source": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/trump-diz-que-eua-vao-prorrogar-tregua-comercial-com-china/",
+          "url": "https://www.cnnbrasil.com.br/blogs/taina-falcao/politica/lula-convida-isnaldo-para-sri-e-reginaldo-lopes-para-secom-dizem-aliados/",
           "time": "ontem"
         },
         {
-          "title": "ONU deve adiar votação para escolher líder diante de oposição britânica",
-          "summary": "Segundo fontes ouvidas pela Reuters, o Conselho de Segurança deve adiar a votação informal sobre o próximo secretário-geral por falta de consenso. O Reino Unido se opõe à candidata dos Emirados Árabes, e o mandato de António Guterres termina em 31 de dezembro.",
-          "source": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mundo/onu-deve-adiar-votacao-para-escolher-lider-diante-de-oposicao-britanica/",
+          "title": "Câmara libera doações de empresas a campanhas e derruba teto",
+          "summary": "Por 212 votos a 174, os deputados retiraram restrições impostas pelo Senado ao financiamento empresarial, cujas regras ainda dependem de lei. O PT orientou contra a mudança, impulsionada pelo Centrão.",
+          "source": "Jovem Pan",
+          "url": "https://jovempan.com.br/politica/camara-libera-que-empresas-financiem-campanhas-eleitorais-e-derruba-teto-para-doacoes/",
+          "time": "ontem"
+        },
+        {
+          "title": "Valdemar vai aos EUA encontrar os Bolsonaro e tentar conter crise no PL",
+          "summary": "O presidente do partido viajou para se reunir com Flávio e Eduardo Bolsonaro. Entre os pontos de atrito estão pedidos de Eduardo por cargos e seus ataques a aliados como Tarcísio, Michelle e Nikolas.",
+          "source": "Metrópoles",
+          "url": "https://www.metropoles.com/mundo/valdemar-bolsonaros-eua-crise-pl",
+          "time": "ontem"
+        },
+        {
+          "title": "Xi Jinping irá aos EUA para a cúpula do G20 em Miami",
+          "summary": "Pequim confirmou a viagem entre os dias 13 e 16. O governo chinês ainda não confirmou a prorrogação da trégua comercial anunciada por Trump.",
+          "source": "Jovem Pan",
+          "url": "https://jovempan.com.br/mundo/xi-jinping-viajara-aos-eua-para-participar-da-cupula-do-g20-em-miami/",
+          "time": "ontem"
+        },
+        {
+          "title": "EUA pressionam líderes cubanos a aceitar exílio sob ameaça de intervenção, diz jornal",
+          "summary": "Segundo o New York Times, o governo Trump ofereceu a saída para a Turquia a algumas autoridades de Cuba. O vice-chanceler cubano negou que dirigentes aceitem o exílio, e a Casa Branca não comentou.",
+          "source": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/mundo/eua-ameacam-invadir-cuba-se-lideres-nao-aceitarem-exilio-diz-jornal",
+          "time": "ontem"
+        },
+        {
+          "title": "Canadá revela ter criado seu próprio serviço de inteligência externa",
+          "summary": "O primeiro-ministro Mark Carney anunciou que o país montou discretamente uma agência para operar no exterior. O anúncio ocorre em meio à deterioração das relações com os Estados Unidos.",
+          "source": "Democracy Now!",
+          "url": "https://www.democracynow.org/2026/12/11/headlines/canada_forms_its_own_spy_agency_amid_rupture_with_united_states",
           "time": "ontem"
         }
       ]
@@ -289,46 +289,46 @@
       "label": "Economia",
       "items": [
         {
-          "title": "Dólar sobe 1,71% e fecha próximo de R$ 5,80 em dia de aversão ao risco",
-          "summary": "A moeda americana terminou a quinta-feira a R$ 5,782, e o Ibovespa caiu 1,51%, aos 165.566 pontos. O dia teve a repercussão das decisões de juros no Brasil e nos EUA e da votação do pacote fiscal no Congresso.",
-          "source": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-171-e-fecha-proximo-de-r-580-em-dia-de-aversao-ao-risco",
-          "time": "ontem"
-        },
-        {
-          "title": "Bolsas de Nova York caem cerca de 3% com inflação ainda alta",
-          "summary": "O S&P 500 recuou 2,9%, o Dow Jones 3,1% e o Nasdaq 3% na quinta-feira. Quase 95% das ações do S&P 500 caíram, incluindo papéis ligados à inteligência artificial; a Broadcom foi na contramão após um forte balanço.",
-          "source": "AP (Yahoo Finance)",
-          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214633896.html",
-          "time": "ontem"
-        },
-        {
-          "title": "Brasil emite 4,5 bi de iuanes em títulos no mercado da China",
-          "summary": "Na primeira emissão brasileira de \"panda bonds\", o Tesouro captou recursos com vencimentos em 2029 e 2031, com juros de 2,60% e 2,99% ao ano. O objetivo é diversificar investidores e moedas de captação.",
-          "source": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/brasil-emite-45-bi-de-iuanes-em-titulos-no-mercado-da-china/",
-          "time": "ontem"
-        },
-        {
-          "title": "Poupança perde R$ 14,74 bilhões em novembro, maior saque desde 1995",
-          "summary": "Foi o pior novembro da série citada pelo Banco Central e o sexto mês seguido com mais retiradas do que depósitos. No ano, a saída líquida chega a R$ 90,05 bilhões, já acima do total de 2025.",
-          "source": "Band",
-          "url": "https://www.band.com.br/economia/poupanca-perde-r-1474-bilhoes-em-novembro-maior-saque-desde-1995",
-          "time": "09/12"
-        },
-        {
-          "title": "Produção de petróleo no Brasil pode atingir pico em 2028, prevê Goldman Sachs",
-          "summary": "O banco projeta alta de cerca de 10% na produção em 2027, puxada por novas plataformas da Petrobras, e estabilização após 2028. Entre 2026 e 2031, o crescimento médio estimado é de apenas 2% ao ano.",
+          "title": "IPCA sobe 0,36% em novembro e acumula 4,82% em 12 meses",
+          "summary": "A inflação ficou praticamente em linha com o esperado, puxada por alimentação, com alta de 1,70%. O acumulado segue acima do teto da meta, de 4,5%.",
           "source": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mercados/producao-de-petroleo-no-brasil-pode-atingir-pico-em-2028-preve-goldman-sachs/",
+          "url": "https://www.infomoney.com.br/economia/ipca-inflacao-novembro-2026-dados-ibge/",
           "time": "ontem"
         },
         {
-          "title": "Brasil aumenta tarifa de importação de mais três produtos em meio à disputa com os EUA",
-          "summary": "Resolução do Gecex elevou por um ano o imposto sobre itens como correias transportadoras (30%) e vidros flotados (35%). A justificativa oficial é o desequilíbrio comercial causado pelo cenário internacional.",
-          "source": "Jovem Pan",
-          "url": "https://jovempan.com.br/mundo/brasil-aumenta-tarifa-de-importacao-de-mais-tres-produtos-em-meio-a-disputa-com-os-eua/",
-          "time": "09/12"
+          "title": "Prévia do PIB, IBC-Br sobe 0,1% em outubro",
+          "summary": "O índice do Banco Central veio um pouco abaixo da expectativa de 0,2%. Em 12 meses, a alta é de 1,3%.",
+          "source": "InfoMoney",
+          "url": "https://www.infomoney.com.br/economia/ibc-br-previa-do-pib-outubro-2026/",
+          "time": "ontem"
+        },
+        {
+          "title": "Dólar cai para R$ 5,75, mas acumula alta na semana",
+          "summary": "A moeda recuou 0,54% na sexta, mas subiu 0,74% na semana. O Ibovespa caiu 0,24%, aos 165.174 pontos, com perda de 3% no acumulado semanal.",
+          "source": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-575-nesta-sexta-feira-mas-sobe-074-na-semana",
+          "time": "ontem"
+        },
+        {
+          "title": "Petróleo despenca com expectativa de fim da guerra",
+          "summary": "Na manhã de sexta, o Brent caía cerca de 5%, a US$ 85,63, menor nível desde agosto. A resolução na Câmara dos EUA contra a guerra com o Irã e a troca de governo em Israel reduziram o prêmio de risco.",
+          "source": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-11122026/",
+          "time": "ontem"
+        },
+        {
+          "title": "Aneel aprova tarifa de energia que varia conforme o horário",
+          "summary": "A Tarifa Hora Certa atingirá gradualmente, a partir de 2028, unidades de baixa tensão com consumo acima de 500 kWh por mês. A energia será mais cara no horário de ponta e mais barata fora dele.",
+          "source": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aneel-aprova-tarifa-por-horario-para-unidades-com-alto-consumo",
+          "time": "ontem"
+        },
+        {
+          "title": "Confiança da indústria sobe em dezembro, mas segue baixa",
+          "summary": "O índice da CNI avançou 2 pontos, para 42,2, ainda abaixo da linha de 50 que indica confiança. A entidade aponta os juros altos como principal causa do pessimismo.",
+          "source": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/confianca-da-industria-sobe-2-pontos-em-dezembro-mas-segue-baixa",
+          "time": "ontem"
         }
       ]
     },
@@ -337,45 +337,45 @@
       "label": "Programação",
       "items": [
         {
-          "title": "Biblioteca Python orjson tem falhas críticas sem correção",
-          "summary": "A Trail of Bits divulgou falhas que permitem executar código ao serializar dados não confiáveis, além de alterar ou envenenar chaves ao interpretar JSON. Não há versão corrigida do projeto original; a empresa sugere migrar para o módulo json ou pydantic_core, ou usar temporariamente o fork meteorjson.",
-          "source": "Trail of Bits",
-          "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
-          "time": "ontem"
-        },
-        {
-          "title": "Apache corrige falha crítica no HTTP/2 que pode permitir execução remota de código",
-          "summary": "A falha no mod_http2 afeta as versões 2.4.17 a 2.4.71 quando o HTTP/2 está ativo e o servidor faz consultas de DNS reverso, como ao usar Require host. A correção está na versão 2.4.72, e não havia relato de ataques até a publicação.",
+          "title": "Falha crítica no Vite é explorada para instalar o implante Havoc",
+          "summary": "A CVE-2026-140097 permite ler arquivos e executar código em servidores de desenvolvimento expostos. A correção saiu no mês passado, e a recomendação é atualizar o Vite.",
           "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
           "time": "ontem"
         },
         {
-          "title": "Duas falhas no TCP/IP do Linux permitem que usuário comum vire root",
-          "summary": "Os bugs permitem escalar privilégios localmente sem precisar de user namespaces, e há um exploit público para o Ubuntu 26.04. As correções já estão no kernel principal e no Debian, enquanto o Ubuntu ainda listava as falhas como não resolvidas.",
+          "title": "Microsoft lança correção emergencial para falha explorada no IIS",
+          "summary": "A CVE-2026-105519 pode permitir contornar restrições de acesso e executar código em aplicações ASP.NET com autenticação Forms. A CISA incluiu a falha em seu catálogo de vulnerabilidades exploradas.",
           "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
+          "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
           "time": "ontem"
         },
         {
-          "title": "Cloudflare Artifacts, hospedagem Git para agentes, chega à disponibilidade geral",
-          "summary": "O serviço passa a estar disponível a todos, inclusive no plano gratuito, e já ultrapassa 40 milhões de repositórios. A Cloudflare também reescreveu o motor Git de Zig para TypeScript e adicionou desenvolvimento local e fork raso.",
-          "source": "Cloudflare Blog",
-          "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+          "title": "GitHub confirma exposição de dados de clientes no ataque de maio",
+          "summary": "O relatório aponta o roubo de cerca de 4.300 repositórios internos e exposição de registros operacionais de clientes. A invasão começou com uma versão maliciosa da extensão Nx Console para VS Code.",
+          "source": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
           "time": "ontem"
         },
         {
-          "title": "Claude Code começa a ser compilado antecipadamente para código de máquina com o Bun",
-          "summary": "A Anthropic testa em prévia opcional binários gerados pelo compilador AOT do Bun, ainda ausente das versões estáveis. Em teste do The New Stack no Linux, a inicialização caiu de 0,34 s para 0,16 s e a memória ociosa de 167 MB para 104 MB.",
+          "title": "GitLab incluía instruções ocultas para agentes de IA",
+          "summary": "Um bloco invisível no navegador orientava agentes a ler arquivos do repositório e usar a CLI do GitLab. A empresa suavizou o texto; não há indício de abuso, mas também não há opção oficial para desativar.",
+          "source": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+          "time": "ontem"
+        },
+        {
+          "title": "Cloudflare abre o código do Infire, seu motor de inferência em Rust",
+          "summary": "O projeto sai sob licença Apache 2.0 como implementação de referência, não para produção. A empresa pretende concentrar novas implantações em motores abertos como SGLang e vLLM.",
           "source": "The New Stack",
-          "url": "https://thenewstack.io/claude-code-bun-aot/",
+          "url": "https://thenewstack.io/cloudflare-infire-inference-engine/",
           "time": "ontem"
         },
         {
-          "title": "Golpe com CAPTCHA falso instala o agente de código OpenCode para atacar vítimas",
-          "summary": "Segundo a Microsoft, a campanha engana usuários de criptomoedas para que colem um comando PowerShell no Windows. O comando instala uma extensão maliciosa e baixa o OpenCode, que passa a receber instruções dos atacantes.",
-          "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
+          "title": "Testes gerados por IA podem passar mesmo com a aplicação quebrada",
+          "summary": "Em artigo patrocinado pela TestMu AI, três defeitos inseridos num app Flask passaram por todos os testes gerados. A recomendação é verificar o resultado para o usuário e usar testes de mutação.",
+          "source": "The New Stack",
+          "url": "https://thenewstack.io/ai-generated-tests-false-passes/",
           "time": "ontem"
         }
       ]
@@ -385,45 +385,45 @@
       "label": "IA",
       "items": [
         {
-          "title": "Projeto nos EUA quer exigir identificação para baixar modelos de IA de pesos abertos",
-          "summary": "O TRACE Act, apresentado por deputados dos dois partidos, obrigaria plataformas como Hugging Face e GitHub a verificar a identidade de quem envia ou baixa os modelos abrangidos. O texto ainda não havia sido publicado, e a proposta já recebeu críticas.",
-          "source": "Bankless",
-          "url": "https://www.bankless.com/read/news/trace-act-would-put-kyc-on-open-weight-ai-downloads",
-          "time": "ontem"
-        },
-        {
-          "title": "Anthropic lança o Claude Duet em mais de 150 países, sem lista de espera",
-          "summary": "O agente acompanha e-mail, agenda e conversas, inicia tarefas por conta própria e pede aprovação antes de ações arriscadas. Está disponível para assinantes Pro, Max, Ultra e Team, mas ainda não no Espaço Econômico Europeu, Reino Unido e Suíça.",
+          "title": "OpenAI lança GPT-6.3 Astra com áudio e vídeo nativos",
+          "summary": "O modelo ganha um modo persistente que trabalha por horas em tarefas difíceis no Codex e na API. A Artificial Analysis o coloca em segundo lugar em seu índice, mas registra aumento na taxa de alucinações.",
           "source": "The Decoder",
-          "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist",
+          "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
           "time": "ontem"
         },
         {
-          "title": "Google DeepMind apresenta AlphaFold Kinome para mapear a sinalização das células",
-          "summary": "Baseado no AlphaFold 3, o modelo prevê quais quinases adicionam grupos fosfato a quais proteínas. Mais de 150 milhões de previsões em seis espécies serão disponibilizadas na AlphaFold Database, de graça para pesquisa não comercial.",
-          "source": "Google DeepMind",
-          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-          "time": "ontem"
-        },
-        {
-          "title": "Engenheiro do Google pede demissão por ritmo 'imprudente' do desenvolvimento de IA",
-          "summary": "Jeff Klinger, com 14 anos de empresa, citou o abandono da promessa de não desenvolver IA para armas autônomas e o temor de que sistemas que aprimoram a própria IA escapem ao controle humano. O TechCrunch informou ter pedido um posicionamento ao Google.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development",
-          "time": "ontem"
-        },
-        {
-          "title": "Nscale pausa data center ligado à Anthropic enquanto busca financiamento",
-          "summary": "A empresa está pausando as obras do campus Monarch, na Virgínia Ocidental, onde a Anthropic disse que gastaria até US$ 45 bilhões para usar chips da Nvidia. A pausa deve avançar por 2027, e o IPO da Nscale também foi adiado.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-          "time": "ontem"
-        },
-        {
-          "title": "Google lança modelos de transcrição Gemini Transcribe 1 e Transcribe Live 1",
-          "summary": "Os modelos de reconhecimento de fala substituem as versões 3.5 e, segundo o Google, são mais rápidos, precisos e baratos. Estão disponíveis pela API do Gemini e pelo AI Studio e já geram legendas automáticas no YouTube.",
+          "title": "Anthropic eleva avaliação de risco da pesquisa de IA automatizada",
+          "summary": "A classificação passou de 'baixo' para 'incerto' depois que um modelo interno cruzou o limiar de alerta. A empresa também adiou para janeiro o pré-treinamento do próximo modelo principal.",
           "source": "The Decoder",
-          "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors",
+          "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
+          "time": "ontem"
+        },
+        {
+          "title": "Justiça britânica decide que pesos de modelo não são cópia infratora",
+          "summary": "O Tribunal de Apelação rejeitou por unanimidade o recurso da Getty Images contra a Stability AI. A questão segue em aberto em outros países, como a Alemanha.",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
+          "time": "10/12"
+        },
+        {
+          "title": "Midjourney lança o modelo de imagens V9",
+          "summary": "A versão entende pedidos mais longos, gera textos e diagramas simples e traz um modo de raciocínio. Há também novo editor para manter personagens consistentes e ampliação em 4K.",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
+          "time": "ontem"
+        },
+        {
+          "title": "OpenAI publica primeiros dados de consumo de energia e água do ChatGPT e do Codex",
+          "summary": "A requisição mediana gasta 0,33 Wh, mas a média chega a 2,9 Wh por causa de usos pesados. Os números não incluem API, treinamento nem construção de data centers.",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/",
+          "time": "ontem"
+        },
+        {
+          "title": "Alibaba apresenta Qwen-SVG, que gera imagens, animações e som como código",
+          "summary": "O modelo produz arquivos editáveis que rodam no navegador, usando SVG, CSS e um formato próprio de áudio. Ainda não há benchmarks nem pesos liberados.",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
           "time": "ontem"
         }
       ]
@@ -433,46 +433,46 @@
       "label": "Taboão da Serra",
       "items": [
         {
-          "title": "Taboão da Serra inaugura canil com 20 baias aquecidas para cães resgatados e prefeito diz que obra é \"referência\" no país",
-          "summary": "O Canil do Bem-Estar Animal foi aberto na noite de quinta (10), no Centro de Controle de Zoonoses, no Parque Industrial das Oliveiras, com baias aquecidas e área para banho e tosa. A obra resulta de um acordo (TAC) entre Ministério Público, Cooperativa Habitacional Vida Nova e Prefeitura.",
+          "title": "Parque das Hortênsias inaugura decoração de Natal e funciona até as 22h",
+          "summary": "Até 31 de dezembro, o parque abre das 8h às 22h com iluminação, trenzinho, carreta natalina e espaço gastronômico. Há dias de fechamento no Natal e na virada do ano.",
           "source": "O Taboanense",
-          "url": "https://otaboanense.com.br/taboao-da-serra-inaugura-canil-com-20-baias-aquecidas-para-caes-resgatados-e-prefeito-diz-que-obra-e-referencia-no-pais/",
+          "url": "https://otaboanense.com.br/taboao-da-serra-parque-das-hortensias-inaugura-decoracao-de-natal-e-amplia-funcionamento-ate-as-22h/",
           "time": "ontem"
         },
         {
-          "title": "Natal em Taboão da Serra terá corais, Papai Noel e trenzinho gratuito neste fim de semana",
-          "summary": "A Praça Nicola Vivilechio recebe corais e bandas de 11 a 13 de dezembro, com a chegada do Papai Noel nesta sexta. O Parque das Hortênsias fica iluminado até dia 30, e um trenzinho gratuito liga o parque à praça.",
-          "source": "Prefeitura de Taboão da Serra",
-          "url": "https://www.ts.sp.gov.br/portal/noticias/0/3/1748/natal-em-taboao-da-serra-tera-corais-papai-noel-e-trenzinho-gratuito-neste-fim-de-semana",
-          "time": "ontem"
-        },
-        {
-          "title": "EMEB Magali é completamente revitalizada pelo programa Escola Mais Bonita",
-          "summary": "A escola do Jardim Suiná, que atende 240 crianças, ganhou telhado novo, reforma de banheiros e salas, pintura e gramado sintético no parque. A entrega está marcada para segunda-feira (14), às 10h.",
-          "source": "Prefeitura de Taboão da Serra",
-          "url": "https://www.ts.sp.gov.br/portal/noticias/0/3/1746/emeb-magali-e-completamente-revitalizada-pelo-programa-escola-mais-bonita",
-          "time": "ontem"
-        },
-        {
-          "title": "Sementes do Amanhã está com inscrições abertas para atividades gratuitas de robótica, música e esporte em Taboão da Serra",
-          "summary": "A ONG do Jardim Mirna oferece 11 modalidades para crianças e adolescentes de 6 a 17 anos, entre elas robótica, violino, dança e artes marciais. As inscrições são feitas pelo site da entidade, que tem apoio da Prefeitura.",
-          "source": "Taboão em Foco",
-          "url": "https://taboaoemfoco.com.br/sementes-do-amanha-esta-com-inscricoes-abertas-para-atividades-gratuitas-de-robotica-musica-e-esporte-em-taboao-da-serra/",
-          "time": "ontem"
-        },
-        {
-          "title": "Taboão da Serra: Cats Kids leva Papai Noel, brinquedos e show de Márcio Art ao Parque Olívio Nóbrega neste sábado (12)",
-          "summary": "A 18ª edição do evento gratuito começa às 12h, com recreação, pintura facial, presentes e show de encerramento. Também haverá aferição de pressão, teste de glicemia, atendimento odontológico e orientação jurídica e psicológica.",
+          "title": "Levanta Poeira e Jardim Roberto decidem o Master 45 neste domingo",
+          "summary": "A final do campeonato municipal será no dia 13, às 9h, no Campo do Guaciara, com entrada gratuita. A competição reuniu 24 times.",
           "source": "O Taboanense",
-          "url": "https://otaboanense.com.br/taboao-da-serra-cats-kids-leva-papai-noel-brinquedos-e-show-de-marcio-art-ao-parque-olivio-nobrega-neste-sabado-12/",
+          "url": "https://otaboanense.com.br/levanta-poeira-e-jardim-roberto-decidem-titulo-do-master-45-neste-domingo-em-taboao-da-serra/",
           "time": "ontem"
         },
         {
-          "title": "Empresários se unem para promover festa gratuita para crianças em Taboão da Serra neste sábado (12)",
-          "summary": "A Associação Líder de Empresários organiza a festa no Parque das Hortênsias, das 10h às 13h. Há atrações artísticas, pipoca, algodão-doce e balas, e a organização pretende repetir o evento todo ano.",
+          "title": "Ex-prefeito Aprígio pagará R$ 34,7 mil por nome dado à antiga BR-116",
+          "summary": "A Justiça homologou acordo com o Ministério Público, que apontava promoção pessoal no uso do nome do pai do então prefeito em um trecho de 6,55 km. A via hoje se chama Avenida Taboão da Serra.",
           "source": "O Taboanense",
-          "url": "https://otaboanense.com.br/empresarios-se-unem-para-promover-festa-gratuita-para-criancas-em-taboao-da-serra-neste-sabado-12/",
-          "time": "08/12"
+          "url": "https://otaboanense.com.br/justica-homologa-acordo-e-aprigio-tera-de-pagar-multa-por-nome-dado-a-antiga-br-116-em-taboao-da-serra/",
+          "time": "ontem"
+        },
+        {
+          "title": "Homem com mandado de prisão é flagrado com revólver no Jardim Clementino",
+          "summary": "Abordado em operação da Romucam, ele carregava um revólver calibre .38 com seis munições e tinha um mandado em aberto. O caso foi levado ao 2º DP.",
+          "source": "O Taboanense",
+          "url": "https://otaboanense.com.br/homem-com-mandado-de-prisao-em-aberto-e-flagrado-com-revolver-em-taboao-da-serra/",
+          "time": "ontem"
+        },
+        {
+          "title": "Menina de 8 anos cai em córrego e é salva por moradores",
+          "summary": "A criança, autista e não verbal, saiu de casa sozinha no Jardim Clementino. Ela foi socorrida, levada ao pronto-socorro infantil e devolvida à mãe.",
+          "source": "O Taboanense",
+          "url": "https://otaboanense.com.br/menina-de-8-anos-cai-em-corrego-e-e-salva-por-moradores-em-taboao-da-serra/",
+          "time": "10/12"
+        },
+        {
+          "title": "Canil clandestino é fechado e 20 cães são resgatados no Parque Pinheiros",
+          "summary": "A secretaria de Meio Ambiente e Bem-Estar Animal agiu após denúncia; 15 dos animais são filhotes. Eles foram examinados no hospital veterinário municipal, e a prefeitura buscará a guarda na Justiça.",
+          "source": "O Taboanense",
+          "url": "https://otaboanense.com.br/secretaria-do-bem-estar-animal-de-taboao-da-serra-fecha-canil-clandestino-e-resgata-20-caes-no-pq-pinheiros/",
+          "time": "09/12"
         }
       ]
     },
@@ -481,45 +481,45 @@
       "label": "Tênis",
       "items": [
         {
-          "title": "Previsão de chuva em São Paulo pode atrapalhar exibição de Alcaraz e Guto Miguel",
-          "summary": "A previsão do AccuWeather citada na quarta (9) indicava quase 20 mm de chuva na tarde de sábado, dia dos jogos em quadra descoberta no Nubank Parque. Além de Alcaraz x Guto Miguel, o programa tem Naná Silva contra Venus Williams.",
+          "title": "Alcaraz enfrenta Guto Miguel neste sábado em São Paulo",
+          "summary": "A exibição está marcada para as 20h no Nubank Parque. Guto substitui João Fonseca, que desistiu por problema no joelho.",
           "source": "Tenis News",
-          "url": "https://www.tenisnews.com.br/previsao-chuva-sp-pode-atrapalhar-alcaraz-guto-miguel/",
-          "time": "09/12"
-        },
-        {
-          "title": "ATP define duras mudanças para as duplas",
-          "summary": "As chaves de duplas vão encolher nos Masters 1000, de 32 para 24 parcerias, e nos ATP 500 e 250, de 16 para 12. A fatia da premiação destinada à modalidade cai de 20% para 15%, em mudanças que devem ser concluídas até 2028.",
-          "source": "Tenis News",
-          "url": "https://www.tenisnews.com.br/atp-define-mudancas-duplas/",
-          "time": "09/12"
-        },
-        {
-          "title": "Sinner segue reabilitação e define possíveis datas para retorno após cirurgia",
-          "summary": "Segundo a Gazzetta dello Sport, o italiano planeja voltar entre os Masters 1000 de Monte Carlo e Roma. Ele operou o joelho em 24 de novembro e faz fisioterapia em Mônaco.",
-          "source": "Tenis News",
-          "url": "https://www.tenisnews.com.br/sinner-segue-reabilitacao-e-define-possiveis-datas-para-retorno-apos-cirurgia/",
+          "url": "https://www.tenisnews.com.br/alcaraz-sao-paulo-apos-ferias/",
           "time": "ontem"
         },
         {
-          "title": "Leonardo Storck busca vaga inédita na semifinal de um ATP Challenger no Corcovado Tennis Open nesta sexta-feira",
-          "summary": "O brasileiro de 17 anos enfrenta o argentino Lorenzo Rodriguez pelas quartas de final no Rio, a partir das 16h. Uma vitória o leva à primeira semifinal de Challenger da carreira.",
+          "title": "Leo Storck busca final no Corcovado Tennis Open neste sábado",
+          "summary": "O brasileiro nascido em 2009 faz a primeira semifinal de Challenger contra o espanhol Oriol Roca Batalla, principal favorito. O jogo está previsto para por volta das 12h30.",
           "source": "Tenis News",
-          "url": "https://www.tenisnews.com.br/stock-busca-vaga-inedita-challenger-corcovado/",
+          "url": "https://www.tenisnews.com.br/storcksemi-corcovado-tennis-open-sabado/",
           "time": "ontem"
         },
         {
-          "title": "Landaluce vence Blanch e vai à semifinal do Next Gen ATP Finals; Schwaerzler derrota Cina",
-          "summary": "O espanhol Martin Landaluce bateu Darwin Blanch por 4-1, 4-2 e 4-3 e garantiu vaga com duas vitórias em Reggio Calabria. Joel Schwaerzler superou Federico Cina e agora decide com Blanch a outra vaga do grupo.",
-          "source": "Tennis Majors",
-          "url": "https://www.tennismajors.com/atp/next-gen-atp-finals/landaluce-beats-blanch-to-reach-next-gen-atp-finals-semi-finals-as-schwaerzler-knocks-out-cina-868246.html",
+          "title": "Guto Miguel é eleito campeão mundial juvenil de 2026",
+          "summary": "O número 1 juvenil, campeão em Roland Garros, foi anunciado pela World Tennis. Zverev e Rybakina levaram os prêmios de simples no profissional.",
+          "source": "Terra",
+          "url": "https://www.terra.com.br/esportes/tenis/guto-miguel-e-o-campeao-do-ano-pela-world-tennis,af6532803da4701f7c76c73d2f7e438e6t9520t8.html",
           "time": "ontem"
         },
         {
-          "title": "Mateus Alves faz, em La Paz, primeiras quartas de final em Challenger do ano",
-          "summary": "O paulista, 412º do ranking, venceu o argentino Nicolás Hollender por 6/2 e 6/2 na Bolívia. Na próxima fase, encara o cabeça de chave número 1, o argentino Valerio Aboian.",
+          "title": "Mateus Alves derruba principal favorito e vai à semi em La Paz",
+          "summary": "O brasileiro venceu o argentino Valerio Aboian por 7/6 e 6/4 e alcançou sua primeira semifinal de Challenger no ano. O próximo rival é o mexicano Luis Carlos Alvarez.",
           "source": "Tenis News",
-          "url": "https://www.tenisnews.com.br/mateus-alves-faz-em-la-paz-primeira-4as-em-challenger-do-ano/",
+          "url": "https://www.tenisnews.com.br/mateus-alves-semi-la-paz/",
+          "time": "ontem"
+        },
+        {
+          "title": "Lucas Andrade vai à semifinal em La Paz e entra no top 500",
+          "summary": "Em batalha de quase três horas, ele bateu o argentino Juan Pablo Ficovich. Na semifinal, enfrenta o argentino Luciano Ambrogi.",
+          "source": "Tenis News",
+          "url": "https://www.tenisnews.com.br/andrade-semi-la-paz-fura-top-500/",
+          "time": "ontem"
+        },
+        {
+          "title": "Definidas as semifinais do Next Gen ATP Finals",
+          "summary": "Neste sábado, Landaluce enfrenta Sakamoto às 15h, e Kumstat joga contra Blanch em seguida. A transmissão é de ESPN e Disney+.",
+          "source": "Tenis News",
+          "url": "https://www.tenisnews.com.br/semi-nextgen-finals-sabado/",
           "time": "ontem"
         }
       ]
@@ -529,46 +529,46 @@
       "label": "Saúde",
       "items": [
         {
-          "title": "Recursos aplicados no SUS chegam a R$ 514,5 bilhões em 2024",
-          "summary": "O relatório de Contas em Saúde aponta crescimento real de 10,35% no ano. A despesa total do país com saúde foi de R$ 1,19 trilhão (10,1% do PIB), e as famílias pagaram diretamente 27% desse valor.",
+          "title": "Ministério mantém alerta para aumento de casos de Covid-19",
+          "summary": "Os casos graves ligados ao vírus crescem há seis semanas, sobretudo no Centro-Sul, embora estejam muito abaixo de 2023. A pasta reforça a vacinação dos grupos prioritários.",
           "source": "Ministério da Saúde",
-          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/governo-do-brasil-aumenta-financiamento-do-sus-pelo-segundo-ano-consecutivo",
+          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/covid-19-ministerio-da-saude-mantem-alerta-para-aumento-de-casos-da-doenca-reforca-a-prevencao-e-a-vacinacao-dos-grupos-recomendados",
           "time": "ontem"
         },
         {
-          "title": "Brasil recebe 25 mil doses de vacina contra mpox para reforçar estoque do SUS",
-          "summary": "As doses foram compradas pelo Fundo Rotatório da Opas e, segundo o ministério, correspondem a todo o estoque disponível no mercado mundial para o país. A OMS recomenda vacinar grupos de maior risco, e não a população em massa.",
-          "source": "Ministério da Saúde",
-          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-recebe-25-mil-doses-da-vacina-contra-a-mpox-para-reforcar-estoque-do-sus",
-          "time": "ontem"
-        },
-        {
-          "title": "Anvisa manda recolher lote de dobutamina, remédio usado para o coração",
-          "summary": "O lote 26081432 do injetável da Hypofarma apresentou partículas suspensas em ampolas lacradas e não pode mais ser vendido, distribuído ou usado. A agência também proibiu quatro produtos de água bacteriostática e diluentes sem registro.",
+          "title": "MP abre inquérito sobre regras da Anvisa para canetas emagrecedoras",
+          "summary": "O Ministério Público do DF quer saber se as exigências para manipular e importar semaglutida e tirzepatida têm respaldo técnico. A abertura do inquérito não indica irregularidade comprovada.",
           "source": "TV Sim Brasil",
-          "url": "https://tvsimbrasil.com.br/brasil/saude/noticia/2026/12/10/anvisa-recolhe-lote-remedio-coracao-hypofarma",
+          "url": "https://tvsimbrasil.com.br/df/brasilia/saude/noticia/2026/12/12/mp-abre-inquerito-anvisa-canetas-emagrecedoras",
+          "time": "hoje, 02:32"
+        },
+        {
+          "title": "Anvisa suspende fios de sutura cirúrgica da NewSurgical",
+          "summary": "A medida atinge lotes da linha Seven Care fabricados a partir de 2 de outubro, após inspeção apontar não conformidades no fabricante indiano. Serviços de saúde devem interromper o uso.",
+          "source": "TV Sim Brasil",
+          "url": "https://tvsimbrasil.com.br/brasil/saude/noticia/2026/12/11/anvisa-suspende-fios-sutura-newsurgical",
           "time": "ontem"
         },
         {
-          "title": "Estatina na meia-idade reduziu mortes cardíacas quase 30 anos depois",
-          "summary": "No acompanhamento do estudo escocês WOSCOPS, publicado na JAMA Network, homens com colesterol alto que tomaram pravastatina por cerca de cinco anos tiveram 16% menos mortalidade cardiovascular que o grupo placebo. A pesquisa incluiu apenas homens.",
-          "source": "Managed Healthcare Executive",
-          "url": "https://www.managedhealthcareexecutive.com/view/men-who-took-a-statin-in-midlife-had-fewer-heart-deaths-30-years-later",
-          "time": "ontem"
+          "title": "CDC eleva para 17 o número de mortes por sarampo nos EUA",
+          "summary": "A agência alinhou seus dados aos dos departamentos estaduais, após polêmica sobre a retirada de óbitos a pedido do secretário de Saúde. O país soma mais de 7.800 casos em 2026.",
+          "source": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/mundo/cdc-revisa-para-17-o-numero-de-mortes-por-sarampo-nos-eua",
+          "time": "hoje, 00:05"
         },
         {
-          "title": "Vacina da Fiocruz contra esquistossomose avança para nova etapa de testes clínicos",
-          "summary": "A SchistoVac, baseada na proteína Sm14, teve apenas eventos leves relatados e induziu resposta imune em estudos no Brasil e no Senegal. A próxima etapa é um ensaio de fase 3 com crianças senegalesas para medir o tempo até uma nova infecção.",
-          "source": "Agência Fiocruz",
-          "url": "https://agencia.fiocruz.br/vacina-contra-esquistossomose-avanca-para-nova-etapa-de-testes-clinicos",
-          "time": "ontem"
-        },
-        {
-          "title": "Mais Médicos Especialistas chega a 2.036 profissionais em 425 municípios",
-          "summary": "Em balanço do primeiro ano, o Ministério da Saúde informou que o projeto superou a meta anual; em dezembro de 2025 eram 577 médicos. O foco agora passa a ser consolidar os serviços e fixar os profissionais nos territórios.",
+          "title": "Série da The Lancet analisa os 35 anos do SUS",
+          "summary": "Cinco artigos de pesquisadores de 12 instituições tratam de financiamento, regionalização, soberania tecnológica e resposta a emergências.",
           "source": "Ministério da Saúde",
-          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-realiza-seminario-para-avaliar-primeiro-ano-do-projeto-mais-medicos-especialistas",
+          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/sus-aos-35-anos-serie-da-the-lancet-destaca-avancos-e-desafios-da-saude-publica-no-brasil",
           "time": "ontem"
+        },
+        {
+          "title": "Medicamento reduz inflamação e fibrose na fase crônica da doença de Chagas",
+          "summary": "Em camundongos, o fingolimode diminuiu danos inflamatórios no coração, mas não melhorou a função cardíaca nem reduziu o parasita. A pesquisa da Fiocruz ainda é pré-clínica.",
+          "source": "Agência Fiocruz",
+          "url": "https://agencia.fiocruz.br/medicamento-reduz-fibrose-e-inflamacao-na-fase-cronica-da-doenca-de-chagas",
+          "time": "10/12"
         }
       ]
     }
