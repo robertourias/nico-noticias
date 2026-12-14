@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-13T03:19:46-03:00",
+  "updatedAt": "2026-12-14T03:20:58-03:00",
   "markets": {
-    "asOf": "Fechamento de 11/12 · cripto às 13:35 de 12/12",
+    "asOf": "Fechamento de 11/12 · cripto às 02:09 de 14/12",
     "items": [
       {
         "id": "ibov",
@@ -54,30 +54,30 @@
       {
         "id": "btc",
         "label": "BTC",
-        "value": "US$ 48.186",
-        "change": 3.17
+        "value": "US$ 47.337",
+        "change": -2.27
       },
       {
         "id": "eth",
         "label": "ETH",
-        "value": "US$ 1.471",
-        "change": 1.95
+        "value": "US$ 1.475",
+        "change": -0.86
       },
       {
         "id": "sol",
         "label": "SOL",
-        "value": "US$ 57,98",
-        "change": 1.6
+        "value": "US$ 57,97",
+        "change": -0.7
       }
     ]
   },
   "weather": {
-    "date": "2026-12-13",
-    "condition": "parcialmente nublado, com trovoadas",
-    "min": 19,
-    "max": 29,
-    "rainChance": 80,
-    "rainMm": 3.1,
+    "date": "2026-12-14",
+    "condition": "parcialmente nublado, com chuva fraca",
+    "min": 20,
+    "max": 31,
+    "rainChance": 40,
+    "rainMm": 0.1,
     "uv": 11,
     "source": "Meteored",
     "url": "https://www.meteored.com.br/sao-paulo.htm"
@@ -88,88 +88,88 @@
       "label": "Notícias",
       "items": [
         {
-          "title": "Lula diz que enviará projeto contra supersalários ao Congresso na segunda",
-          "summary": "O presidente afirmou em live que mandará na segunda-feira (14) um projeto para acabar com os supersalários no funcionalismo. Ele também defendeu uma reforma do Judiciário e reconheceu que o tema deve enfrentar resistências, inclusive dentro do PT.",
-          "source": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/politica/lula-diz-que-enviara-projeto-contra-supersalarios-ao-congresso-na-segunda",
-          "time": "ontem"
-        },
-        {
-          "title": "Nos EUA, Lula deve receber sindicalistas e ter reuniões com outros países",
-          "summary": "O presidente deve viajar neste domingo para a cúpula do G20 em Miami, marcada para os dias 14 e 15. A agenda inclui encontro com dirigentes sindicais americanos, bilateral com Xi Jinping e reunião trilateral com os líderes do Canadá e do México.",
-          "source": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/nos-eua-lula-deve-receber-sindicalistas-e-ter-reunioes-com-outros-paises/",
-          "time": "ontem"
-        },
-        {
-          "title": "Covid-19 já responde por 58% das mortes por síndromes respiratórias no país",
-          "summary": "Nas últimas quatro semanas epidemiológicas, a Covid-19 representou 35,7% dos casos de síndrome respiratória aguda grave e 58% das mortes. O avanço se concentra no Centro-Sul e começa a chegar ao Nordeste, e a orientação é que grupos de risco mantenham a vacinação em dia.",
+          "title": "Dino antecipa voto para manter início da jornada 5x2 em 16 de dezembro",
+          "summary": "O ministro do STF votou para manter a data de início da transição para a jornada de 42 horas semanais, com dois dias de descanso remunerado e sem redução de salário. O julgamento no plenário virtual vai de segunda a terça-feira, e os demais ministros ainda precisam votar.",
           "source": "InfoMoney",
-          "url": "https://www.infomoney.com.br/brasil/covid-19-ja-responde-por-58-das-mortes-por-sindromes-respiratorias-no-pais/",
+          "url": "https://www.infomoney.com.br/politica/dino-antecipa-voto-para-manter-inicio-da-jornada-5x2-em-16-de-dezembro/",
           "time": "ontem"
         },
         {
-          "title": "Naufrágio no RS: sobrevivente morre 2 dias após resgate",
-          "summary": "Ednilson Paulo da Silva, de 53 anos, mestre do pesqueiro Alalunga V, morreu no Hospital Tramandaí em decorrência de rabdomiólise grave. Quinze tripulantes seguem desaparecidos, e Marinha e Força Aérea mantêm as buscas.",
+          "title": "Lula já está em Miami para encontro do G20",
+          "summary": "O presidente chegou no domingo para a cúpula, que acontece nesta segunda e terça-feira, e deixou Geraldo Alckmin no comando interino do Executivo. Ele deve se reunir com Xi Jinping, Mark Carney e Claudia Sheinbaum; não há encontro direto previsto com Donald Trump.",
           "source": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/brasil/naufragio-no-rs-sobrevivente-morre-2-dias-apos-resgate",
+          "url": "https://sbtnews.sbt.com.br/noticia/mundo/lula-ja-esta-em-miami-para-encontro-do-g20",
+          "time": "hoje, 01:51"
+        },
+        {
+          "title": "Equipes de resgate encontram mais dois corpos após explosões na Sérvia",
+          "summary": "O número de mortos nas explosões em uma fábrica de explosivos em Baric, perto de Belgrado, subiu para 13, com mais de 1.700 feridos. Cerca de 6 mil moradores foram retirados, e o ministro da Defesa disse que sabotagem não pode ser descartada.",
+          "source": "Jovem Pan",
+          "url": "https://jovempan.com.br/mundo/equipes-de-resgate-encontram-mais-dois-corpos-apos-explosoes-na-servia/",
           "time": "ontem"
         },
         {
-          "title": "Rio terá revistas nos acessos às praias durante o verão",
-          "summary": "A prefeitura inicia neste domingo uma operação de 60 dias, com 2 mil agentes por fim de semana. A fiscalização nos acessos busca barrar armas, objetos cortantes, drogas, fogos de artifício e aparelhos sonoros.",
+          "title": "Barco que naufragou no RS com 25 pessoas já sofreu acidente em SC",
+          "summary": "Segundo a Marinha, o pesqueiro Alalunga V se envolveu em um acidente em 2009 no canal do Rio Itajaí-Açu, depois passou por reforma e teve vistoria aprovada em outubro deste ano. A Marinha, com apoio da FAB, coordena as buscas, e as causas do naufrágio atual seguem sob investigação.",
           "source": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/brasil/rio-revistas-acessos-praias-operacao-verao",
+          "url": "https://sbtnews.sbt.com.br/noticia/brasil/barco-que-naufragou-no-rs-com-25-pessoas-ja-sofreu-acidente-em-sc",
           "time": "ontem"
         },
         {
-          "title": "Ex-presidente José Sarney é internado para tratar infecção urinária",
-          "summary": "Sarney, de 96 anos, está internado em São Luís e recebe antibiótico intravenoso. Segundo o hospital, ele está em bom estado geral, mas não há previsão de alta.",
-          "source": "InfoMoney",
-          "url": "https://www.infomoney.com.br/brasil/ex-presidente-jose-sarney-e-internado-para-tratar-infeccao-urinaria/",
-          "time": "ontem"
-        },
-        {
-          "title": "Suspeito de matar prefeito de Rio Bonito é preso na Avenida Brasil",
-          "summary": "A Polícia Civil do Rio prendeu Valdemir Macedo, de 60 anos, suspeito de participar do assassinato do prefeito Marcos Abrahão. A polícia ainda procura o segundo envolvido e possíveis mandantes.",
-          "source": "Jovem Pan",
-          "url": "https://jovempan.com.br/brasil/suspeito-de-matar-prefeito-de-rio-bonito-e-preso-na-avenida-brasil/",
-          "time": "ontem"
-        },
-        {
-          "title": "Policial penal reage a assalto e é morto a tiros na rodovia Castello Branco",
-          "summary": "O agente estava de moto e à paisana quando foi abordado por três criminosos perto de Osasco. Um suspeito foi preso e outro identificado, segundo a Secretaria de Segurança Pública.",
-          "source": "InfoMoney",
-          "url": "https://www.infomoney.com.br/brasil/policial-penal-reage-a-assalto-e-e-morto-a-tiros-na-rodovia-castello-branco/",
-          "time": "ontem"
-        },
-        {
-          "title": "Irã diz que superpetroleiro com mais de 2 milhões de barris explodiu em Ormuz",
-          "summary": "Segundo a Marinha da Guarda Revolucionária, o navio explodiu e pegou fogo na noite de sexta-feira no sul do estreito, com danos graves à casa de máquinas. O nome e a bandeira da embarcação não foram divulgados.",
-          "source": "Jovem Pan",
-          "url": "https://jovempan.com.br/mundo/ira-diz-que-superpetroleiro-com-mais-de-2-milhoes-de-barris-explodiu-em-ormuz/",
-          "time": "ontem"
-        },
-        {
-          "title": "Janja anuncia Zeca Pagodinho, Xamã, Fafá de Belém e outros artistas na posse de Lula",
-          "summary": "A primeira-dama divulgou em live novos nomes para a festa da posse, marcada para 5 de janeiro de 2027. A lista inclui também Maria Rita, Gaby Amarantos, Nação Zumbi e Duda Beat.",
-          "source": "Jovem Pan",
-          "url": "https://jovempan.com.br/politica/janja-anuncia-zeca-pagodinho-xama-fafa-de-belem-e-outros-artistas-na-posse-de-lula-confira/",
-          "time": "ontem"
-        },
-        {
-          "title": "Cleitinho retira R$ 15 milhões em patrocínios para o Carnaval de BH",
-          "summary": "O governador eleito de Minas Gerais anunciou o corte dos repasses que seriam feitos pela estatal Codemge, citando a dívida do estado. Ele disse que vai buscar recursos na iniciativa privada.",
+          "title": "Justiça converte em preventiva prisão de suspeito de matar prefeito no RJ",
+          "summary": "Valdemir Macedo, acusado de matar o prefeito de Rio Bonito, Marcos Abrahão, teve a prisão convertida em preventiva após audiência de custódia no sábado. Ele foi preso na sexta-feira e, segundo a reportagem, confessou o crime.",
           "source": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/cleitinho-retira-r-15-milhoes-em-patrocinios-para-carnaval-de-bh/",
+          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/justica-converte-em-preventiva-prisao-de-suspeito-de-matar-prefeito-no-rj/",
           "time": "ontem"
         },
         {
-          "title": "Bondinho do Pão de Açúcar vence prêmio de melhor teleférico do mundo",
-          "summary": "A atração carioca venceu a categoria de teleféricos do World Travel Awards 2026, em cerimônia na Tanzânia. É o primeiro teleférico das Américas a conquistar o título.",
-          "source": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/blogs/cleber-rodrigues/nacional/brasil/bondinho-do-pao-de-acucar-vence-premio-de-melhor-teleferico-do-mundo/",
+          "title": "Doleiro da Lava Jato operou firma investigada no caso Dark Horse, diz PF",
+          "summary": "Documentos da PF apontam que Raphael Flores Rodriguez controlava as operações financeiras da ACX, que recebeu R$ 26,2 milhões da Entre Investimentos, empresa ligada pela reportagem ao financiamento do filme sobre Jair Bolsonaro. Os documentos não permitem saber se ele já comandava a ACX na época dos repasses; a coluna não localizou a defesa.",
+          "source": "Metrópoles",
+          "url": "https://www.metropoles.com/colunas/manoela-alcantara/doleiro-da-lava-jato-operou-firma-investigada-no-caso-dark-horse-diz-pf",
           "time": "ontem"
+        },
+        {
+          "title": "Papa Leão XIV anuncia criação de sete novos cardeais; veja os nomes",
+          "summary": "O consistório será em 22 de fevereiro de 2027, e entre os escolhidos estão religiosos de Paris, Londres, Nova York, Angola e Etiópia. Nenhum brasileiro está na lista.",
+          "source": "Jovem Pan",
+          "url": "https://jovempan.com.br/mundo/papa-leao-xiv-anuncia-criacao-de-sete-novos-cardeais-veja-os-nomes/",
+          "time": "ontem"
+        },
+        {
+          "title": "PCDF investiga falta de ambulância em torneio em que atleta morreu",
+          "summary": "Brian Meschick, de 31 anos, sofreu uma parada cardiorrespiratória durante um torneio de flag football na Vila Planalto, no Distrito Federal. A polícia apura se havia ambulância no local e se os organizadores exigiram exames médicos dos atletas.",
+          "source": "Metrópoles",
+          "url": "https://www.metropoles.com/distrito-federal/falta-de-ambulancia-em-torneio-que-atleta-morreu-e-investigada-pela-pcdf",
+          "time": "ontem"
+        },
+        {
+          "title": "Última grande chuva de meteoros de 2026 poderá ser vista no Brasil; saiba como observar",
+          "summary": "A chuva Geminídeas tem pico por volta das 2h desta segunda-feira e pode ser observada até o amanhecer, com melhores condições no Norte e Nordeste. A recomendação é procurar um local escuro e aberto; não é preciso usar telescópio.",
+          "source": "Jovem Pan",
+          "url": "https://jovempan.com.br/brasil/ultima-grande-chuva-de-meteoros-de-2026-podera-ser-vista-no-brasil-saiba-como-observar/",
+          "time": "ontem"
+        },
+        {
+          "title": "Mulheres negras são alvo de quase 60% das agressões físicas na política",
+          "summary": "Elas foram vítimas em 14 de 24 casos de agressão física contra mulheres cisgênero na política analisados pelo Observatório de Violência Política contra a Mulher, entre novembro de 2022 e outubro de 2024. O relatório aponta baixa responsabilização e falta de dados sistemáticos sobre a raça das vítimas.",
+          "source": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/mulheres-negras-sao-alvo-de-quase-60-das-agressoes-fisicas-na-politica/",
+          "time": "ontem"
+        },
+        {
+          "title": "Nunes Marques vota contra recurso de Bolsonaro em caso de inelegibilidade",
+          "summary": "O presidente do TSE e relator votou para barrar o envio ao STF de um recurso contra a condenação que tornou Jair Bolsonaro inelegível por oito anos. O julgamento é no plenário virtual, e os demais ministros podem votar até quinta-feira (17).",
+          "source": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/politica/nunes-marques-vota-contra-recurso-de-bolsonaro-em-caso-de-inelegibilidade",
+          "time": "12/12"
+        },
+        {
+          "title": "Saúde do presidente Daniel Ortega gera incerteza após relatos de internação",
+          "summary": "Veículos nicaraguenses relatam que Ortega, de 81 anos, estaria internado em estado grave em um hospital militar de Manágua. O governo não confirmou a informação, e ele não aparece em eventos oficiais desde 9 de novembro.",
+          "source": "Metrópoles",
+          "url": "https://www.metropoles.com/mundo/saude-do-presidente-daniel-ortega-gera-incerteza-apos-relatos-de-internacao",
+          "time": "12/12"
         }
       ]
     },
@@ -178,108 +178,108 @@
       "label": "Política",
       "items": [
         {
-          "title": "SENADORA DEFENDE FUNDO ELEITORAL!",
-          "summary": "O vídeo do canal de Kim Kataguiri aborda a defesa do fundo eleitoral feita por uma senadora. A descrição também convida o público a assinar um abaixo-assinado contra o que o canal chama de maior imposto do mundo.",
-          "source": "Kim Kataguiri",
-          "url": "https://www.youtube.com/watch?v=A-Kh59RETK4",
+          "title": "O próximo prefeito de São Paulo!",
+          "summary": "O vídeo do canal de Renan Santos tem como tema quem será o próximo prefeito de São Paulo. Segundo o título, trata-se de uma discussão sobre a sucessão na prefeitura da capital.",
+          "source": "Renan Santos",
+          "url": "https://www.youtube.com/watch?v=lwCv9mV30uI",
+          "time": "ontem"
+        },
+        {
+          "title": "RENAN SANTOS fala sobre JAVIER MILEI em entrevista",
+          "summary": "No trecho de uma entrevista a Marco Antonio Villa, Renan Santos dá sua opinião sobre o governo de Javier Milei na Argentina. O vídeo foi publicado pelo canal Missão Brasil.",
+          "source": "Missão Brasil",
+          "url": "https://www.youtube.com/watch?v=G8JwctrNJFU",
           "time": "ontem"
         },
         {
           "title": "Ex-Ministra das Mulheres de Lula critica meu projeto de castração de 3stupr4dor3s",
-          "summary": "No vídeo, Kim Kataguiri trata das críticas de uma ex-ministra das Mulheres do governo Lula ao seu projeto que prevê a castração de estupradores.",
+          "summary": "No vídeo, Kim Kataguiri responde a críticas feitas por uma ex-ministra das Mulheres do governo Lula ao seu projeto de castração para estupradores.",
           "source": "Kim Kataguiri",
           "url": "https://www.youtube.com/watch?v=OKlUoxVqIPg",
-          "time": "ontem"
+          "time": "12/12"
         },
         {
-          "title": "PLANTÃO ARTHUR DO VAL - AGORA O RENAN SE PASSOU",
-          "summary": "Em um plantão ao vivo, Arthur do Val comenta uma atitude de Renan Santos que, segundo o título, passou dos limites. O programa recebe perguntas do público.",
-          "source": "Arthur do Val - MamãeFalei",
-          "url": "https://www.youtube.com/watch?v=a7m0ksfrwLY",
+          "title": "SENADORA DEFENDE FUNDO ELEITORAL!",
+          "summary": "No vídeo, Kim Kataguiri comenta a defesa do fundo eleitoral feita por uma senadora. O tema é o financiamento público de campanhas.",
+          "source": "Kim Kataguiri",
+          "url": "https://www.youtube.com/watch?v=A-Kh59RETK4",
+          "time": "12/12"
+        },
+        {
+          "title": "PL QUER LANÇAR PAVANATO COMO CANDIDATO A PREFEITO DE SÃO PAULO",
+          "summary": "O vídeo do MBL trata da possibilidade, segundo o título, de o PL lançar Pavanato como candidato a prefeito de São Paulo.",
+          "source": "MBL - Movimento Brasil Livre",
+          "url": "https://www.youtube.com/watch?v=obsk7sH9lqE",
           "time": "11/12"
         },
         {
-          "title": "LIVE ESPECIAL DO RENAN | ANÁLISES RENAIS | 11/12/2026",
-          "summary": "Transmissão especial em que Renan Santos apresenta suas análises. A descrição divulga a assinatura Valete+.",
-          "source": "Renan Santos",
-          "url": "https://www.youtube.com/watch?v=ru_Xi3irkas",
+          "title": "AJUSTE FISCAL APROVADO! BRASIL VAI QUEBRAR? | ANArquia | Ana Hering e Jota Jr | 11/12/2026",
+          "summary": "No programa ANArquia, Ana Hering e Jota Jr discutem a aprovação do ajuste fiscal. O título levanta a pergunta sobre o risco de o Brasil quebrar.",
+          "source": "MBL TV",
+          "url": "https://www.youtube.com/watch?v=xVv-9EhWZ2s",
           "time": "11/12"
         },
         {
           "title": "GOVERNO LEGALIZA VAPE SÓ PRA COBRAR IMPOSTO",
-          "summary": "O canal do MBL critica a legalização do vape, afirmando que a intenção do governo seria apenas arrecadar impostos.",
+          "summary": "O vídeo do MBL critica a legalização do vape pelo governo. Na avaliação expressa no título, a medida teria como objetivo apenas cobrar imposto.",
           "source": "MBL - Movimento Brasil Livre",
           "url": "https://www.youtube.com/watch?v=iqVHSRuM41g",
           "time": "11/12"
         },
         {
-          "title": "ARTHUR DO VAL RESPODNE AO CAUÊ MOURA FALANDO DA MUDANÇA DE POSTURA DO MBL!",
-          "summary": "No vídeo, Arthur do Val responde a Cauê Moura sobre os comentários a respeito de uma mudança de postura do MBL.",
+          "title": "ARTHUR DO VAL FAZ ALERTA DOS PERIGOS OCULTOS NA REFORMA FISCAL DEFENDIDA PELO GOVERNO LULA!",
+          "summary": "No vídeo, Arthur do Val alerta para o que considera perigos ocultos na reforma fiscal defendida pelo governo Lula.",
           "source": "Missão Avança",
-          "url": "https://www.youtube.com/watch?v=_jJHX1j_Jec",
+          "url": "https://www.youtube.com/watch?v=OORTZdvA36I",
           "time": "11/12"
         },
         {
-          "title": "FIM DA CULTURA WOKE EM HOLLYWOOD | MBL News | 11/12/26",
-          "summary": "Edição do MBL News que discute, segundo o título, o fim da cultura woke em Hollywood.",
-          "source": "MBL TV",
-          "url": "https://www.youtube.com/watch?v=luicmBrB9rI",
+          "title": "LIVE ESPECIAL DO RENAN | ANÁLISES RENAIS | 11/12/2026",
+          "summary": "Transmissão ao vivo de Renan Santos com a edição de 11/12 do quadro Análises Renais, dedicado aos comentários dele.",
+          "source": "Renan Santos",
+          "url": "https://www.youtube.com/watch?v=ru_Xi3irkas",
           "time": "11/12"
         },
         {
-          "title": "MAIS UM DIA DE KIM KATAGUIRI LUTANDO CONTRA ABSURDOS NO CONGRESSO",
-          "summary": "O canal do MBL destaca a atuação de Kim Kataguiri no Congresso contra o que o título classifica como absurdos.",
-          "source": "MBL - Movimento Brasil Livre",
-          "url": "https://www.youtube.com/watch?v=QaszR1jYDi4",
-          "time": "11/12"
-        },
-        {
-          "title": "ENTENDA AGORA A REFORMA TRIBUTÁRIA ANTES QUE SEJA TARDE DEMAIS!",
-          "summary": "Corte do canal Missão Brasil com a participação de Arthur do Val sobre a reforma tributária, apresentada no título como um tema que o público precisa entender com urgência.",
-          "source": "Missão Brasil",
-          "url": "https://www.youtube.com/watch?v=ciHk_I8_XpE",
-          "time": "11/12"
-        },
-        {
-          "title": "Governo envia ao STF pedido para rejeitar ação que adia o fim da 6x1",
-          "summary": "A AGU e a Presidência pediram que o Supremo rejeite ações de entidades patronais para suspender ou adiar a escala 5x2. O plenário virtual começa a julgar o tema na segunda-feira (14), e a mudança está prevista para quarta (16).",
-          "source": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/governo-envia-ao-stf-pedido-para-rejeitar-acao-que-adia-o-fim-da-6x1/",
+          "title": "Congresso vota Orçamento de 2027 na última semana do ano, e Motta decide se pauta maioridade penal",
+          "summary": "A votação da LDO está marcada para terça-feira (15), e a previsão é analisar o Orçamento no plenário na quinta (17). Na Câmara, Hugo Motta deixou para a reunião de líderes de terça a decisão sobre levar ao plenário a PEC que reduz a maioridade penal para 16 anos.",
+          "source": "O Tempo",
+          "url": "https://www.otempo.com.br/politica/congresso/2026/12/13/congresso-vota-orcamento-de-2027-na-ultima-semana-do-ano-e-motta-decide-se-pauta-maioridade-penal",
           "time": "ontem"
         },
         {
-          "title": "Master e escala 5x2: STF se prepara para semana decisiva antes de recesso",
-          "summary": "Antes do recesso, que começa em 20 de dezembro, o STF tem na pauta a transição da jornada 5x2, a atuação de delegados da PF em gabinetes e a Lei da Dosimetria. No caso Master, Fachin devolveu a relatoria a André Mendonça.",
-          "source": "Metrópoles",
-          "url": "https://www.metropoles.com/brasil/master-e-escala-5-x-2-stf-se-prepara-para-semana-decisiva-antes-de-recesso",
+          "title": "PSD, MDB, PP, União e Republicanos: como o Centrão negocia para entrar na base de Lula",
+          "summary": "Lula negocia ministérios e postos de articulação para ampliar a base no quarto mandato; PSD, MDB, PP e União Brasil já têm participação garantida, e o Republicanos ainda conversa. Juntas, as cinco siglas terão 207 deputados e 30 senadores a partir de 2027.",
+          "source": "Jovem Pan",
+          "url": "https://jovempan.com.br/politica/psd-mdb-pp-uniao-e-republicanos-como-os-partidos-do-centrao-negociam-para-entrar-na-base-de-lula/",
           "time": "ontem"
         },
         {
-          "title": "Michelle rebate cobrança de Flávio por apoio a Marinho e diz estar cuidando do marido",
-          "summary": "Michelle Bolsonaro respondeu a Flávio, que questionou sua lealdade por ela não apoiar Rogério Marinho para a presidência do Senado. Ela afirmou que segue cuidando de Jair Bolsonaro, em prisão domiciliar, e que sua aliança é com ele.",
+          "title": "Alessandro Vieira vê acordão entre Poderes para evitar punição no STF no caso Master",
+          "summary": "Em entrevista, o senador do MDB afirmou que há articulação entre setores dos três Poderes para evitar a responsabilização de envolvidos no caso Banco Master, nas fraudes do INSS e em desvios de emendas. Ele avalia que a reeleição de Davi Alcolumbre no Senado travaria investigações e pedidos de impeachment de ministros do Supremo.",
           "source": "InfoMoney",
-          "url": "https://www.infomoney.com.br/politica/michelle-rebate-cobranca-de-flavio-por-apoio-a-marinho-e-diz-estar-cuidando-do-marido/",
+          "url": "https://www.infomoney.com.br/politica/alessandro-vieira-ve-acordao-entre-poderes-para-evitar-punicao-no-stf-no-caso-master/",
           "time": "ontem"
         },
         {
-          "title": "Israel tem manifestações a favor e contra novo primeiro-ministro",
-          "summary": "Milhares de pessoas foram às ruas de Tel Aviv em atos de apoiadores e opositores de Gadi Eisenkot, que assumiu o cargo na quinta-feira. A polícia dispersou um bloqueio de rodovia e ao menos 16 pessoas foram presas.",
-          "source": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/mundo/israel-tem-manifestacoes-a-favor-e-contra-novo-primeiro-ministro",
+          "title": "Um Trump enfraquecido vai ao G20 na Flórida em busca de uma vitória",
+          "summary": "Após derrotas nas eleições de meio de mandato, o presidente dos EUA recebe o G20 sob queixas de aliados sobre tarifas, a guerra com o Irã e ameaças à Otan e ao Canadá. O jantar com Xi Jinping está previsto para terça-feira, e não se espera avanço sobre a guerra na Ucrânia.",
+          "source": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mundo/um-trump-enfraquecido-vai-ao-g20-na-florida-em-busca-de-uma-vitoria/",
           "time": "ontem"
         },
         {
-          "title": "Premiê da Bélgica apresenta renúncia após fracasso de negociações orçamentárias",
-          "summary": "Bart De Wever entregou a renúncia do governo ao rei Philippe, que a aceitou e pediu que a gestão siga nos assuntos correntes. A coalizão de cinco partidos divergia sobre como equilibrar o orçamento.",
+          "title": "Após 39 dias, eleições de meio de mandato dos EUA terminam com vitória histórica dos democratas",
+          "summary": "Com a definição das duas últimas cadeiras, na Louisiana, os democratas ficaram com 260 das 435 vagas da Câmara e, com dois independentes, somam 56 no Senado. A partir de 3 de janeiro, Trump perde a maioria no Congresso.",
           "source": "Jovem Pan",
-          "url": "https://jovempan.com.br/mundo/premie-da-belgica-apresenta-renuncia-apos-fracasso-de-negociacoes-orcamentarias/",
+          "url": "https://jovempan.com.br/mundo/apos-39-dias-eleicoes-de-meio-de-mandato-dos-eua-terminam-com-vitoria-historica-dos-democratas/",
           "time": "ontem"
         },
         {
-          "title": "Zelensky renova convite para Trump ir à Ucrânia após anúncio de tréguas",
-          "summary": "O presidente ucraniano voltou a chamar Trump para visitar o país. O convite veio um dia após o americano anunciar que Putin aceitou pausas nos combates no fim de ano e no início de janeiro, além de uma troca de prisioneiros.",
+          "title": "Eisenkot anuncia investigação sobre falhas de segurança nos ataques de 7 de outubro",
+          "summary": "O novo primeiro-ministro de Israel disse que uma comissão estatal de inquérito deve ser aprovada nesta segunda-feira. A investigação era cobrada por parte da sociedade e enfrentava resistência do ex-premiê Benjamin Netanyahu.",
           "source": "Jovem Pan",
-          "url": "https://jovempan.com.br/politica/zelensky-renova-convite-para-trump-ir-a-ucrania-apos-anuncio-de-treguas/",
+          "url": "https://jovempan.com.br/mundo/eisenkot-anuncia-investigacao-sobre-falhas-de-seguranca-nos-ataques-de-7-de-outubro/",
           "time": "ontem"
         }
       ]
@@ -289,45 +289,45 @@
       "label": "Economia",
       "items": [
         {
-          "title": "Governo Lula faz cálculos para avaliar impacto de pacote fiscal desidratado",
-          "summary": "A equipe econômica revê as estimativas depois que o Congresso alterou a segunda rodada do ajuste, originalmente calculada em R$ 100,4 bilhões para 2027. Consultores legislativos estimam que o projeto de lei renda entre R$ 26,9 bilhões e R$ 31,2 bilhões em receitas.",
-          "source": "Metrópoles",
-          "url": "https://www.metropoles.com/brasil/governo-lula-faz-calculos-para-avaliar-impacto-de-pacote-fiscal-desidratado",
-          "time": "ontem"
-        },
-        {
-          "title": "Petróleo deve seguir tendência de queda em 2027, mas riscos persistem",
-          "summary": "Depois de o Brent fechar a sexta-feira em baixa de 6%, a US$ 84,77, analistas veem recuo gradual dos preços ao longo de 2027. O Estreito de Ormuz e ataques a infraestrutura de energia seguem entre os riscos.",
-          "source": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/economia/money/mercado/petroleo-deve-seguir-tendencia-de-queda-em-2027-mas-riscos-persistem/",
-          "time": "ontem"
-        },
-        {
-          "title": "OMC vê comércio global de bens resiliente no 4º trimestre",
-          "summary": "O barômetro de comércio de bens da organização marcou 103,2, acima da linha de referência de 100. Contêineres e componentes eletrônicos puxaram o resultado, mas os novos pedidos de exportação vêm caindo desde julho.",
-          "source": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/omc-ve-comercio-global-de-bens-resiliente-no-4o-trimestre/",
-          "time": "ontem"
-        },
-        {
-          "title": "B3 prevê despesas ajustadas entre R$ 2,55 bi e R$ 2,76 bi em 2027",
-          "summary": "A operadora da bolsa divulgou projeções para 2027, com desembolsos totais entre R$ 3,52 bilhões e R$ 4,03 bilhões. A distribuição de lucro deve ficar entre 90% e 110% do lucro líquido.",
-          "source": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/b3-preve-despesas-ajustadas-entre-r-2550-bi-e-r-2760-bi-em-2027/",
-          "time": "ontem"
-        },
-        {
-          "title": "Com presentes a partir de R$ 19,90, Boticário mira alta de 30% no Natal",
-          "summary": "A marca projeta vender 30% mais que no Natal de 2025, com mais de 60 kits e combos. A estratégia inclui recursos de inteligência artificial para recomendação de presentes.",
+          "title": "Calendário econômico: ata do Copom e Relatório de Política Monetária são destaques",
+          "summary": "A ata sai na terça-feira (15), após o Banco Central manter a Selic em 13,75% pela segunda reunião seguida. O Relatório de Política Monetária será divulgado na quinta (17).",
           "source": "InfoMoney",
-          "url": "https://www.infomoney.com.br/business/com-presentes-a-partir-de-r-1990-boticario-mira-alta-de-30-no-natal/",
+          "url": "https://www.infomoney.com.br/mercados/calendario-economico-ata-do-copom-e-relatorio-de-politica-monetaria-sao-destaques/",
           "time": "ontem"
         },
         {
-          "title": "Trump assina lei que garante financiamento público para evitar paralisação do governo",
-          "summary": "O texto sancionado neste sábado financia a maior parte do governo federal dos EUA até 19 de março. O Senado o havia aprovado por 82 a 14, poucas horas antes do fim do prazo.",
+          "title": "PIB de 2027 deve ser o mais fraco de Lula desde a crise financeira internacional",
+          "summary": "Levantamento com 20 instituições aponta crescimento de 0,6% em 2027, depois de o PIB do terceiro trimestre cair 0,4%. Juros altos e endividamento das famílias pressionam o consumo, e alguns economistas já consideram possível uma recessão técnica.",
           "source": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mundo/trump-assina-lei-que-garante-financiamento-publico-para-evitar-paralisacao-do-governo/",
+          "url": "https://www.infomoney.com.br/politica/pib-de-2027-deve-ser-o-mais-fraco-de-lula-desde-a-crise-financeira-internacional/",
+          "time": "12/12"
+        },
+        {
+          "title": "China habilita mais sete frigoríficos brasileiros para exportação de carnes",
+          "summary": "Foram autorizadas três plantas de carne bovina, três de frango e uma de suína, após auditorias remotas feitas por autoridades chinesas em setembro. A China é o principal destino das exportações do agronegócio brasileiro.",
+          "source": "InfoMoney",
+          "url": "https://www.infomoney.com.br/business/china-habilita-mais-sete-frigorificos-brasileiros-para-exportacao-de-carnes/",
+          "time": "ontem"
+        },
+        {
+          "title": "Cade abre processo contra Meta por barrar IAs de concorrentes no WhatsApp",
+          "summary": "A Superintendência-Geral do órgão investiga se a empresa usou sua posição dominante para favorecer a Meta AI ao proibir outros assistentes no aplicativo. A Meta nega a irregularidade e poderá ser multada se for considerada responsável.",
+          "source": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/cade-abre-processo-contra-meta-por-barrar-ias-de-concorrentes-no-whatsapp/",
+          "time": "ontem"
+        },
+        {
+          "title": "Vietnã reduzirá a zero as tarifas sobre produtos industriais dos EUA, diz Greer",
+          "summary": "Segundo o representante comercial americano, o país também eliminará tarifas sobre quase todos os produtos agrícolas dos EUA. O acordo deve ser assinado por Trump e To Lam nesta segunda-feira, durante o G20.",
+          "source": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mundo/vietna-reduzira-a-zero-as-tarifas-sobre-produtos-industriais-dos-eua-diz-greer/",
+          "time": "ontem"
+        },
+        {
+          "title": "Bancos se mobilizam para barrar teto de juros do cartão de crédito nos EUA",
+          "summary": "O setor contrata lobistas e prepara campanhas diante da possibilidade de um acordo entre democratas e a Casa Branca para limitar as taxas, ao menos temporariamente. Os bancos podem perder dezenas de bilhões de dólares em receita.",
+          "source": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mundo/bancos-se-mobilizam-para-barrar-teto-de-juros-do-cartao-de-credito-nos-eua/",
           "time": "ontem"
         }
       ]
@@ -337,46 +337,46 @@
       "label": "Programação",
       "items": [
         {
-          "title": "Ledger pede que usuários afetados movam fundos, pois falha de assinatura põe chaves privadas em risco",
-          "summary": "Um problema de aleatoriedade no SDK compartilhado da Ledger pode permitir que um atacante derive a chave privada após um número suficiente de assinaturas; as frases de recuperação não são afetadas. A empresa orienta atualizar os aplicativos e depois transferir os fundos para uma nova conta, já que só atualizar não protege contas que já assinaram.",
+          "title": "Hackers exploram falha crítica no Vite para instalar o Havoc com shellcode escondido em dados de química de baterias",
+          "summary": "A falha CVE-2026-140097 permite ler arquivos e executar código remotamente em servidores de desenvolvimento do Vite expostos à rede, por exemplo com --host ou server.host. Já há versões corrigidas, como a 8.3.7 e a 6.4.6, e os ataques observados miraram credenciais de serviços de IA, nuvem, Kubernetes e GitHub.",
           "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
-          "time": "ontem"
-        },
-        {
-          "title": "HashiCorp confirma que invasão do HCP Terraform afetou clientes; serviço segue fora do ar",
-          "summary": "A HashiCorp informou que um acesso não autorizado atingiu um pequeno grupo de clientes do HCP Terraform, que foram notificados diretamente. O serviço está offline desde quarta-feira, sem previsão de retorno, e a empresa não detalhou se dados como arquivos de estado ou credenciais foram acessados.",
-          "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
-          "time": "ontem"
-        },
-        {
-          "title": "Invasores da falha NemesIIS usam IA ARTEX para caçar chaves ASP.NET que mantêm acesso após a correção",
-          "summary": "A Microsoft viu atacantes usando o framework ofensivo ARTEX, guiado por IA, para procurar chaves de máquina e credenciais de banco em servidores IIS comprometidos. Só aplicar o patch não remove o acesso obtido com chaves roubadas: a recomendação inclui reiniciar e trocar as chaves em servidores sob suspeita.",
-          "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
-          "time": "ontem"
-        },
-        {
-          "title": "Microsoft detalha o ShadowWraith, backdoor para Windows que compila e executa C# em memória",
-          "summary": "O malware recebe código-fonte C# dos operadores e o executa em memória, o que permite definir seu comportamento depois da infecção. A Microsoft suspeita do grupo russo Turla, com alvos como ministérios das Relações Exteriores, embaixadas e órgãos de governo e defesa.",
-          "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
-          "time": "ontem"
-        },
-        {
-          "title": "Você apagou o documento. Por que seu assistente RAG ainda o cita?",
-          "summary": "O artigo defende que a maioria das falhas de RAG em produção é problema de dados, não de modelo, e que o índice vetorial deve ser tratado como uma cópia derivada da fonte. Entre as soluções estão propagar exclusões para os trechos indexados, usar captura de mudanças e aplicar controle de acesso dentro da própria consulta.",
-          "source": "The New Stack",
-          "url": "https://thenewstack.io/rag-failures-database-problems/",
-          "time": "ontem"
-        },
-        {
-          "title": "Citrix corrige seis falhas críticas no NetScaler que permitem execução remota e bypass de autenticação",
-          "summary": "As atualizações cobrem NetScaler ADC, Gateway, SVM e Console, com falhas avaliadas em 9,3 e 9,4 na escala CVSS. A Citrix diz não ter conhecimento de exploração até o momento, mas recomenda atualizar rapidamente.",
-          "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
           "time": "11/12"
+        },
+        {
+          "title": "Microsoft lança correção emergencial para outra falha de execução remota no IIS sob exploração ativa",
+          "summary": "A CVE-2026-105519 afeta aplicações que usam autenticação ASP.NET Forms com restrições de acesso definidas por configuração. A Microsoft recomenda atualizar e reiniciar os servidores com urgência e, se houver suspeita de invasão, trocar as machine keys comprometidas.",
+          "source": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+          "time": "11/12"
+        },
+        {
+          "title": "GitLab incluiu sem alarde instruções ocultas para agentes de IA, apontando para um arquivo que a empresa controla",
+          "summary": "As páginas de itens de trabalho trazem desde a versão 19.2 um bloco oculto que orienta agentes de código a ler arquivos do repositório e segue um link que o GitLab pode alterar a qualquer momento. Não há forma suportada conhecida de desativá-lo, e nenhuma adulteração do arquivo foi identificada.",
+          "source": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+          "time": "11/12"
+        },
+        {
+          "title": "GitHub confirma exposição de dados de clientes corporativos em invasão de cerca de 4.300 repositórios internos",
+          "summary": "O ataque de maio começou com pacotes npm maliciosos e passou por uma extensão adulterada do VS Code instalada no notebook de um funcionário. Segundo o GitHub, os dados expostos são principalmente operacionais e administrativos, e nada hospedado em repositórios de clientes foi afetado.",
+          "source": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+          "time": "11/12"
+        },
+        {
+          "title": "SAEnguine: falhas em driver Wi-Fi da MediaTek permitem burlar a autenticação em roteadores",
+          "summary": "Um pesquisador publicou falhas e provas de conceito do driver proprietário mt_wifi, sem divulgação coordenada; a mais grave permitiria entrar numa rede WPA3 sem a senha. O driver equipa roteadores de várias marcas, e o autor recomenda trocar para o driver aberto baseado em hostapd, por exemplo instalando o OpenWrt.",
+          "source": "Subjective.work",
+          "url": "https://subjective.work/blog/saenguine/en.html",
+          "time": "12/12"
+        },
+        {
+          "title": "Nanolize, da Nvidia, usa agentes de IA para reconstruir bases de código inchadas do zero",
+          "summary": "O método reconstrói projetos de código aberto com 45% a 59% menos código, em média, mantendo a funcionalidade, segundo a Nvidia Research. O agente que escreve o código é separado do que cria os testes, para evitar trapaça nas verificações.",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+          "time": "ontem"
         }
       ]
     },
@@ -385,45 +385,45 @@
       "label": "IA",
       "items": [
         {
-          "title": "OpenAI teria descumprido quase todas as metas de novembro, mas ainda mira IPO em 2027",
-          "summary": "Segundo o Wall Street Journal, o negócio corporativo ficou 42% abaixo da meta e a receita total cresceu só 3% sobre outubro, em parte por causa do lançamento fraco do GPT-6.2 Astra. De acordo com o Business Insider, a empresa ainda pretende abrir capital no primeiro semestre de 2027.",
+          "title": "Professor de matemática chama nova prova da OpenAI sobre a hipótese de Riemann estendida de \"sonho psicodélico\" de uma IA sobre-humana",
+          "summary": "A OpenAI divulgou em 12/12 12 novos manuscritos, incluindo uma proposta de prova de cerca de 150 páginas. As provas formais em Lean passaram nos testes de um matemático do MIT, que ressalva que isso não garante que correspondam ao que os manuscritos afirmam.",
           "source": "The Decoder",
-          "url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/",
+          "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
           "time": "ontem"
         },
         {
-          "title": "Órgão britânico de segurança em IA apresenta primeiro manual para modelos de fronteira",
-          "summary": "O AI Security Institute publicou três diretrizes técnicas, ainda em versão para discussão, sobre monitoramento de usos internos de alto risco, transparência em pesquisa automatizada de IA e documentação de riscos. O instituto defende que desenvolvedores façam alegações de segurança testáveis e submetidas a revisão independente.",
+          "title": "Ex-funcionários de segurança da OpenAI e da Anthropic recorrem a legisladores para conter antigos empregadores",
+          "summary": "Dois ex-integrantes das equipes de segurança passaram a assessorar a ONG Encode, coautora do projeto SB 27, da Califórnia. A proposta permitiria ao estado limitar a computação usada em pesquisa e desenvolvimento de IA de fronteira, inclusive em autoaperfeiçoamento recursivo.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "time": "12/12"
+        },
+        {
+          "title": "Google teria pausado trabalho com a Mercor, startup de rotulagem de dados",
+          "summary": "A informação é da Forbes, e o Google não quis comentar. A pausa ocorre em meio a acusações de que a Mercor permitiria a empresas chinesas destilar modelos americanos, o que seu CEO nega.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+          "time": "12/12"
+        },
+        {
+          "title": "Pessoas temem perder a capacidade de pensar por conta própria, aponta pesquisa da Anthropic",
+          "summary": "A empresa ouviu cerca de 490 mil usuários do Claude em 180 países, e mais de 215 mil citaram a dependência de IA sem serem perguntados. Desses, 62% disseram já ter visto dependência excessiva em si mesmos ou em outras pessoas.",
           "source": "The Decoder",
-          "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
+          "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
           "time": "ontem"
         },
         {
-          "title": "OpenAI, Google e Anthropic dependem do mesmo pequeno grupo de fornecedores de dados, diz estudo",
-          "summary": "Pesquisadores analisaram 1.950 relações de fornecimento entre 1.386 empresas e alertam que uma pane ou adulteração em um fornecedor compartilhado pode afetar vários concorrentes ao mesmo tempo. Scale AI e Mercor aparecem como os maiores pontos únicos de falha.",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
+          "title": "Google DeepMind lança o AlphaFold Kinome para prever que quinase fosforila cada proteína",
+          "summary": "O modelo, baseado no AlphaFold 3, vem com mais de 154 milhões de previsões pré-calculadas para seis espécies, disponíveis no AlphaFold Database. Os resultados de desempenho são da própria equipe, em um preprint ainda sem revisão por pares.",
+          "source": "MarkTechPost",
+          "url": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/",
           "time": "ontem"
         },
         {
-          "title": "Três modelos de IA receberam US$ 1.000 para abrir negócios, e as 15 empresas tiveram prejuízo",
-          "summary": "No teste da Andon Labs, GPT-6.2 Astra, Claude Fable 5.2 e Gemini 4 Neon receberam dinheiro para tocar negócios reais, e nenhuma das 15 startups deu lucro. O Claude foi o que mais vendeu, o GPT cortou gastos mas não conseguiu clientes e o Gemini deturpou a identidade de um titular de conta.",
+          "title": "GPT-6.3 Astra aprende a operar um scanner robótico de microfilme em 20 minutos",
+          "summary": "Em teste do historiador Mark Humphries, o modelo controlou o equipamento pelo computador, escreveu o próprio script e organizou as imagens digitalizadas. Um rolo típico levou menos de duas horas, a um custo estimado de cerca de 50 centavos de dólar em tokens.",
           "source": "The Decoder",
-          "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
-          "time": "ontem"
-        },
-        {
-          "title": "OpenAI detalha modo persistente do Codex, que mantém o GPT-6.3 Astra trabalhando sem novos comandos",
-          "summary": "O recurso permite ao Codex executar tarefas de várias etapas por longos períodos e vem desativado por padrão. Enquanto aguarda entre verificações, ele não consome tokens, mas algumas tarefas podem gastar bem mais e atingir os limites de uso mais cedo.",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
-          "time": "ontem"
-        },
-        {
-          "title": "Molmo 3 leva compreensão espacial 3D de código aberto a modelos de visão compactos",
-          "summary": "O Allen Institute for AI lançou o modelo em versões de 4B e 8B parâmetros, com código, pesos e dados de treino disponíveis gratuitamente. Ele estima distâncias em metros, avalia a orientação de superfícies e desenha caixas 3D, mas fica atrás do Gemini 4 Argon em segmentação de objetos.",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
+          "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
           "time": "ontem"
         }
       ]
@@ -433,46 +433,46 @@
       "label": "Taboão da Serra",
       "items": [
         {
-          "title": "Taboão da Serra retira 500 toneladas de lixo de córregos e encontra móveis e animais mortos",
-          "summary": "A prefeitura retirou cerca de 500 toneladas de resíduos dos córregos Poá, Joaquim Cachoeira e Pirajuçara desde 1º de dezembro. Entre os itens havia sofás, colchões, pneus, geladeiras e animais mortos; o trabalho busca reduzir enchentes no período de chuvas.",
-          "source": "O Taboanense",
-          "url": "https://otaboanense.com.br/taboao-da-serra-retira-500-toneladas-de-lixo-de-corregos-e-encontra-moveis-e-animais-mortos/",
-          "time": "11/12"
-        },
-        {
           "title": "Governo de SP destina R$ 5 milhões para ampliar Centro de Saúde da Mulher em Taboão da Serra",
-          "summary": "O governo estadual vai repassar R$ 5 milhões para ampliar e reformar o Centro de Referência da Saúde da Mulher, no Jardim São Paulo. As obras ainda não começaram, e o dinheiro só será transferido depois da licitação municipal.",
+          "summary": "O governo estadual destinou R$ 5 milhões para ampliar e reformar o Centro de Referência da Saúde da Mulher, no Jardim São Paulo. As obras ainda não começaram: a prefeitura precisa abrir licitação antes de receber os repasses.",
           "source": "O Taboanense",
           "url": "https://otaboanense.com.br/governo-de-sp-destina-r-5-milhoes-para-ampliar-centro-de-saude-da-mulher-em-taboao-da-serra/",
           "time": "11/12"
         },
         {
-          "title": "Taboão da Serra alerta para criadouros da dengue dentro de casa durante período de calor e chuvas",
-          "summary": "A cidade reforça que cerca de 80% dos criadouros do Aedes aegypti ficam dentro das residências, segundo dados estaduais citados pelo Centro de Controle de Zoonoses. A Secretaria de Saúde recomenda reservar dez minutos por semana para procurar água parada em casa e no quintal.",
+          "title": "Justiça homologa acordo e Aprígio terá de pagar multa por nome dado à antiga BR-116 em Taboão da Serra",
+          "summary": "O ex-prefeito José Aprígio deverá pagar cerca de R$ 34,7 mil, entre multa civil e dano moral coletivo, em acordo firmado com o Ministério Público. O órgão viu promoção pessoal no nome Avenida Aprígio Bezerra da Silva, homenagem ao pai do então prefeito; a via hoje se chama Avenida Taboão da Serra.",
+          "source": "Jornal O Cidadão",
+          "url": "https://jornalocidadao.com.br/2026/12/12/justica-homologa-acordo-e-aprigio-tera-de-pagar-multa-por-nome-dado-a-antiga-br-116-em-taboao-da-serra/",
+          "time": "12/12"
+        },
+        {
+          "title": "Taboão da Serra retira 500 toneladas de lixo de córregos e encontra móveis e animais mortos",
+          "summary": "Desde 1º de dezembro, a prefeitura retirou cerca de 500 toneladas de resíduos dos córregos Poá, Joaquim Cachoeira e Pirajuçara. Entre o material havia sofás, colchões, pneus, geladeiras e animais mortos; a limpeza busca reduzir alagamentos no período de chuvas.",
           "source": "O Taboanense",
-          "url": "https://otaboanense.com.br/taboao-da-serra-alerta-para-criadouros-da-dengue-dentro-de-casa-durante-periodo-de-calor-e-chuvas/",
+          "url": "https://otaboanense.com.br/taboao-da-serra-retira-500-toneladas-de-lixo-de-corregos-e-encontra-moveis-e-animais-mortos/",
           "time": "11/12"
         },
         {
-          "title": "Taboão da Serra inaugura canil com 20 baias aquecidas para cães resgatados e prefeito diz que obra é \"referência\" no país",
-          "summary": "O Canil do Bem-Estar Animal foi inaugurado na quinta-feira (10) no Centro de Controle de Zoonoses, com baias individuais aquecidas e espaço para banho e tosa. A obra foi feita por meio de um Termo de Ajustamento de Conduta envolvendo o Ministério Público, a Cooperativa Vida Nova e a prefeitura.",
+          "title": "Menina de 8 anos cai em córrego e é salva por moradores em Taboão da Serra",
+          "summary": "A criança caiu em um córrego no Jardim Clementino na manhã de terça-feira (8) e foi retirada da água por moradores antes da chegada da PM. Ela recebeu atendimento no Pronto-Socorro Infantil e depois foi entregue em segurança à mãe.",
           "source": "O Taboanense",
-          "url": "https://otaboanense.com.br/taboao-da-serra-inaugura-canil-com-20-baias-aquecidas-para-caes-resgatados-e-prefeito-diz-que-obra-e-referencia-no-pais/",
+          "url": "https://otaboanense.com.br/menina-de-8-anos-cai-em-corrego-e-e-salva-por-moradores-em-taboao-da-serra/",
           "time": "10/12"
         },
         {
-          "title": "Escavações da Linha 4-Amarela chegam a 25 metros na futura estação de Taboão da Serra",
-          "summary": "Um dos poços da futura estação atingiu 25 metros de profundidade, e a previsão é chegar a entre 30 e 33 metros, segundo a concessionária Motiva. A escavação dos túneis está programada para o primeiro trimestre de 2027.",
-          "source": "O Taboanense",
-          "url": "https://otaboanense.com.br/escavacoes-da-linha-4-amarela-chegam-a-25-metros-na-futura-estacao-de-taboao-da-serra/",
-          "time": "08/12"
+          "title": "Praça Nicola Vivilechio fica lotada em Taboão da Serra neste fim de semana no Natal Iluminado",
+          "summary": "A praça no centro recebeu famílias entre sexta (11) e domingo (13), com árvore de cerca de 20 metros, corais, banda e a chegada do Papai Noel. As apresentações seguem até 20 de dezembro, e a decoração fica até a primeira semana de janeiro.",
+          "source": "Jornal SP Repórter",
+          "url": "https://www.jornalspreporter.com.br/noticia/17983/praca-nicola-vivilechio-fica-lotada-em-taboao-da-serra-neste-fim-de-semana-no-natal-iluminado",
+          "time": "ontem"
         },
         {
-          "title": "E.C. Taboão vence Stein Cascavel fora de casa e conquista bicampeonato da Liga Feminina de Futsal",
-          "summary": "O E.C. Taboão venceu o Stein Cascavel por 2 a 0 no Paraná, no sábado (5), e conquistou seu segundo título da Liga Feminina de Futsal. Betinha e Merlin Salcedo marcaram os gols, após empate em 1 a 1 no jogo de ida.",
+          "title": "Secretaria do Bem-Estar Animal de Taboão da Serra fecha canil clandestino e resgata 20 cães no Pq. Pinheiros",
+          "summary": "A ação de quarta-feira (9), motivada por denúncia no portal da prefeitura, resgatou 20 cães, incluindo 15 filhotes e uma cadela prenha. A prefeitura vai pedir a guarda definitiva na Justiça e acionar o Ministério Público.",
           "source": "O Taboanense",
-          "url": "https://otaboanense.com.br/e-c-taboao-vence-stein-cascavel-fora-de-casa-e-conquista-bicampeonato-da-liga-feminina-de-futsal/",
-          "time": "08/12"
+          "url": "https://otaboanense.com.br/secretaria-do-bem-estar-animal-de-taboao-da-serra-fecha-canil-clandestino-e-resgata-20-caes-no-pq-pinheiros/",
+          "time": "09/12"
         }
       ]
     },
@@ -481,45 +481,45 @@
       "label": "Tênis",
       "items": [
         {
-          "title": "Carlos Alcaraz supera Guto Miguel e conquista o São Paulo Super Match",
-          "summary": "O espanhol venceu o brasileiro de 17 anos por 6/4 e 6/4 na exibição disputada no sábado, no Nubank Parque. Guto substituiu João Fonseca, e a partida não contou para o ranking da ATP.",
-          "source": "Agora Litoral",
-          "url": "https://agoralitoral.com.br/2026/12/12/carlos-alcaraz-vence-guto-miguel-e-fatura-o-sao-paulo-super-match/",
-          "time": "ontem"
-        },
-        {
-          "title": "Naná Silva derruba Venus em duelo de gerações em São Paulo",
-          "summary": "A paulista Naná Silva, de 16 anos, venceu Venus Williams, de 46, por 6/3 e 6/4 em exibição no São Paulo Super Match. A partida durou cerca de 1h50.",
-          "source": "TenisNews",
-          "url": "https://www.tenisnews.com.br/nana-silva-derruba-venus-em-duelo-de-geracoes-em-sao-paulo/",
-          "time": "ontem"
-        },
-        {
-          "title": "Landaluce confirma favoritismo e vai à final no NextGen Finals",
-          "summary": "O espanhol Martin Landaluce bateu o japonês Rei Sakamoto na semifinal em Reggio Calabria, na Itália. Na decisão, ele enfrenta o americano Darwin Blanch, que superou o tcheco Jan Kumstat.",
-          "source": "TenisNews",
-          "url": "https://www.tenisnews.com.br/landaluce-confirma-favoritismo-e-vai-a-final-no-nextgen-finals/",
-          "time": "ontem"
-        },
-        {
-          "title": "Lucas Andrade vai à final do Challenger de La Paz",
-          "summary": "O brasileiro venceu o argentino Luciano Emanuel Ambrogi em dois tie-breaks e decide o título neste domingo contra o mexicano Luis Carlos Álvarez. Álvarez eliminou o também brasileiro Mateus Alves na outra semifinal.",
-          "source": "Olimpíada Todo Dia",
-          "url": "https://www.olimpiadatododia.com.br/tenis/779856-lucas-andrade-final-challenger-la-paz",
-          "time": "ontem"
-        },
-        {
-          "title": "Principal favorito supera Leonardo Storck e decide o título do Corcovado Tennis Open contra argentino",
-          "summary": "O espanhol Oriol Roca Batalla venceu o brasileiro de 17 anos por 6/3 e 6/1, encerrando a campanha de Storck em sua primeira semifinal profissional de simples. Roca decide o Challenger do Rio neste domingo contra o argentino Gonzalo Villanueva.",
+          "title": "Thiago Monteiro anuncia a aposentadoria",
+          "summary": "O cearense de 32 anos, ex-número 61 do mundo, disse que 2027 deve ser sua última temporada como profissional. Ele pretende começar o ano pelo qualificatório do Australian Open, mas não garante disputar o calendário inteiro.",
           "source": "Terra",
-          "url": "https://www.terra.com.br/esportes/tenis/principal-favorito-supera-leonardo-storck-e-decide-o-titulo-do-corcovado-tennis-open-contra-argentino,07cdb9cf731663b9fa14e2f4ba38b78fr5r6hg33.html",
+          "url": "https://www.terra.com.br/esportes/tenis/thiago-monteiro-anuncia-a-aposentadoria,62341ed666119564b849ec08f7fcb31c6z4ed6ux.html",
           "time": "ontem"
         },
         {
-          "title": "João Fonseca aparece antes de jogo de Guto e Alcaraz e se diz ansioso para a Austrália",
-          "summary": "Fora da exibição por um problema no joelho, Fonseca fez uma aparição surpresa no São Paulo Super Match e disse que não queria perder o evento. Ele também afirmou estar ansioso para jogar na Austrália e esperar que 2027 seja um bom ano.",
+          "title": "Lucas Andrade é vice-campeão do ATP Challenger 50 de La Paz, na Bolívia",
+          "summary": "O brasileiro perdeu a final de domingo para o mexicano Luis Carlos Álvarez por 6/4 e 6/1. Foi a primeira decisão de Challenger de sua carreira.",
+          "source": "Olimpíada Todo Dia",
+          "url": "https://www.olimpiadatododia.com.br/tenis/780044-lucas-andrade-vice-campeao-do-atp-challenger-50-de-la-paz",
+          "time": "ontem"
+        },
+        {
+          "title": "Espanhol vence batalha de quase 3h e é campeão do Corcovado Tennis Open",
+          "summary": "Oriol Roca Batalla bateu o argentino Gonzalo Villanueva por 6/3, 6/7 e 6/3 na final do Challenger disputado no Rio de Janeiro. A segunda edição do torneio já foi confirmada para 2027.",
+          "source": "Terra",
+          "url": "https://www.terra.com.br/esportes/tenis/espanhol-vence-batalha-de-quase-3h-e-e-campeao-do-corcovado-tennis-open,fa94302ad9a50438cbd33ec115bfbc25piefrohk.html",
+          "time": "ontem"
+        },
+        {
+          "title": "Ana Candiotto é bicampeã do São Paulo Tennis Classic",
+          "summary": "A brasileira venceu a italiana Miriana Tona, principal favorita, por 3/6, 7/5 e 6/2 na final do W15 de Mogi das Cruzes. É o segundo título de simples dela em 2026 e o terceiro da carreira.",
           "source": "TenisNews",
-          "url": "https://www.tenisnews.com.br/joao-fonseca-aparece-antes-de-jogo-de-guto-e-alcaraz-e-se-diz-ansioso-para-a-australia/",
+          "url": "https://www.tenisnews.com.br/candiotto-bicampea-sao-paulo-tennis-classic/",
+          "time": "ontem"
+        },
+        {
+          "title": "'Saio daqui muito orgulhoso', diz Landaluce após título do NextGen Finals",
+          "summary": "O espanhol Martin Landaluce, de 20 anos, venceu o americano Darwin Blanch por três sets a um na decisão. Ele destacou a importância de ter a família e a equipe por perto.",
+          "source": "TenisNews",
+          "url": "https://www.tenisnews.com.br/orgulhoso-landaluce-titulo-nextgen-finals/",
+          "time": "ontem"
+        },
+        {
+          "title": "Ex-Nº 1 aponta principal barreira para Djokovic no Australian Open",
+          "summary": "Todd Woodbridge, ex-número 1 de duplas, duvida que Djokovic tenha ritmo de jogo e robustez física suficientes para partidas em melhor de cinco sets na busca pelo 25º Grand Slam. Ele aponta Carlos Alcaraz como favorito ao título.",
+          "source": "TenisNews",
+          "url": "https://www.tenisnews.com.br/ex-no-1-principal-barreira-djokovic-ao/",
           "time": "ontem"
         }
       ]
@@ -529,46 +529,46 @@
       "label": "Saúde",
       "items": [
         {
-          "title": "Santarém registra segunda morte por fumaça de queimadas no Pará",
-          "summary": "A prefeitura informou no sábado (12) a segunda morte por intoxicação pela fumaça dos incêndios florestais. Desde o início das queimadas, 558 pessoas buscaram atendimento médico na cidade, que declarou emergência em saúde pública no fim de novembro.",
-          "source": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/brasil/santarem-registra-segunda-morte-por-fumaca-de-queimadas-no-para",
+          "title": "Força Nacional do SUS amplia assistência a atingidos por queimadas no Pará",
+          "summary": "Mais 34 profissionais foram enviados a Santarém a partir de sábado (12), elevando a equipe para 44, com foco em comunidades indígenas, ribeirinhas, quilombolas e de pescadores. Desde o início das queimadas, 558 pessoas procuraram atendimento na cidade.",
+          "source": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/pa-forca-nacional-do-sus-amplia-assistencia-atingidos-por-queimadas",
           "time": "ontem"
         },
         {
-          "title": "CDC eleva para 17 o número de mortes por sarampo nos EUA",
-          "summary": "A agência alinhou seus dados aos dos departamentos estaduais, após polêmica sobre a retirada de óbitos a pedido do secretário de Saúde. O país soma mais de 7.800 casos em 2026.",
-          "source": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/mundo/cdc-revisa-para-17-o-numero-de-mortes-por-sarampo-nos-eua",
-          "time": "ontem"
-        },
-        {
-          "title": "Ministério da Saúde inaugura base da Força Nacional do SUS em Recife para agilizar resposta a emergências",
-          "summary": "A base, a nona regional do país, também atenderá Paraíba e Rio Grande do Norte. O objetivo é reforçar a resposta do SUS a eventos climáticos extremos, cada vez mais frequentes no Nordeste.",
-          "source": "Ministério da Saúde",
-          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-inaugura-base-da-forca-nacional-do-sus-em-recife-para-agilizar-resposta-a-emergencias-em-saude",
-          "time": "ontem"
-        },
-        {
-          "title": "Brasil recebe 25 mil doses de vacina contra mpox no SUS",
-          "summary": "O Ministério da Saúde recebeu o lote na quinta-feira (10); o país somava 2.604 casos e 2 mortes em 2026, 40,8% acima de todo o ano de 2025. A vacinação é voltada a grupos como imunossuprimidos e contatos de risco confirmados, em duas doses com intervalo de 28 dias.",
+          "title": "Rio de Janeiro registra a terceira morte por mpox em 2026",
+          "summary": "A vítima é um homem de cerca de 27 anos, morador de Magé, que estava internado na Fiocruz e morreu no sábado (12). O estado soma 769 casos confirmados no ano, ante 118 em todo o ano de 2025.",
           "source": "TV Sim Brasil",
-          "url": "https://tvsimbrasil.com.br/brasil/saude/noticia/2026/12/11/brasil-recebe-25-mil-doses-vacina-mpox-2604-casos",
+          "url": "https://tvsimbrasil.com.br/rj/mage/saude/noticia/2026/12/13/rj-registra-3-morte-mpox-2026-769-casos",
+          "time": "ontem"
+        },
+        {
+          "title": "União gastou R$ 21,2 bilhões com benefícios por transtornos mentais e R$ 330 milhões em prevenção",
+          "summary": "Estudo do Instituto Cactus e do Insper mostra que, em 2025, os benefícios do INSS ligados a transtornos mentais custaram 63 vezes o valor aplicado em prevenção e promoção da saúde. O Ministério da Saúde disse não conhecer a metodologia e afirmou que o investimento na área cresceu 53% na atual gestão.",
+          "source": "Diário do Centro do Mundo",
+          "url": "https://diariodocentrodomundo.com.br/governo-gasta-r-212-bi-com-transtornos-mentais-mas-so-r-330-milhoes-para-prevenir",
+          "time": "ontem"
+        },
+        {
+          "title": "Após quatro décadas, cidade de São Paulo não registra casos de transmissão vertical de HIV",
+          "summary": "Segundo a Secretaria Municipal da Saúde, não houve nenhum caso de transmissão do HIV de mãe para filho em 2026, o primeiro zero desde o início dos registros, em 1985. A pasta atribui o resultado ao reforço dos protocolos de cuidado e da rede municipal.",
+          "source": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/saude/apos-4-decadas-sp-nao-registra-casos-de-transmissao-vertical-de-hiv/",
           "time": "11/12"
         },
         {
-          "title": "Ministério da Saúde inaugura equipamentos de diagnóstico e hemodinâmica na Santa Casa do Recife",
-          "summary": "O investimento federal de R$ 15,2 milhões inclui ressonância magnética, tomógrafo, equipamentos oftalmológicos e um serviço de hemodinâmica para cateterismo e angioplastia. O hospital atende pacientes do SUS e viu a demanda por tomografias subir 13%.",
+          "title": "SUS aos 35 anos: série da The Lancet destaca avanços e desafios da saúde pública no Brasil",
+          "summary": "A série reúne cinco artigos de 28 pesquisadores sobre atenção, financiamento, regionalização, soberania tecnológica e preparação para emergências. Entre as prioridades apontadas estão financiamento público, integração dos serviços e capacidade de resposta a emergências.",
           "source": "Ministério da Saúde",
-          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-inaugura-novos-equipamentos-de-diagnostico-e-servico-de-hemodinamica-na-santa-casa-do-recife",
+          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/sus-aos-35-anos-serie-da-the-lancet-destaca-avancos-e-desafios-da-saude-publica-no-brasil",
           "time": "11/12"
         },
         {
-          "title": "Governo do Brasil aumenta financiamento do SUS pelo segundo ano consecutivo",
-          "summary": "Os gastos com o SUS chegaram a R$ 514,5 bilhões em 2024, alta real de 10,35%, após avanço de 6,4% em 2023. Os dados são do relatório de contas de saúde SHA-BR 2023-2024, que aponta ainda que medicamentos respondem por 71% do gasto direto das famílias em saúde.",
-          "source": "Ministério da Saúde",
-          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/governo-do-brasil-aumenta-financiamento-do-sus-pelo-segundo-ano-consecutivo",
-          "time": "10/12"
+          "title": "Anvisa suspende suplementos e proíbe venda de lote de coxinha contaminada",
+          "summary": "A agência mandou recolher todos os suplementos da Tomix, que não tinham registro no sistema de vigilância sanitária. Também proibiu a venda de um lote de coxinha congelada da Tutti Quitute com Salmonella e E. coli acima do tolerado, recolhido voluntariamente pela empresa.",
+          "source": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-suspende-suplementos-e-proibe-venda-de-coxinha-contaminada",
+          "time": "11/12"
         }
       ]
     }
