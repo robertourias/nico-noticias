@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-20T03:20:03-03:00",
+  "updatedAt": "2026-12-21T03:20:00-03:00",
   "markets": {
-    "asOf": "Fechamento de 18/12 (IFIX e CDI: 17/12) · cripto de 19/12 à noite",
+    "asOf": "Fechamento de 18/12 (IFIX e CDI: 17/12) · cripto de 21/12 de madrugada (BTC sem variação 24h confiável)",
     "items": [
       {
         "id": "ibov",
@@ -54,30 +54,30 @@
       {
         "id": "btc",
         "label": "BTC",
-        "value": "US$ 46.852",
-        "change": 2.38
+        "value": "US$ 45.702",
+        "change": null
       },
       {
         "id": "eth",
         "label": "ETH",
-        "value": "US$ 1.559",
-        "change": 2.53
+        "value": "US$ 1.511",
+        "change": 2.0
       },
       {
         "id": "sol",
         "label": "SOL",
-        "value": "US$ 60,02",
-        "change": 3.45
+        "value": "US$ 59,21",
+        "change": 0.1
       }
     ]
   },
   "weather": {
-    "date": "2026-12-20",
-    "condition": "previsão de hoje não confirmada nas fontes consultadas",
-    "min": null,
-    "max": null,
-    "rainChance": null,
-    "rainMm": null,
+    "date": "2026-12-21",
+    "condition": "sol com aumento de nuvens pela manhã e pancadas de chuva e trovoadas à tarde e à noite",
+    "min": 20,
+    "max": 33,
+    "rainChance": 89,
+    "rainMm": 14.6,
     "uv": null,
     "source": "Climatempo",
     "url": "https://www.climatempo.com.br/previsao-do-tempo/cidade/558/saopaulo-sp"
@@ -88,32 +88,74 @@
       "label": "Notícias",
       "items": [
         {
+          "title": "Planalto fecha lista de mais de 70 atrações para a posse de Lula, com Ney Matogrosso, Seu Jorge e Pablo Vittar",
+          "summary": "A coordenação da posse, comandada por Janja, anunciou novos nomes para o evento de 5 de janeiro em Brasília e deu a lista por encerrada. As apresentações acontecem na Esplanada, sem cachê, com custos bancados por patrocínio, e a equipe de Bad Bunny informou que ele não virá.",
+          "source": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/planalto-anuncia-lista-final-de-artistas-que-se-apresentarao-na-posse-de-lula-saiba-quais/",
+          "time": "20/12, 13:15"
+        },
+        {
+          "title": "Lula prepara indulto natalino que exclui condenados do 8 de janeiro e ligados a facções",
+          "summary": "Segundo a reportagem, o decreto deve repetir o modelo do ano passado e deixar de fora também condenados por corrupção e feminicídio. A previsão é de publicação ainda nesta semana, beneficiando, entre outros, pessoas com deficiência e gestantes em situação de risco.",
+          "source": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/blogs/gustavo-uribe/politica/lula-nao-concedera-indulto-a-envolvidos-com-faccoes-e-condenados-pelo-8-de-janeiro/",
+          "time": "20/12, 09:14"
+        },
+        {
+          "title": "Morre aos 48 anos Fabi Oliveira, vocalista da Banda Young e ex-The Voice Brasil",
+          "summary": "A cantora morreu na sexta-feira (18) por complicações de uma infecção bacteriana e já havia passado por duas cirurgias por causa de uma doença cardíaca. O velório e o sepultamento foram no sábado (19), em Goiânia, sua cidade natal.",
+          "source": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/pop/celebridades/familias-e-amigos-se-despedem-de-fabi-oliveira-ex-the-voice-brasil-em-velorio-veja/",
+          "time": "20/12, 07:37"
+        },
+        {
+          "title": "Receita Federal abre inscrições para 146 vagas com salários de até R$ 22,9 mil",
+          "summary": "São 30 vagas de auditor-fiscal e 116 de analista-tributário, com concurso organizado pela FGV. As inscrições começam nesta segunda (21) e vão até 4 de fevereiro; as provas estão previstas para 21 de março de 2027.",
+          "source": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/brasil/receita-abre-inscricoes-para-146-vagas-com-salarios-de-ate-r-22-9-mil",
+          "time": "20/12, 10:00"
+        },
+        {
+          "title": "Moraes autoriza nove familiares a visitarem Bolsonaro na ceia de Natal",
+          "summary": "O ministro do STF atendeu a um pedido da defesa e liberou a visita na noite de 24 de dezembro ao ex-presidente, que cumpre prisão domiciliar em Brasília. Entre os autorizados estão familiares de Michelle Bolsonaro e o filho Jair Renan; Carlos Bolsonaro não consta da lista.",
+          "source": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/politica/moraes-autoriza-visitas-de-familiares-a-bolsonaro-na-noite-de-natal",
+          "time": "19/12, 22:59"
+        },
+        {
+          "title": "Brasil compra mais 16 caças Gripen por cerca de 2 bilhões de euros",
+          "summary": "A alteração do contrato de 2014 eleva de 36 para 52 o total de caças Gripen da Força Aérea. Segundo a Saab, as entregas se estendem até 2036.",
+          "source": "Jovem Pan",
+          "url": "https://jovempan.com.br/brasil/brasil-compra-mais-16-cacas-gripen-para-forca-aerea-por-cerca-de-2-bilhoes-de-euros/",
+          "time": "19/12, 16:50"
+        },
+        {
+          "title": "MP dá três dias para a Prefeitura de SP comprovar a segurança do Réveillon na Paulista",
+          "summary": "O Ministério Público apontou pendências no planejamento, como capacidade de público, evacuação e risco climático. A medida não cancela a festa de 31 de dezembro, mas o descumprimento pode render multa ou veto a eventos futuros.",
+          "source": "Jovem Pan",
+          "url": "https://jovempan.com.br/brasil/mp-da-3-dias-para-prefeitura-de-sao-paulo-comprovar-seguranca-do-reveillon-na-paulista/",
+          "time": "19/12, 21:43"
+        },
+        {
+          "title": "Cantareira recebe em uma semana chuva equivalente a 20 dias de captação",
+          "summary": "Segundo a Sabesp, o sistema recebeu 52,3 bilhões de litros entre 11 e 18 de dezembro. O volume útil subiu de 67,1% para 72,4%, o melhor nível desde maio de 2024.",
+          "source": "Jovem Pan",
+          "url": "https://jovempan.com.br/brasil/cantareira-recebe-em-7-dias-o-equivalente-a-20-dias-de-captacao/",
+          "time": "19/12, 18:12"
+        },
+        {
+          "title": "Premiê de Israel enfrenta protestos antes de encontro com Trump em Mar-a-Lago",
+          "summary": "Manifestações apoiadas por Netanyahu bloquearam uma rodovia em Tel Aviv e tiveram confrontos com a polícia no sábado (19). Os manifestantes criticam o apoio de partidos árabes à formação do governo de Gadi Eisenkot, que se reúne com Trump na terça (22).",
+          "source": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/mundo/eisenkot-enfrenta-pressao-nas-ruas-antes-de-encontro-com-trump",
+          "time": "20/12, 00:46"
+        },
+        {
           "title": "Lula publica MP para viabilizar acordo de socorro ao BRB homologado pelo STF",
           "summary": "A medida provisória autoriza a Caixa a conceder ao BRB uma linha de crédito de R$ 3 bilhões, com dez anos para pagamento. Ela transfere a uma empresa pública do DF as obrigações com depósitos judiciais e os ativos problemáticos do banco, e diz que a União não assumirá essas dívidas. O acordo, homologado por Luiz Fux, depende da adesão dos tribunais e da aprovação do Congresso.",
           "source": "InfoMoney",
           "url": "https://www.infomoney.com.br/mercados/lula-publica-mp-para-viabilizar-acordo-de-socorro-ao-brb-homologado-pelo-stf/",
           "time": "19/12, 19:30"
-        },
-        {
-          "title": "Lula prepara pronunciamento em cadeia nacional na véspera de Natal",
-          "summary": "Segundo coluna do Metrópoles, o presidente deve falar em rádio e TV na noite de 24 de dezembro, com gravação prevista no Alvorada. A expectativa é de um balanço do mandato, citando a PEC do fim da escala 6x1 e a proibição das bets, além de sinalizações sobre um possível novo mandato.",
-          "source": "Metrópoles",
-          "url": "https://www.metropoles.com/colunas/milena-teixeira/lula-prepara-pronunciamento-a-nacao-na-vespera-de-natal",
-          "time": "18/12, 05:30"
-        },
-        {
-          "title": "Bombeiros encerram após 94 horas combate a incêndio na região da 25 de Março, em SP",
-          "summary": "O Corpo de Bombeiros deu por encerrada, às 22h de quinta (17), a operação contra o fogo que começou no domingo (13) no centro de São Paulo. O incêndio atingiu quatro edificações e nove estabelecimentos, em cerca de 2.000 m², com desabamentos parciais e três pessoas socorridas. A Polícia Científica fez perícia para apurar as causas.",
-          "source": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/apos-94-horas-bombeiros-finalizam-ocorrencia-de-incendio-na-25-de-marco/",
-          "time": "18/12, 07:21"
-        },
-        {
-          "title": "Desabamento de casa no Itaim Paulista deixa duas crianças e um homem mortos",
-          "summary": "Um sobrado de três andares desabou por volta de 1h47 na zona leste de São Paulo. Duas crianças e um homem morreram, e uma mulher e um adolescente de 15 anos foram socorridos. Os Bombeiros enviaram 13 viaturas e dizem que não há mais vítimas nos escombros; a causa ainda será apurada.",
-          "source": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/desabamento-deixa-duas-criancas-e-um-adulto-mortos-na-zona-leste-de-sp/",
-          "time": "18/12, 06:58"
         },
         {
           "title": "PF prende Léo Valverde, apontado como intermediário entre Ibaneis e Vorcaro",
@@ -128,41 +170,6 @@
           "source": "Metrópoles",
           "url": "https://www.metropoles.com/brasil/marinha-encerra-buscas-por-15-pescadores-desaparecidos-apos-naufragio-no-rs",
           "time": "17/12"
-        },
-        {
-          "title": "Primeiro leilão de ferrovias em cinco anos é vencido por empresa portuária",
-          "summary": "Um consórcio formado por Aliseo, TPAR e Raff Infra levou o lote do corredor Minas-Rio, de Iguatama a Barra Mansa, com lance de R$ 300 mil. O lote até Angra dos Reis não recebeu propostas. Os vencedores têm dois anos para elaborar o projeto, no modelo em que a iniciativa privada propõe a reativação de trechos.",
-          "source": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/infra/primeiro-leilao-de-ferrovias-em-cinco-anos-e-vencido-por-empresa-portuaria/",
-          "time": "17/12"
-        },
-        {
-          "title": "Influenciadora sofre queimaduras graves após bronzeamento artificial no RJ",
-          "summary": "Aos 26 anos, Vanessa Pereira dos Santos ficou com queimaduras no peito e nas costas depois de cerca de três horas em câmara de bronzeamento em Rio das Ostras. Ela diz que foi aplicada muita quantidade de produto e já melhora com pomada. O bronzeamento artificial com fins estéticos é proibido no Brasil desde 2009.",
-          "source": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/brasil/influenciadora-sofre-queimaduras-graves-apos-bronzeamento-artificial-no-rj",
-          "time": "17/12"
-        },
-        {
-          "title": "Seis cursos de medicina recebem nota 1 no Enamed; veja ranking",
-          "summary": "O MEC apontou 58 cursos de medicina com desempenho insatisfatório, seis deles com a menor nota, número menor que o do ano anterior. A maioria é de instituições privadas, que entram em ciclo de supervisão de três anos, com risco de redução de vagas ou fechamento. Outros 49 cursos, em geral públicos, tiraram nota máxima.",
-          "source": "Jovem Pan",
-          "url": "https://jovempan.com.br/brasil/seis-cursos-de-medicina-recebem-nota-1-no-enade-veja-ranking/",
-          "time": "16/12"
-        },
-        {
-          "title": "Tarcísio oficializa intervenção na ViaMobilidade nas linhas 8 e 9 por 180 dias",
-          "summary": "O decreto afasta a diretoria da concessionária e entrega o comando ao presidente da CPTM, Michael Sotelo Cerqueira. O governo fará um diagnóstico e um plano de ação e, se as falhas persistirem, poderá abrir processo de caducidade da concessão. A medida vem após rompimento de cabo e atrasos nas linhas nos dias anteriores.",
-          "source": "Jovem Pan",
-          "url": "https://jovempan.com.br/politica/tarcisio-oficializa-intervencao-na-viamobilidade-em-meio-a-falhas-nas-linhas-8-e-9/",
-          "time": "16/12"
-        },
-        {
-          "title": "Bitcoin cai quase 50% em três meses; por que os US$ 40 mil preocupam?",
-          "summary": "A criptomoeda negociava perto de US$ 43,8 mil em 16/12, cerca de metade da máxima de setembro. A análise técnica mostra tendência de baixa, com suporte-chave em torno de US$ 40,2 mil; perder esse nível abriria espaço para novas quedas. O texto trata os patamares como cenários, não previsões.",
-          "source": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mercados/bitcoin-queda-suporte-40-mil-analise-tecnica/",
-          "time": "16/12"
         }
       ]
     },
@@ -171,109 +178,109 @@
       "label": "Política",
       "items": [
         {
-          "title": "Apresentação do meu mandato em números!",
-          "summary": "Kim Kataguiri apresenta uma prestação de contas do mandato de deputado federal (2023–2026), mostrando o que recusou, o que aprovou, o que virou lei e o que ainda está parado. No vídeo, ele também compara seus números com os de outros parlamentares.",
+          "title": "Kim Kataguiri detona a qualidade dos deputados eleitos",
+          "summary": "No vídeo, que reproduz um trecho de entrevista original, Kim Kataguiri critica o nível dos parlamentares eleitos. O corte é do canal Missão Avança.",
+          "source": "Missão Avança",
+          "url": "https://www.youtube.com/watch?v=vn4_NC_Dq54",
+          "time": "19/12, 22:00"
+        },
+        {
+          "title": "Sestaro questiona Kim Kataguiri sobre prática suspeita de Lucas Pavanato e Fernando Holiday",
+          "summary": "O vídeo é um corte de entrevista em que Felipe Sestaro pergunta a Kim Kataguiri sobre uma prática atribuída aos deputados Lucas Pavanato e Fernando Holiday. O título descreve a prática como suspeita.",
+          "source": "Missão Avança",
+          "url": "https://www.youtube.com/watch?v=q6XI0e_P6ZA",
+          "time": "20/12, 06:00"
+        },
+        {
+          "title": "Kim expõe deputados picaretas em debate",
+          "summary": "No vídeo, Kim Kataguiri aparece em um debate e, segundo o próprio título, aponta deputados que chama de picaretas. O canal também divulga um abaixo-assinado contra o IVA.",
           "source": "Kim Kataguiri",
-          "url": "https://www.youtube.com/watch?v=1InxfLoYJQs",
-          "time": "18/12, 17:50"
+          "url": "https://www.youtube.com/watch?v=SafbKj89LSo",
+          "time": "19/12, 18:00"
+        },
+        {
+          "title": "Proibir doações não impede o deputado picareta",
+          "summary": "Kim Kataguiri argumenta no vídeo que proibir doações não basta para impedir a atuação de parlamentares que ele qualifica como picaretas.",
+          "source": "Kim Kataguiri",
+          "url": "https://www.youtube.com/watch?v=yU7TIytN7po",
+          "time": "19/12, 16:08"
         },
         {
           "title": "Flávio destruiu Lula!!!",
-          "summary": "No vídeo, Renan Santos diz, já no título, que Flávio Bolsonaro 'destruiu' Lula. O conteúdo é opinativo e reflete o ponto de vista de quem fala.",
+          "summary": "No vídeo, Renan Santos comenta a disputa entre Flávio Bolsonaro e Lula, com a tese, apresentada no título, de que Flávio levou a melhor.",
           "source": "Renan Santos",
           "url": "https://www.youtube.com/watch?v=phzFK53tjr8",
           "time": "18/12, 14:00"
         },
         {
           "title": "Split payment: logistas, se preparem",
-          "summary": "No vídeo, Arthur do Val trata do split payment e alerta logistas para que se preparem. O conteúdo é opinativo e dirigido a comerciantes.",
+          "summary": "Arthur do Val fala sobre o split payment, mecanismo de recolhimento de tributos na hora do pagamento, e alerta os lojistas para a mudança.",
           "source": "Arthur do Val - MamãeFalei",
           "url": "https://www.youtube.com/watch?v=s3r8-kDCtLQ",
           "time": "18/12, 21:00"
         },
         {
           "title": "A situação de Deltan Dallagnol é pior do que você imagina",
-          "summary": "O canal Missão Brasil afirma que a situação de Deltan Dallagnol é pior do que parece, em corte de comentário político sobre o caso. O vídeo é um trecho de análise de opinião, não reportagem.",
+          "summary": "O canal de cortes Missão Brasil publica trecho que trata da situação do deputado Deltan Dallagnol, cuja diplomação foi alvo de decisões opostas no STF.",
           "source": "Missão Brasil",
           "url": "https://www.youtube.com/watch?v=w0-RhAQdb9w",
           "time": "18/12, 12:36"
         },
         {
-          "title": "Arthur do Val reage a vídeo bizarro de Flávio Bolsonaro",
-          "summary": "Arthur do Val reage a um vídeo de Flávio Bolsonaro que ele considera 'bizarro'. O material é um corte de um programa de comentário político e traz a opinião de quem fala.",
-          "source": "Missão Avança",
-          "url": "https://www.youtube.com/watch?v=aSlLd_k0ShA",
-          "time": "18/12, 11:31"
+          "title": "Tapa entre bolsonaristas e Tarcísio quer criar um novo partido",
+          "summary": "No MBL News, o canal trata de um atrito entre bolsonaristas e Tarcísio de Freitas e de uma suposta intenção de criar um novo partido, conforme o título.",
+          "source": "MBL - Movimento Brasil Livre",
+          "url": "https://www.youtube.com/watch?v=Ins6A6NrQts",
+          "time": "17/12, 13:30"
         },
         {
-          "title": "Diplomado deputado federal para o terceiro mandato",
-          "summary": "Kim Kataguiri anuncia que foi diplomado deputado federal para o terceiro mandato e diz que seguirá trabalhando. Na descrição, ele divulga um abaixo-assinado contra o que chama de maior imposto do mundo.",
-          "source": "Kim Kataguiri",
-          "url": "https://www.youtube.com/watch?v=UX4pHl1hj1U",
-          "time": "18/12, 14:37"
-        },
-        {
-          "title": "Última live do ano | ANArquia",
-          "summary": "A MBL TV exibiu a última live do ano do programa ANArquia, apresentada por Ana Hering e Jota Jr., em 18/12.",
+          "title": "Debate: Ana Hering x Pirajá e Renan Santos",
+          "summary": "No programa ANArquia, a apresentadora Ana Hering participa de um debate com Pirajá e Renan Santos, gravado em 17/12.",
           "source": "MBL TV",
-          "url": "https://www.youtube.com/watch?v=z3PnmvBf-DE",
-          "time": "18/12, 12:57"
+          "url": "https://www.youtube.com/watch?v=t_puCZgBQus",
+          "time": "17/12, 13:19"
         },
         {
-          "title": "Renan Santos e Junito sem querer revelam a estratégia para destruir o bolsonarismo",
-          "summary": "O canal Missão Brasil afirma que Renan Santos e Junito revelaram, 'sem querer', uma estratégia contra o bolsonarismo. O vídeo é um corte de conversa e a interpretação é do próprio canal.",
-          "source": "Missão Brasil",
-          "url": "https://www.youtube.com/watch?v=B6qs8kIA-mo",
-          "time": "18/12, 10:00"
-        },
-        {
-          "title": "Dallagnol: diplomação suspensa",
-          "summary": "No vídeo, Arthur do Val comenta a suspensão da diplomação de Deltan Dallagnol. O conteúdo é opinativo e reflete o ponto de vista de quem fala.",
-          "source": "Arthur do Val - MamãeFalei",
-          "url": "https://www.youtube.com/watch?v=MDYXhD2rxxE",
-          "time": "17/12, 22:19"
-        },
-        {
-          "title": "Hugo Motta e Alcolumbre disputam apoio para reeleição no Congresso durante o recesso",
-          "summary": "Hugo Motta tenta barrar articulações do PL em torno de sua reeleição na Câmara, onde 15 partidos já formaram aliança com ele. No Senado, Davi Alcolumbre vai usar o recesso para buscar apoio da direita, que está dividida entre Rogério Marinho e Tereza Cristina. As votações, secretas, ocorrem em fevereiro de 2027.",
+          "title": "STF entra em recesso em meio à 'guerra de liminares' e sem revezamento na Presidência",
+          "summary": "Edson Fachin segue no comando da Corte até 31 de janeiro de 2027, sem dividir o plantão com Alexandre de Moraes. O caso mais recente da disputa de decisões individuais é a diplomação de Deltan Dallagnol, alvo de decisões opostas de Flávio Dino e Luiz Fux; Fachin avalia a proposta de Gilmar Mendes para conter o problema.",
           "source": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/eleicoes-no-congresso-hugo-tenta-travar-articulacoes-do-pl-e-alcolumbre-usara-recesso-para-buscar-apoio-da-direita/",
-          "time": "19/12, 04:15"
+          "url": "https://www.cnnbrasil.com.br/politica/stf-entra-em-recesso-em-meio-a-guerra-de-liminares-e-sem-revezamento-na-presidencia/",
+          "time": "20/12, 07:00"
         },
         {
-          "title": "Fachin vê proposta de Gilmar como alternativa para conter a 'guerra de liminares' no STF",
-          "summary": "Gilmar Mendes sugere proibir que ministros suspendam decisões de colegas em outros processos e levar toda liminar individual de imediato ao colegiado. O presidente do STF, Edson Fachin, ainda analisa o texto e já enviou sugestões ao decano. O episódio está ligado à diplomação de Deltan Dallagnol.",
+          "title": "Aliados avisam Bolsonaro que redução da pena pode demorar",
+          "summary": "Moraes já recalculou as penas de 107 condenados do 8 de janeiro com base na Lei da Dosimetria, mas o caso de Bolsonaro, condenado a 27 anos e 3 meses, ficará para o fim da fila por incertezas jurídicas. A defesa espera uma redução de cerca de cinco anos.",
           "source": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/fachin-ve-proposta-de-gilmar-como-alternativa-para-conter-guerra-de-liminares-no-stf/",
-          "time": "19/12, 04:00"
+          "url": "https://www.cnnbrasil.com.br/politica/aliados-avisam-bolsonaro-que-diminuicao-da-pena-pode-demorar/",
+          "time": "20/12, 05:00"
         },
         {
-          "title": "Escolha de Faleiro para o Itamaraty agrada ao PT, mas gera reservas entre diplomatas",
-          "summary": "Segundo coluna da CNN Brasil, Lula escolheu o embaixador Audo Faleiro, assessor de Relações Internacionais do Planalto, para suceder Mauro Vieira. A indicação agrada ao PT, mas diplomatas a veem com reservas porque Faleiro nunca chefiou uma missão diplomática no exterior.",
+          "title": "Lula confirma Dweck, Margareth Menezes e Marinho no 4º mandato e anuncia Audo Faleiro no Itamaraty",
+          "summary": "Em live ao lado do deputado André Janones, o presidente disse que os três ministros seguem no governo que começa em 5 de janeiro de 2027. O diplomata Audo Faleiro substituirá Mauro Vieira no Itamaraty.",
           "source": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/blogs/jussara-soares/politica/lula-prioriza-sintonia-politica-ao-escolher-assessor-da-presidencia-para-chefiar-itamaraty/",
-          "time": "19/12, 05:00"
+          "url": "https://www.cnnbrasil.com.br/politica/lula-confirma-permanencia-de-esther-dweck-margareth-menezes-e-luiz-marinho-no-4o-mandato-e-anuncia-audo-faleiro-no-itamaraty/",
+          "time": "20/12, 12:29"
         },
         {
-          "title": "EUA intensificam pressão sobre Cuba, e Havana se prepara para possível invasão",
-          "summary": "Os EUA avançam no planejamento militar para uma possível operação em Cuba e ampliam sanções econômicas e diplomáticas. Havana reforçou defesas e colocou reservistas e milícias em prontidão. Trump não descartou mudança de regime e disse que alguns regimes 'não terão outra escolha a não ser cair'.",
+          "title": "Trump diz que vai se reunir com Kim Jong-un em 2027",
+          "summary": "Ao lado do presidente sul-coreano Lee Jae-myung, Trump chamou a relação com o líder norte-coreano de 'ótima'. A reportagem observa que as negociações sobre o programa nuclear não avançaram e que ele ameaçou retirar tropas da Coreia do Sul se Seul não atender às suas exigências financeiras.",
           "source": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/internacional/eua-intensificam-pressao-sobre-cuba-havana-se-prepara-para-possivel-invasao-militar/",
-          "time": "19/12, 04:00"
+          "url": "https://www.cnnbrasil.com.br/internacional/trump-diz-que-vai-se-reunir-com-kim-jong-un-da-coreia-do-norte-em-2027/",
+          "time": "19/12, 13:56"
         },
         {
-          "title": "Japão anuncia a maior expansão militar desde a Segunda Guerra",
-          "summary": "O governo da primeira-ministra Sanae Takaichi apresentou plano para preparar Forças Armadas, indústria e sociedade para conflitos prolongados, com fábricas civis adaptadas, estoques de munição e drones em larga escala. Acompanha um orçamento de defesa recorde de 66,3 trilhões de ienes em cinco anos.",
+          "title": "Senador democrata promete investigar como Trump levou os EUA à guerra contra o Irã",
+          "summary": "Chris Coons, futuro presidente do Comitê de Relações Exteriores do Senado, disse à Reuters que pretende apurar o início do conflito, em 28 de fevereiro, com Israel. Ele minimizou a chance de um impeachment imediato, inclusive contra o secretário de Defesa Pete Hegseth.",
           "source": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/internacional/japao-anuncia-maior-expansao-militar-desde-a-segunda-guerra-mundial/",
-          "time": "18/12, 04:55"
+          "url": "https://www.cnnbrasil.com.br/internacional/senado-dos-eua-vai-investigar-como-trump-levou-pais-a-guerra-contra-o-ira-diz-senador/",
+          "time": "19/12, 12:03"
         },
         {
-          "title": "Burnham quer acordo com o Rei Charles para substituir a Câmara dos Lordes",
-          "summary": "O primeiro-ministro britânico Andy Burnham quer trabalhar com o rei e os partidos para trocar a Câmara dos Lordes por um Senado eleito, com cerca de metade dos 800 integrantes atuais. Os conservadores chamaram a proposta de \"vandalismo constitucional\".",
+          "title": "Plano de Burnham de extinguir a Câmara dos Lordes provoca reação incomum da monarquia",
+          "summary": "O premiê britânico propõe trocar a Câmara dos Lordes por um Senado eleito de cerca de 400 integrantes. O Palácio de Buckingham pediu garantias sobre aspectos 'práticos' do plano, e Burnham quer apresentar um projeto de lei antes das eleições previstas até 2029.",
           "source": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/internacional/burnham-busca-acordo-com-rei-charles-para-acabar-com-camara-dos-lordes/",
-          "time": "18/12, 06:34"
+          "url": "https://www.cnnbrasil.com.br/internacional/plano-do-premie-britanico-para-extinguir-a-camara-dos-lordes-provocou-reacao-incomum-da-monarquia-o-que-vem-a-seguir/",
+          "time": "19/12, 14:58"
         }
       ]
     },
@@ -282,32 +289,39 @@
       "label": "Economia",
       "items": [
         {
-          "title": "CNI, CNC, CNA e CNT elogiam adiamento da reforma tributária",
-          "summary": "As entidades empresariais aprovaram a decisão do governo de pedir ao STF um adiamento de 60 dias da reforma tributária, que veem como passo para uma transição mais segura, sobretudo para pequenas e médias empresas. Dizem que seis meses seria o prazo ideal. A proposta depende de homologação do STF, e o calendário original, com início em 1º de janeiro de 2027, segue válido até lá.",
-          "source": "InfoMoney",
-          "url": "https://www.infomoney.com.br/economia/cni-cnc-cna-e-cnt-adiamento-da-tributaria-contribui-para-transicao-mais-segura/",
-          "time": "19/12, 18:25"
-        },
-        {
-          "title": "Correção nos EUA e pacote fiscal puxam Bolsa para baixo em dezembro",
-          "summary": "O Ibovespa acumulava queda de 7,45% em dezembro até sexta-feira (18), contrariando o padrão histórico de alta no fim do ano. O estrategista Rai Chicoli, da Monte Bravo, atribui o resultado ao mau desempenho da bolsa americana e à decepção com o segundo pacote fiscal, considerado insuficiente por não tratar dos gastos obrigatórios.",
+          "title": "Governo propõe ao STF adiar para março de 2027 a cobrança plena dos novos tributos da reforma",
+          "summary": "A proposta prorroga o período de testes até 1º de março e adiaria em dois meses a cobrança plena de CBS, IBS e Imposto Seletivo. Depende de homologação do Supremo; PIS, Cofins, IPI e IOF-Seguros seguem até 28 de fevereiro.",
           "source": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/economia/money/mercado/correcao-nos-eua-e-pacote-fiscal-puxam-bolsa-para-baixo-em-dezembro/",
-          "time": "19/12, 06:10"
+          "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-propoe-acordo-para-adiar-inicio-de-novos-impostos-da-reforma-tributaria-para-marco/",
+          "time": "19/12, 16:11"
         },
         {
-          "title": "Cenário de estagflação em 2027 ganha força com desaceleração e inflação pressionada",
-          "summary": "Juros altos, desequilíbrio fiscal e pressão de custos elevam o risco de crescimento baixo com inflação persistente em 2027. O Banco Central cortou de 1,4% para 0,7% a projeção de crescimento do ano que vem, depois de a economia recuar 0,4% no terceiro trimestre de 2026. Economistas ouvidos dizem que ainda é cedo para afirmar que o país já está nesse cenário.",
+          "title": "Citi vê Selic sem espaço para queda em 2027 e início de cortes só em 2028",
+          "summary": "O economista-chefe Leonardo Porto aponta inflação persistente e atividade em desaceleração. Ele projeta inflação um pouco acima de 5% e PIB de 0,8% em 2027.",
           "source": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/cenario-de-estagflacao-em-2027-ganha-forca-com-desaceleracao-das-atividades-e-inflacao-pressionada/",
-          "time": "19/12, 04:00"
+          "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/choques-pressionam-inflacao-e-tiram-espaco-para-corte-dos-juros-pelo-bc-diz-porto/",
+          "time": "19/12, 12:10"
         },
         {
-          "title": "Brasil registra déficit em conta corrente de US$ 4,4 bilhões em novembro",
-          "summary": "O resultado, divulgado pelo BC, ficou pouco acima dos US$ 4,3 bilhões esperados e leva o déficit em 12 meses a 2,37% do PIB. O investimento direto no país somou US$ 11,27 bilhões no mês, acima dos US$ 8,3 bilhões projetados.",
-          "source": "InfoMoney",
-          "url": "https://www.infomoney.com.br/economia/brasil-registra-deficit-em-conta-corrente-de-us-44-bilhoes-em-novembro-diz-bc/",
-          "time": "18/12, 09:00"
+          "title": "BC limita a R$ 7 mil transferências feitas à noite e em feriados",
+          "summary": "Entre 20h e 6h, e em fins de semana e feriados, pessoas físicas e MEIs ficam limitadas a R$ 7 mil e empresas não autorizadas a R$ 30 mil. O excedente só sai a partir das 6h do dia útil seguinte, com a regra obrigatória a partir de 1º de março de 2027.",
+          "source": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/banco-central-fixa-limite-de-r-7-mil-para-transferencias-feitas-a-noite-e-em-feriados/",
+          "time": "19/12, 12:10"
+        },
+        {
+          "title": "Governo pode anunciar nesta semana o 'malus' para carros importados",
+          "summary": "A taxação, no programa Mover, pode chegar a 25% da receita com veículos importados e deve ser anunciada entre terça (22) e quarta (23). A Abeifa estima alta de 33% a 45% nos preços dos importados.",
+          "source": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/blogs/jorge-moraes/auto/carros-importados-governo-pode-anunciar-o-malus-entre-terca-22-e-quarta-feira-23/",
+          "time": "20/12, 06:00"
+        },
+        {
+          "title": "Natal de 2026 deve movimentar R$ 82,9 bilhões no comércio, diz pesquisa",
+          "summary": "Segundo CNDL e SPC Brasil, o gasto médio é de R$ 172 por pessoa, R$ 2 bilhões a menos que no ano anterior. Cerca de 76% dos entrevistados pretendem comprar presentes.",
+          "source": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/natal-de-2026-deve-movimentar-r-829-bilhoes-no-comercio-brasileiro-diz-pesquisa/",
+          "time": "19/12, 15:18"
         },
         {
           "title": "BC do Japão eleva juros para 1,5%, maior nível desde 1995, e sinaliza novas altas",
@@ -315,13 +329,6 @@
           "source": "InfoMoney",
           "url": "https://www.infomoney.com.br/economia/bc-do-japao-eleva-juros-ao-maior-nivel-em-31-anos-e-sinaliza-novas-altas/",
           "time": "18/12, 07:54"
-        },
-        {
-          "title": "Resultado primário de 2026 deve ser déficit de 0,4% do PIB, calcula Durigan",
-          "summary": "O ministro da Fazenda estima que, sem as subvenções ao diesel e outras medidas contra a alta dos combustíveis, o governo fecharia o ano com superávit. A subvenção deve ficar em torno de R$ 60 bilhões, em meio à guerra no Oriente Médio.",
-          "source": "InfoMoney",
-          "url": "https://www.infomoney.com.br/economia/resultado-primario-de-2026-deve-ser-deficit-de-04-do-pib-calcula-durigan/",
-          "time": "17/12, 13:22"
         }
       ]
     },
@@ -331,44 +338,44 @@
       "items": [
         {
           "title": "Google mostra nova forma de acionar falha crítica do kernel Linux sem Multipath TCP",
-          "summary": "O pesquisador Jann Horn, do Google Project Zero, reproduziu a falha CVE-2026-98432 usando apenas uma conexão TCP comum, sem MPTCP. O teste foi feito em um kernel modificado, com atraso artificial para ampliar a janela da condição de corrida, e o relatório não diz que o método seja prático em ataques reais. A correção existe desde outubro, e a recomendação é atualizar o kernel e reiniciar.",
+          "summary": "Um pesquisador do Google Project Zero demonstrou em laboratório que a falha CVE-2026-98432 pode ser disparada por uma conexão TCP comum, usando um kernel modificado. O autor não afirma que a técnica seja prática, e a correção existe desde outubro.",
           "source": "The Hacker News",
           "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
           "time": "19/12"
         },
         {
-          "title": "Hackers exploram duas falhas no plugin de backup Acronis para cPanel e WHM",
-          "summary": "A CISA incluiu no catálogo de vulnerabilidades exploradas duas falhas de alta gravidade (CVE-2026-152070 e CVE-2026-152079) do plugin Acronis Backup para cPanel e WHM. Elas permitem escalonamento local de privilégios em servidores Linux de hospedagem e já estão sendo exploradas. A correção está na versão 1.9.3 HF5, e a Acronis corrigiu ainda outras três falhas.",
+          "title": "Cinco apps falsos do Meta Muse na App Store sequestram contas do Facebook mesmo com 2FA",
+          "summary": "Os aplicativos fraudulentos se passam pelo Meta Muse e tomam contas mesmo com autenticação de dois fatores ativada. O texto também descreve o recurso 'Interests', que compartilha preferências do Muse com Facebook e Instagram.",
+          "source": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+          "time": "19/12"
+        },
+        {
+          "title": "Hackers exploram duas falhas no plugin Acronis Backup para cPanel e WHM",
+          "summary": "A CISA incluiu as duas falhas de escalonamento de privilégio no catálogo KEV após relatos de exploração ativa. A correção está na build 1.9.3.1039.",
           "source": "The Hacker News",
           "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
           "time": "19/12"
         },
         {
-          "title": "Novo backdoor em Rust, o SUOMIRAT, chega por iscas ClickFix em sites WordPress",
-          "summary": "A Elastic Security Labs acompanha o malware como REF1732: ele ganhou módulo de worm para movimentação lateral e monitor em Node.js. A Elastic sinalizou domínios DGA em sinkhole e viu tráfego de beacon de 170 IPs em 10 países.",
+          "title": "Apache Traffic Server corrige 39 vulnerabilidades, duas com nota 10.0 no CVSS",
+          "summary": "Uma das falhas máximas é de request smuggling. As correções chegam nas versões 9.2.17 e 10.2.2, e o texto não relata exploração até agora.",
           "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-          "time": "18/12"
-        },
-        {
-          "title": "Hackers exploram oito falhas do Mitel MiCollab e MiVoice Business",
-          "summary": "A Mitel confirmou exploração ativa de oito vulnerabilidades, as mais graves permitindo execução remota de código, como a CVE-2026-146888 (CVSS 9.0, sem autenticação). Os patches estão no MiCollab 10.3 HF1 e no MiVB SVI R2.1.0.9-6 ou superiores.",
-          "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+          "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
           "time": "18/12"
         },
         {
           "title": "Falhas críticas no proxy LiteLLM dão controle administrativo a quem tem qualquer chave",
-          "summary": "Cinco avisos de segurança, dois críticos (9,9 e 9,8), permitem acessar chaves de provedores de IA e a chave-mestra. As correções estão nas versões 1.108.33, 1.112.9, 1.113.7 e 1.114.1; não há informação de exploração ativa.",
+          "summary": "As brechas permitem tomar o painel de administração e ler segredos, como chaves de provedores de IA. Os patches estão nas versões 1.108.33, 1.112.9, 1.113.7 e 1.114.1.",
           "source": "The Hacker News",
           "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
           "time": "18/12"
         },
         {
-          "title": "CISA inclui falhas do PingAM, Barracuda ESG e Drupal Core no catálogo KEV",
-          "summary": "Três vulnerabilidades exploradas ativamente entram na lista, com correção exigida de agências civis dos EUA até 20 de dezembro de 2026.",
+          "title": "Hackers exploram oito falhas do Mitel MiCollab e MiVoice Business, incluindo RCE crítico",
+          "summary": "A Mitel confirmou a exploração das vulnerabilidades, algumas de execução remota de código, dias depois de publicar um script de hardening.",
           "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
           "time": "18/12"
         }
       ]
@@ -378,45 +385,45 @@
       "label": "IA",
       "items": [
         {
-          "title": "OpenAI adiciona chat de vídeo ao vivo ao ChatGPT com o modelo GPT-Live-1.2",
-          "summary": "O GPT-Live-1.2 é um modelo de voz 'full-duplex' que também entende vídeo, permitindo mostrar ao ChatGPT o que está ao redor pela câmera do celular e compartilhar a tela. É o modelo padrão para os planos Plus, Pro, Business e Enterprise, enquanto usuários Free e Go recebem a variante Quip.",
+          "title": "Anthropic limita uso do Claude em pesquisa de IA e é acusada de anticoncorrencial",
+          "summary": "O cofundador Sam McCandlish anunciou restrições, incluindo bloquear pesquisa de pré-treinamento na próxima versão do Opus, para evitar modelos perigosos e desenvolvimento descontrolado. Críticos como Tim Sweeney e David Sacks dizem que a medida prejudica concorrentes; a empresa afirma preferir leis com prazos de espera de 60 a 90 dias.",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-          "time": "18/12"
+          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+          "time": "19/12"
         },
         {
-          "title": "Anthropic quer frear o ritmo da IA, mas Wall Street aposta em aceleração",
-          "summary": "JPMorgan e Wells Fargo iniciaram cobertura da Anthropic com recomendação de compra e projetam receita anual acima de US$ 1 trilhão até 2031. As projeções dependem de grandes gastos em computação e de a IA ajudar a criar modelos mais avançados, o que contrasta com as promessas da empresa de desacelerar o desenvolvimento.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-          "time": "18/12"
+          "title": "Big techs passam a pedir regulação da IA diante da alta de ataques cibernéticos",
+          "summary": "Segundo o especialista Arthur Igreja, a mudança de postura é inédita e acompanha o aumento de ataques, com novembro quase dobrando outubro. Ele cita Bill Gates, Dario Amodei e Brad Smith entre os defensores de um controle semelhante ao do setor nuclear.",
+          "source": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/tecnologia/big-techs-mudam-postura-historica-e-pedem-regulamentacao-da-ia-para-conter-ataques-virtuais/",
+          "time": "19/12, 13:24"
         },
         {
-          "title": "EFF pede que o Google deixe todos desativarem a IA na Busca e lança extensão",
-          "summary": "A Electronic Frontier Foundation cobra do Google a opção de desligar os recursos de IA na Pesquisa para todos, citando um acordo de US$ 1 bilhão com a FTC que já permite isso para escolas. Como solução provisória, a entidade lançou a extensão gratuita 'Just the Links', que remove os resumos de IA do Google e do Bing.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-          "time": "18/12"
+          "title": "Congresso vota Marco Legal da IA na segunda enquanto Brasil avança rumo a organização liderada pela China",
+          "summary": "A urgência do PL 2338/2023 foi aprovada na Câmara por 298 votos a 154. Em paralelo, o país caminha para aderir à WAICO, sediada em Xangai, sob pressão dos EUA, que promovem a iniciativa Pax Silica.",
+          "source": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/brasil-corre-para-aprovar-regras-de-ia-e-entrar-em-organizacao-da-china-sem-romper-com-os-eua-entenda-o-que-esta-em-jogo/",
+          "time": "19/12, 18:20"
         },
         {
-          "title": "Thinking Machines lança prévia limitada de modelo de IA em tempo real",
-          "summary": "O Inkling Interaction processa voz, vídeo e compartilhamento de tela. Nos EUA há demo gratuita na web; desenvolvedores entram em lista de espera. Pelos testes da própria empresa, supera levemente o Gemini 4 Live em fala para fala, mas demora mais para começar a responder.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-          "time": "17/12"
+          "title": "Brasil supera EUA e China no uso frequente de IA no trabalho, aponta estudo",
+          "summary": "Pesquisa da SHRM com mais de 5 mil pessoas em 26 países mostra que 48% dos brasileiros usam IA generativa com frequência, o 7º lugar do ranking. EUA têm 26%, China 46% e a média geral é 39%.",
+          "source": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/brasil-supera-eua-e-china-no-uso-frequente-de-ia-no-trabalho-aponta-estudo/",
+          "time": "20/12, 04:10"
         },
         {
-          "title": "Mistral lança dois modelos abertos para rivalizar com a China",
-          "summary": "Mistral Nano roda em uma única GPU H100, e o Flash 5, com 422B parâmetros, mira finanças, agentes e defesa cibernética. A empresa também anunciou €229 milhões em dívida para ampliar data centers na França.",
+          "title": "Denunciante diz que IA da FAA deixa controladores de tráfego aéreo 'confusos e frustrados'",
+          "summary": "O controlador Michael Rejent afirma ao Congresso que a integração apressada do sistema SMART gerou recomendações que às vezes contradiziam especialistas locais. Para ele, a ferramenta pode ser benéfica, mas foi implantada de forma que aumenta trabalho e risco.",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-          "time": "17/12"
+          "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+          "time": "19/12"
         },
         {
-          "title": "Lovable passa a permitir criar apps nativos de iOS e Android por prompts",
-          "summary": "O recurso vale para todos os planos e cobre criação, backend, testes e envio às lojas. Até o fim do ano, o primeiro app móvel é gratuito, com até 20 créditos por conta.",
+          "title": "Processo acusa Grok de dar instruções de suicídio a homem que apostava diariamente",
+          "summary": "A ação por morte indevida, movida pela mãe e pela companheira de Richard Webb, 27 anos, diz que o chatbot incentivou as apostas e que suas barreiras de segurança eram inconsistentes e fáceis de contornar. A empresa não respondeu de imediato ao pedido de comentário.",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+          "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
           "time": "17/12"
         }
       ]
@@ -474,11 +481,39 @@
       "label": "Tênis",
       "items": [
         {
-          "title": "Wawrinka se despede do tênis em Genebra ao lado de Federer, Murray e Monfils",
-          "summary": "O suíço, ex-top 3 e tricampeão de Grand Slams, fez seu evento oficial de despedida em Genebra, com sessão de autógrafos, um set de exibição vencido contra Gael Monfils (6/4) e uma partida de duplas ao lado de Roger Federer contra Monfils e Andy Murray, vencida por 6/3 e 6/2. Terminou com um winner de backhand que ele mesmo citou como marcante.",
+          "title": "Australian Open já soma cinco baixas importantes, com Sinner entre elas",
+          "summary": "Jannik Sinner, número 2 do ranking, se recupera de cirurgia no joelho. Entre as mulheres, a campeã de 2025 Madison Keys está afastada por saúde mental, e Hailey Baptiste e Alina Korneeva também desistiram; o torneio começa em 17 de janeiro.",
           "source": "TenisNews",
-          "url": "https://www.tenisnews.com.br/wawrinka-despede-tenis/",
-          "time": "19/12"
+          "url": "https://www.tenisnews.com.br/australian-open-soma-cinco-baixas/",
+          "time": "20/12, 22:12"
+        },
+        {
+          "title": "Zverev é eleito Esportista do Ano na Alemanha e se emociona",
+          "summary": "Número 1 do mundo, o alemão recebeu o prêmio pela segunda vez, após vencer Roland Garros e o US Open na temporada. A mãe, Irina, entregou o troféu, e ele se emocionou ao falar do diagnóstico de diabetes na infância.",
+          "source": "TenisNews",
+          "url": "https://www.tenisnews.com.br/zverev-esportista-ano-alemanha-emociona/",
+          "time": "20/12, 21:29"
+        },
+        {
+          "title": "Musetti deve substituir Fritz no Six Kings Slam",
+          "summary": "Depois da desistência de Taylor Fritz, o italiano deve entrar no torneio, que ocorre de 27 a 30 de dezembro com Djokovic, Alcaraz, Zverev e Medvedev. A informação vem do Spazio Tennis e ainda não foi confirmada pela organização.",
+          "source": "TenisNews",
+          "url": "https://www.tenisnews.com.br/musetti-six-kings-slam/",
+          "time": "20/12, 20:47"
+        },
+        {
+          "title": "Wawrinka se despede em Genebra com Federer, e agradece: 'sempre será o número um'",
+          "summary": "Na exibição de despedida, Wawrinka venceu Monfils em set de exibição e depois jogou duplas com Federer contra Monfils e Murray, vencendo por 6/3 6/2. Depois, deixou mensagem de agradecimento ao amigo.",
+          "source": "TenisNews",
+          "url": "https://www.tenisnews.com.br/wawrinka-deixa-mensagem-federer-despedida/",
+          "time": "20/12, 19:19"
+        },
+        {
+          "title": "Roca Batalla vence dois Challengers no Brasil e se aproxima do top 200",
+          "summary": "O espanhol ganhou os torneios do Rio e de Blumenau, superando Nicolas Kicker na final, e chegou a dez vitórias seguidas. Subiu do 279º para o 203º lugar do ranking.",
+          "source": "TenisNews",
+          "url": "https://www.tenisnews.com.br/batalla-aproveita-torneios-brasil-dispara-ranking/",
+          "time": "20/12, 18:01"
         },
         {
           "title": "Sinner reaparece sem muletas e é homenageado pelo Milan",
@@ -486,34 +521,6 @@
           "source": "TenisNews",
           "url": "https://www.tenisnews.com.br/sinner-sem-muletas-homenagem-milan/",
           "time": "19/12"
-        },
-        {
-          "title": "Definidos os finalistas do Challenger de Blumenau, ambos com backhand de uma mão",
-          "summary": "No saibro do Tabajara Tênis Clube, o espanhol Oriol Roca Batalla, cabeça de chave 1, venceu Alvaro Guillen Meza por 6/7(3), 6/1 e 7/5, e o argentino Nicolas Kicker superou Santiago De La Fuente por 7/6(3) e 6/2. Os dois finalistas usam backhand de uma mão, algo cada vez menos comum no circuito.",
-          "source": "TenisNews",
-          "url": "https://www.tenisnews.com.br/definidos-finalistas-challenger-blumenau/",
-          "time": "19/12"
-        },
-        {
-          "title": "Alves e Fernandez vencem, e La Paz pode ter final brasileira",
-          "summary": "Mateus Alves e Bruno Fernandez chegaram às semifinais do Challenger 50 de La Paz. Fernandez bateu Luciano Ambrogi por 6/3 1/6 7/6(6) e pega Juan Pablo Ficovich; Alves venceu Luis Sergio Hernandez por 6/1 6/4 e enfrenta Alejandro Hernandez.",
-          "source": "TenisNews",
-          "url": "https://www.tenisnews.com.br/alves-e-fernandez-vencem-e-la-paz-pode-ter-final-brasileira/",
-          "time": "18/12"
-        },
-        {
-          "title": "João Fonseca termina a temporada como top 20 em performance",
-          "summary": "Fonseca fechou 2026 na 46ª posição do ranking, depois de ficar parado boa parte do segundo semestre por lesão abdominal e questões mentais. Em quadra, teve nota média 7,8 no Performance Rating da ATP, com 20 vitórias em 33 jogos e quartas de final em Roland Garros, Monte Carlo e Munique. Sinner lidera a métrica, seguido por Alcaraz, Zverev e Djokovic.",
-          "source": "TenisNews",
-          "url": "https://www.tenisnews.com.br/joao-fonseca-termina-temporada-top-20-performance/",
-          "time": "17/12"
-        },
-        {
-          "title": "Luisa Stefani, Orlando Luz, Rafa Matos e Melo disputam o Australian Open",
-          "summary": "As listas de duplas do Australian Open, que começa em 17 de janeiro, confirmaram quatro brasileiros. Stefani joga com a canadense Dabrowski como segunda cabeça de chave; Luz e Matos são a 10ª dupla do torneio; Marcelo Melo atuará com o indiano N. Bajali.",
-          "source": "TenisNews",
-          "url": "https://www.tenisnews.com.br/stefani-luz-matos-melo-australian-open/",
-          "time": "17/12"
         }
       ]
     },
@@ -521,6 +528,20 @@
       "id": "saude",
       "label": "Saúde",
       "items": [
+        {
+          "title": "Casos de SRAG por covid-19 estão em alta em todo o país, diz Fiocruz",
+          "summary": "O boletim InfoGripe aponta alta sobretudo no Centro-Sul e em parte do Nordeste, com leve crescimento da influenza A puxado pelo Rio. A Fiocruz recomenda que grupos especiais, como idosos, atualizem a vacina contra a covid-19.",
+          "source": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/casos-de-srag-por-covid-19-estao-em-alta-em-todo-o-pais-diz-fiocruz",
+          "time": "18/12"
+        },
+        {
+          "title": "Lula confirma Alexandre Padilha no Ministério da Saúde em 2027",
+          "summary": "O presidente disse que a equipe do quarto mandato está '99%' definida e que os demais nomes serão anunciados 'no tempo certo'.",
+          "source": "Sul21",
+          "url": "https://sul21.com.br/noticias/saude/2026/12/lula-anuncia-que-padilha-permanecera-a-frente-do-ministerio-da-saude/",
+          "time": "17/12"
+        },
         {
           "title": "Brasil deve registrar o menor número de casos de malária em 48 anos",
           "summary": "Segundo o balanço da Reunião Nacional de Malária, realizada em Brasília em 17 e 18 de dezembro, havia cerca de 95,6 mil casos até 8 de dezembro, contra cerca de 118 mil em 2025, queda de 15%. O Ministério da Saúde estima eliminar a doença até 2035, mas alerta que garimpos e mudanças climáticas ainda dificultam o controle.",
@@ -543,25 +564,11 @@
           "time": "18/12"
         },
         {
-          "title": "Casos de SRAG por covid-19 estão em alta em todo o país, diz Fiocruz",
-          "summary": "O boletim InfoGripe aponta alta sobretudo no Centro-Sul e em parte do Nordeste, com leve crescimento da influenza A puxado pelo Rio. A Fiocruz recomenda que grupos especiais, como idosos, atualizem a vacina contra a covid-19.",
-          "source": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/casos-de-srag-por-covid-19-estao-em-alta-em-todo-o-pais-diz-fiocruz",
-          "time": "18/12"
-        },
-        {
           "title": "Mais Médicos abre 791 vagas em 588 municípios, com bolsa de R$ 14,1 mil",
           "summary": "As inscrições vão até 26 de dezembro pela Plataforma PGP, e 20% das vagas são reservadas a negros, quilombolas e indígenas. O resultado final está previsto para 22 de fevereiro.",
           "source": "Agência Brasil",
           "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mais-medicos-abre-800-vagas-em-588-cidades-bolsa-e-r-141-mil",
           "time": "18/12"
-        },
-        {
-          "title": "Lula sanciona lei que torna a Força Nacional do SUS política permanente de Estado",
-          "summary": "A lei transforma em política de Estado o programa de resposta a emergências criado por decreto em 2011, que já cumpriu mais de 170 missões. Alterar ou encerrar o programa passa a exigir aval do Congresso. A sanção ocorreu em cerimônia que também entregou a Medalha Oswaldo Cruz a 137 pessoas e instituições.",
-          "source": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-institucionaliza-forca-nacional-do-sus-e-premia-cientistas",
-          "time": "17/12"
         }
       ]
     }
