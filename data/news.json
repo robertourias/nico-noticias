@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-25T03:23:00-03:00",
+  "updatedAt": "2026-12-26T03:21:38-03:00",
   "markets": {
-    "asOf": "Fechamento de 23/12 · cripto de 24/12 · Nasdaq 100 indisponível",
+    "asOf": "Fechamento de 23/12 (B3, câmbio) e 24/12 (EUA) · cripto de 25/12 às 17:07",
     "items": [
       {
         "id": "ibov",
@@ -12,7 +12,7 @@
       {
         "id": "ifix",
         "label": "IFIX",
-        "value": "3.627 pts",
+        "value": "3.626,87 pts",
         "change": 1.85
       },
       {
@@ -24,20 +24,20 @@
       {
         "id": "sp500",
         "label": "S&P 500",
-        "value": "7.378 pts",
-        "change": 0.83
+        "value": "7.430,93 pts",
+        "change": 0.71
       },
       {
         "id": "nasdaq100",
         "label": "Nasdaq 100",
-        "value": null,
-        "change": null
+        "value": "28.003,51 pts",
+        "change": 0.5
       },
       {
         "id": "dow",
         "label": "Dow Jones",
-        "value": "50.106 pts",
-        "change": 0.65
+        "value": "50.539,15 pts",
+        "change": 0.86
       },
       {
         "id": "usd",
@@ -49,38 +49,38 @@
         "id": "eur",
         "label": "Euro",
         "value": "R$ 6,03",
-        "change": -0.51
+        "change": -0.39
       },
       {
         "id": "btc",
         "label": "BTC",
-        "value": "US$ 48.100",
-        "change": 1.77
+        "value": "US$ 49.446",
+        "change": 2.23
       },
       {
         "id": "eth",
         "label": "ETH",
-        "value": "US$ 1.564",
+        "value": "US$ 1.577",
         "change": 2.96
       },
       {
         "id": "sol",
         "label": "SOL",
-        "value": "US$ 60,47",
-        "change": 2.28
+        "value": "US$ 60,98",
+        "change": 2.04
       }
     ]
   },
   "weather": {
-    "date": "2026-12-25",
-    "condition": "sol com muitas nuvens e possibilidade de pancadas à tarde e à noite",
-    "min": 22,
-    "max": 33,
+    "date": "2026-12-26",
+    "condition": "sol e calor no início do dia, com pancadas de chuva a partir do início da tarde com a frente fria",
+    "min": null,
+    "max": 30,
     "rainChance": null,
     "rainMm": null,
     "uv": null,
-    "source": "InfoMoney (Defesa Civil e Climatempo)",
-    "url": "https://www.infomoney.com.br/mercados/vai-chover-sao-paulo-natal/"
+    "source": "Climatempo",
+    "url": "https://www.climatempo.com.br/noticia/sudeste/natal-2026-em-sp-previsao-do-tempo-de-24-a-27-de-dezembro"
   },
   "categories": [
     {
@@ -88,88 +88,88 @@
       "label": "Notícias",
       "items": [
         {
-          "title": "Venezuelanos passam o Natal de luto seis meses após terremoto que matou mais de 6.500",
-          "summary": "Moradores de La Guaira ainda procuram parentes soterrados após os terremotos de 24 de junho. Uma família relata que o prédio de 12 andares onde vivia desabou e matou vários parentes. As buscas seguem durante as festas, e um morador diz que cerca de 40 corpos ainda faltam ser retirados.",
-          "source": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/internacional/venezuelanos-vivem-natal-de-luto-meses-apos-terremoto-que-deixou-mais-de-6-500-mortos/",
-          "time": "ontem, 11:32"
-        },
-        {
-          "title": "Anvisa atualiza orientações sobre mpox e recomenda isolar suspeitos antes do resultado do exame",
-          "summary": "Nova nota técnica substitui a de 2022 e vale para hospitais, ambulatórios e postos. Casos suspeitos devem ser isolados já na triagem e notificados em até 24 horas. O Brasil soma 3.408 casos confirmados e seis mortes em 2026, segundo painel do Ministério da Saúde de 23/12.",
-          "source": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/saude/mpox-anvisa-atualiza-orientacoes-para-hospitais-e-postos-e-recomenda-isolar-suspeitos-antes-mesmo-do-resultado-do-exame/",
-          "time": "ontem, 12:10"
-        },
-        {
-          "title": "Tempestade nos EUA atrasa voos na véspera de Natal e deixa mais de 200 mil sem energia",
-          "summary": "Uma tempestade no leste americano afetou os voos, principalmente no Nordeste do país. Segundo o FlightAware, mais de 2.900 voos tiveram atraso e mais de 460 foram cancelados, com LaGuardia, Logan e JFK entre os mais afetados. Mais de 200 mil consumidores estavam sem luz.",
-          "source": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/internacional/tempestade-nos-eua-cancela-1-300-voos-e-deixa-mais-de-200-mil-pontos-sem-energia/",
-          "time": "ontem, 11:58"
-        },
-        {
-          "title": "Bombeiros encerram buscas após desabamento que matou três pessoas da mesma família em Franco da Rocha",
-          "summary": "Um sobrado caiu na Rua Lázaro Roque, na Grande São Paulo, e uma adolescente de 17 anos foi resgatada com vida. A operação durou cerca de 24 horas, com 101 militares, e terminou às 4h de quinta. A perícia deve apontar as causas, e os imóveis da área seguem interditados.",
-          "source": "Jovem Pan",
-          "url": "https://jovempan.com.br/brasil/bombeiros-encerram-buscas-apos-desabamento-com-tres-mortos-em-franco-da-rocha/",
-          "time": "ontem, 13:06"
-        },
-        {
-          "title": "Nova variante de covid-19 se espalha pelo Brasil, diz Fiocruz",
-          "summary": "A linhagem PJ.2.1 apareceu em 66% das amostras analisadas entre 15/11 e 12/12, à frente da XFG. A pesquisadora afirma que ela pode ser mais transmissível, mas não há evidência de doença mais grave e vacinas e testes seguem eficazes. O Ministério da Saúde alerta que mais de 95% dos idosos e gestantes estão com a vacinação atrasada.",
-          "source": "Jovem Pan",
-          "url": "https://jovempan.com.br/saude/nova-variante-de-covid-19-se-espalha-pelo-brasil-diz-fiocruz/",
-          "time": "ontem, 15:27"
-        },
-        {
-          "title": "SP terá ônibus sem cobradores nos fins de semana por causa da escala 5x2",
-          "summary": "A Prefeitura determinou que 340 linhas circulem sem cobrador aos sábados a partir do dia 26, e toda a frota fará isso aos domingos. A gestão estima economizar R$ 191,5 milhões por ano e diz que os empregos serão mantidos. Uma estimativa da SPTrans prevê alta de até quase 20% no custo do sistema com o fim da escala 6x1.",
-          "source": "Jovem Pan",
-          "url": "https://jovempan.com.br/brasil/sp-tera-onibus-sem-cobradores-aos-sabados-e-domingos-por-causa-da-escala-5x2-determina-nunes/",
-          "time": "ontem, 11:52"
-        },
-        {
-          "title": "São Paulo registra 36°C e bate recorde de calor de 2026",
-          "summary": "A capital paulista chegou a 36°C na quarta-feira (23), superando os 35,5°C do dia anterior. O calor deve durar até sábado (26), com chance de pancadas de chuva com raios à tarde e à noite. A Defesa Civil orienta hidratação e cuidado com crianças, idosos e animais.",
-          "source": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/brasil/sp-registra-36-c-e-bate-novo-recorde-de-calor-em-2026",
-          "time": "23/12"
-        },
-        {
-          "title": "Aneel mantém bandeira verde em janeiro, sem custo extra na conta de luz",
-          "summary": "A agência manteve a bandeira verde para janeiro de 2027. A decisão se deve ao bom nível dos reservatórios das hidrelétricas com as chuvas, o que dispensa termelétricas mais caras. O anúncio foi feito na quarta-feira (23).",
-          "source": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/economia/sem-taxa-extra-aneel-mantem-bandeira-verde-para-janeiro",
-          "time": "ontem, 07:00"
-        },
-        {
-          "title": "Homem-bomba ataca funeral no Paquistão e deixa ao menos 27 mortos",
-          "summary": "O atentado ocorreu em Qambar Khel, distrito de Khyber, e feriu cerca de 20 pessoas. As autoridades atribuem o ataque a militantes ligados ao Talibã paquistanês, mas o grupo nega participação e ninguém assumiu a autoria. O presidente e o primeiro-ministro condenaram o ato.",
+          "title": "Incêndio em casa de repouso em Porto Belo (SC) deixa 13 mortos",
+          "summary": "O fogo atingiu um lar de idosos no litoral catarinense; sete pessoas foram resgatadas com vida. A causa ainda é investigada. O governo de Santa Catarina decretou luto oficial pelas vítimas.",
           "source": "Metrópoles",
-          "url": "https://www.metropoles.com/mundo/homem-bomba-ataque-suicida-em-funeral-causa-dezenas-de-mortes-no-paquistao",
-          "time": "ontem, 09:41"
+          "url": "https://www.metropoles.com/brasil/incendio-em-lar-de-idosos-deixa-13-mortos-em-porto-belo-litoral-de-sc",
+          "time": "ontem, 22:25"
         },
         {
-          "title": "Na Missa do Galo, papa Leão XIV diz que o caminho da vida está na caridade",
-          "summary": "Em seu segundo Natal à frente da Igreja, o papa celebrou a missa na Basílica de São Pedro e falou em humildade e dom de si. Ele associou guerras e insegurança a erros humanos e pediu serviço ao próximo. Nesta sexta há missa de Natal e bênção Urbi et Orbi.",
+          "title": "Onda de calor com alerta vermelho do Inmet atinge vários estados no Natal",
+          "summary": "O aviso vale para Goiás, Mato Grosso, Mato Grosso do Sul, parte da Bahia e do Piauí, norte de SP, Minas e todo o Rio, com temperaturas até 5°C acima do esperado. O alerta vai até 28 de dezembro e pode se estender até 1º de janeiro, segundo o Climatempo.",
+          "source": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/nacional/natal-tem-onda-de-calor-sufocante-em-varios-estados-do-brasil-que-deixa-a-temperatura-ate-5oc-acima-da-media-veja-ate-quando-vai/",
+          "time": "ontem, 03:33"
+        },
+        {
+          "title": "Bolsonaro tem discreta melhora, mas ainda sofre com fadiga, diz médico",
+          "summary": "Relatório enviado a Moraes aponta pequena melhora na recuperação de uma pneumonia broncoaspirativa, com fadiga e suboclusão intestinal. Bolsonaro cumpre prisão domiciliar e deve manter reabilitação cardiorrespiratória e exercícios de equilíbrio.",
           "source": "Metrópoles",
-          "url": "https://www.metropoles.com/mundo/na-missa-do-galo-papa-leao-xiv-diz-que-caminho-da-vida-esta-na-caridade",
-          "time": "ontem, 20:10"
+          "url": "https://www.metropoles.com/colunas/manoela-alcantara/bolsonaro-tem-discreta-melhora-mas-ainda-sofre-com-fadiga-diz-medico",
+          "time": "ontem, 22:13"
         },
         {
-          "title": "Sensação térmica passa de 44°C e atendimentos médicos sobem 32% no Rio",
-          "summary": "O Rio entrou no nível 5 de calor, o mais alto da escala, e os hospitais municipais fizeram 3.600 atendimentos desde sábado. Mais de 30 mil imóveis ficaram sem luz, o que a Light atribui a furto de cabos. A previsão é de calor até o fim de semana.",
-          "source": "Band",
-          "url": "https://www.band.com.br/nacional/rj/sensacao-termica-passa-de-44c-e-atendimentos-medicos-sobem-32-no-rj",
-          "time": "ontem, 19:35"
+          "title": "Justiça nega suspender MP que reduz prêmios da Mega da Virada",
+          "summary": "A presidente do TRF-1 negou o pedido de urgência contra a MP que corta de 43,79% para 41,68% a fatia da arrecadação destinada a prêmios e ao IR. Para ela, não há prova de dano grave antes da análise pelo relator, após o recesso.",
+          "source": "Metrópoles",
+          "url": "https://www.metropoles.com/colunas/grande-angular/justica-nega-suspender-efeito-de-mp-que-reduz-premios-sobre-mega-da-virada",
+          "time": "ontem, 10:15"
         },
         {
-          "title": "Tomate sobe 188% em 2026 e alimentos devem continuar caros em 2027",
-          "summary": "Pelo IPCA-15, o tomate teve a maior alta do ano, seguido de cebola e limão. As chuvas irregulares afetaram as lavouras e pesaram na ceia de Natal. Economistas veem risco de novas altas em 2027 por causa do El Niño, do petróleo e de reajustes de água e luz.",
-          "source": "Band",
-          "url": "https://www.band.com.br/economia/tomate-dispara-188-em-2026-e-alimentos-devem-continuar-caros-em-2027-2",
-          "time": "ontem, 19:45"
+          "title": "SP bate recorde de calor pelo 3º dia seguido e chega a 36,9°C",
+          "summary": "A estação de Interlagos marcou 36,9°C na véspera de Natal, segundo a Defesa Civil. O recorde histórico da capital segue sendo 38,5°C, de novembro de 2023. A previsão é de calor intenso até o fim de semana, com possibilidade de pancadas isoladas.",
+          "source": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/brasil/sp-bate-recorde-de-calor-pelo-3-dia-e-chega-a-36-9-c-na-vespera-de-natal",
+          "time": "24/12"
+        },
+        {
+          "title": "Rio registra mais de 3,6 mil atendimentos ligados ao calor e entra no nível 5",
+          "summary": "Entre 19 e 23 de dezembro foram 3.620 atendimentos possivelmente relacionados ao calor, média de 724 por dia e cerca de 32% acima do esperado. Na quarta (23), a cidade chegou pela primeira vez ao nível 5, o mais alto da escala municipal.",
+          "source": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/blogs/cleber-rodrigues/nacional/sudeste/rj/rio-registra-mais-de-36-mil-atendimentos-relacionados-ao-calor-cidade-esta-em-nivel-5-apos-altas-temperaturas/",
+          "time": "24/12"
+        },
+        {
+          "title": "Passageiros protestam em Guarulhos após cancelamentos na véspera de Natal",
+          "summary": "Voos foram cancelados desde a tarde de 23/12. As companhias citam o clima, mas passageiros relatam overbooking, e a Polícia Federal reforçou a segurança no aeroporto. A matéria lembra as regras da Anac sobre assistência em atrasos.",
+          "source": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/natal-no-aeroporto-de-guarulhos-comeca-com-cancelamentos-overbooking-e-revolta-de-passageiros/",
+          "time": "24/12"
+        },
+        {
+          "title": "Deslizamento no Peru deixa 64 mortos e dezenas de desaparecidos",
+          "summary": "A queda de terra e rochas na Rodovia Interoceânica do Sul, nos Andes, também deixou 60 desaparecidos e 59 feridos, segundo o Indeci. Mais de 10 mil moradores de San Gabán ficaram isolados.",
+          "source": "Jovem Pan",
+          "url": "https://jovempan.com.br/mundo/sobe-para-64-o-numero-de-mortos-por-deslizamento-de-terra-no-peru/",
+          "time": "24/12"
+        },
+        {
+          "title": "Estrutura cai sobre os trilhos e paralisa linhas 12 e 13 da CPTM em SP",
+          "summary": "A queda ocorreu por volta das 16h15 de quinta (24), após ventos fortes, e interrompeu as linhas 12-Safira e 13-Jade. Foi acionado o Paese, com 60 ônibus para a 12 e 21 para a 13, e a Defesa Civil alertou para chuva forte na Zona Norte e em Guarulhos.",
+          "source": "Jovem Pan",
+          "url": "https://jovempan.com.br/brasil/estrutura-cai-sobre-trilhos-apos-ventos-fortes-e-paralisa-linhas-12-safira-e-13-jade/",
+          "time": "24/12"
+        },
+        {
+          "title": "Polícia investiga morte de PM baleado ao reagir a assalto no Morumbi",
+          "summary": "Um cabo da PM de 52 anos, de folga, foi baleado na noite de 23/12 ao reagir a uma invasão em casa na zona sul de SP. Pelo boletim de ocorrência, ao menos quatro suspeitos entraram no imóvel e outros dois esperavam em um veículo.",
+          "source": "Jovem Pan",
+          "url": "https://jovempan.com.br/brasil/policia-investiga-morte-de-pm-baleado-apos-reagir-a-tentativa-de-roubo-no-morumbi/",
+          "time": "24/12"
+        },
+        {
+          "title": "Sete participantes de corrida na lama em Atibaia são diagnosticados com leptospirose",
+          "summary": "Segundo a Secretaria de Saúde de SP, houve 62 casos suspeitos entre os participantes da prova de 8 de novembro: 14 foram descartados e 41 seguem em investigação. A origem da contaminação não foi confirmada, e a organizadora diz não ter sido comunicada oficialmente.",
+          "source": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/brasil/7-pessoas-sao-diagnosticadas-com-leptospirose-apos-corrida-na-lama-em-sp",
+          "time": "24/12"
+        },
+        {
+          "title": "Bolsa Família 2027: pagamentos passam de dez para quatro dias úteis a partir de março",
+          "summary": "O calendário divulgado mantém a ordem pelo final do NIS. Janeiro e fevereiro serão meses de transição, com distribuição gradual dos repasses a partir do quarto dia de pagamento.",
+          "source": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/brasil/bolsa-familia-governo-divulga-calendario-de-pagamento-2027",
+          "time": "24/12"
         }
       ]
     },
@@ -178,109 +178,109 @@
       "label": "Política",
       "items": [
         {
-          "title": "Reforma tributária ADIADA!",
-          "summary": "No vídeo, Kim Kataguiri comenta o adiamento da reforma tributária. O canal associa o tema à campanha de um abaixo-assinado contra o que chama de \"maior imposto do mundo\".",
+          "title": "Ministro do STF vai ter que ser ÉTICO? Só se quiser.",
+          "summary": "Pelo título, Kim Kataguiri ironiza a exigência de conduta ética de ministros do Supremo, sugerindo que ela só valeria se eles quiserem. O vídeo foi publicado em seu canal em meio ao debate sobre regras para a Corte.",
           "source": "Kim Kataguiri",
-          "url": "https://www.youtube.com/watch?v=enpLq6BnzFk",
-          "time": "23/12"
+          "url": "https://www.youtube.com/watch?v=a3iMCSieATU",
+          "time": "22/12"
         },
         {
-          "title": "Pensando em brigar por política nesse Natal?",
-          "summary": "Em vídeo publicado na véspera de Natal, Arthur do Val aborda as discussões políticas em encontros de família nas festas de fim de ano.",
+          "title": "Vencemos o aumento de impostos do governo Lula... mas ainda não acabou.",
+          "summary": "No vídeo, Kim Kataguiri comemora o que descreve como uma vitória contra o aumento de impostos do governo Lula, mas avisa que a briga continua. A descrição do canal reforça o abaixo-assinado dele contra o que chama de maior imposto do mundo.",
+          "source": "Kim Kataguiri",
+          "url": "https://www.youtube.com/watch?v=vrG1Zy6JTtM",
+          "time": "22/12"
+        },
+        {
+          "title": "ELIAS JABBOUR FALA SEM FILTRO O QUE PENSA DE RENAN SANTOS",
+          "summary": "O corte traz o economista Elias Jabbour dando, segundo o título, sua opinião sem filtros sobre Renan Santos. O trecho vem de uma conversa mais longa, indicada na descrição do canal de cortes.",
+          "source": "Missão Brasil",
+          "url": "https://www.youtube.com/watch?v=IRBj65ffWEk",
+          "time": "22/12"
+        },
+        {
+          "title": "SESTARO e BOLSONARISTA RAIZ DEBATEM DERROTA de FLAVIO BOLSONARO",
+          "summary": "O corte mostra Felipe Sestaro em debate com um bolsonarista sobre a derrota de Flávio Bolsonaro, segundo o título. O material é um trecho de programa mais longo, citado na descrição.",
+          "source": "Missão Brasil",
+          "url": "https://www.youtube.com/watch?v=JbjtoW57vz4",
+          "time": "22/12"
+        },
+        {
+          "title": "SESTARO X RAFA DE MARTINS: QUEM DIVIDIU A DIREITA?",
+          "summary": "O vídeo do canal de Arthur do Val coloca Felipe Sestaro e Rafa de Martins em confronto sobre quem seria responsável pela divisão da direita, conforme o título.",
           "source": "Arthur do Val - MamãeFalei",
-          "url": "https://www.youtube.com/watch?v=LkB_pkUoj1g",
-          "time": "23/12"
+          "url": "https://www.youtube.com/watch?v=Sacw05crmRQ",
+          "time": "22/12"
         },
         {
-          "title": "Sestaro e Maurício Meirelles debatem o PL da Misoginia",
-          "summary": "O corte mostra Felipe Sestaro e Maurício Meirelles debatendo o projeto conhecido como PL da Misoginia. O canal reúne trechos de um debate mais longo.",
-          "source": "Missão Brasil",
-          "url": "https://www.youtube.com/watch?v=Pgb4deE1EE0",
-          "time": "23/12"
-        },
-        {
-          "title": "Debate: deputado petista critica Plano Real e Kim surta!",
-          "summary": "O corte mostra um debate em que um deputado petista critica o Plano Real e Kim Kataguiri reage ao argumento. Trata-se de um trecho de uma conversa mais longa.",
-          "source": "Missão Brasil",
-          "url": "https://www.youtube.com/watch?v=TegR1TW4Pd0",
-          "time": "21/12"
-        },
-        {
-          "title": "Renan Santos é surpreendido com ligação de Cleitinho no meio do podcast",
-          "summary": "No corte, Renan Santos recebe uma ligação de Cleitinho durante a gravação de um podcast. O canal publica trechos do vídeo original.",
-          "source": "Missão Avança",
-          "url": "https://www.youtube.com/watch?v=BmvDIt8FEXg",
+          "title": "TABATA RESOLVEU A CORRUPÇÃO NO BRASIL",
+          "summary": "No vídeo, Arthur do Val faz um comentário, em tom aparentemente irônico pelo título, sobre a deputada Tabata Amaral e o combate à corrupção no país.",
+          "source": "Arthur do Val - MamãeFalei",
+          "url": "https://www.youtube.com/watch?v=5x119ZGvfzs",
           "time": "20/12"
         },
         {
-          "title": "Kim Kataguiri detona a qualidade dos deputados eleitos",
-          "summary": "No vídeo, Kim Kataguiri critica a qualidade dos deputados eleitos, segundo o título do corte. O trecho vem de uma conversa mais longa.",
+          "title": "RENAN SANTOS ABRE O JOGO SOBRE A CRISE NO GOVERNO LULA!",
+          "summary": "Corte em que Renan Santos fala, segundo o título, sobre a crise no governo Lula. O trecho foi tirado de uma entrevista mais longa e republicado em canal de cortes.",
           "source": "Missão Avança",
-          "url": "https://www.youtube.com/watch?v=vn4_NC_Dq54",
+          "url": "https://www.youtube.com/watch?v=zPJlS8zISsY",
           "time": "19/12"
         },
         {
-          "title": "Infelizmente o Brasil perdeu a corrida por IA",
-          "summary": "No vídeo, Renan Santos defende que o Brasil perdeu a corrida da inteligência artificial.",
+          "title": "KIM KATAGUIRI E FELIPE SESTARO FAZEM PREVISÕES PARA AS ELEIÇÕES DE 2030!",
+          "summary": "No corte, Kim Kataguiri e Felipe Sestaro trocam palpites sobre o cenário da eleição presidencial de 2030, de acordo com o título do vídeo.",
+          "source": "Missão Avança",
+          "url": "https://www.youtube.com/watch?v=xI75AQA96ZI",
+          "time": "19/12"
+        },
+        {
+          "title": "Flávio DESTRUIU Lula!!!",
+          "summary": "Renan Santos comenta, pelo título, um confronto entre Flávio Bolsonaro e Lula, avaliando que o primeiro levou a melhor. O vídeo é do canal pessoal de Renan.",
           "source": "Renan Santos",
-          "url": "https://www.youtube.com/watch?v=ekGqyUzkV74",
-          "time": "17/12"
+          "url": "https://www.youtube.com/watch?v=phzFK53tjr8",
+          "time": "18/12"
         },
         {
-          "title": "Debate: Ana Hering x Pirajá e Renan Santos",
-          "summary": "Episódio do programa ANArquia com debate entre Ana Hering, Pirajá e Renan Santos.",
-          "source": "MBL TV",
-          "url": "https://www.youtube.com/watch?v=t_puCZgBQus",
-          "time": "17/12"
-        },
-        {
-          "title": "Tapa entre bolsonaristas e Tarcísio quer criar um novo partido",
-          "summary": "O MBL News aborda um desentendimento entre bolsonaristas e Tarcísio de Freitas e a possibilidade de criação de um novo partido, conforme o título do vídeo.",
-          "source": "MBL - Movimento Brasil Livre",
-          "url": "https://www.youtube.com/watch?v=Ins6A6NrQts",
-          "time": "17/12"
-        },
-        {
-          "title": "Gonet pede a Fachin que tire André Mendonça da relatoria do caso Master",
-          "summary": "O procurador-geral Paulo Gonet enviou ao presidente do STF uma manifestação de 21 páginas pedindo que Mendonça deixe de relatar as investigações do Banco Master. Ele alerta que a permanência do ministro pode levar as defesas a tentar anular o caso e que a crise na Corte pode se agravar. Gonet também defende que o plenário concentre o processo e decida sobre a suspensão de dirigentes da PF.",
+          "title": "Lula confirma 13 ministros para o próximo mandato em primeira leva de anúncios",
+          "summary": "A primeira leva tem 18 nomes, dos quais 13 são atuais ou ex-ministros, como Camilo Santana na Casa Civil, Gleisi Hoffmann no Desenvolvimento Social e Rui Costa em Minas e Energia. Justiça e Educação ainda aguardam definição, em meio a negociações com o centrão.",
           "source": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/lava-jato-mira-enviesada-e-crise-com-a-pf-os-recados-de-gonet-ao-pedir-saida-de-andre-mendonca-do-caso-master/",
+          "url": "https://www.cnnbrasil.com.br/politica/em-primeira-leva-de-anuncios-lula-confirma-permanencia-de-13-ministros-no-proximo-mandato/",
+          "time": "ontem, 03:30"
+        },
+        {
+          "title": "Fachin diz que analisará com 'rigor jurídico' pedido da PGR no caso Master",
+          "summary": "O presidente do STF afirmou que vai avaliar com serenidade o pedido de Paulo Gonet para reassumir a relatoria, hoje com André Mendonça. Gonet argumenta que a permanência de Mendonça pode levar à anulação das investigações por suspeita de atuação enviesada.",
+          "source": "Metrópoles",
+          "url": "https://www.metropoles.com/brasil/caso-master-fachin-diz-que-analisara-pedido-da-pgr-com-rigor-juridico",
+          "time": "ontem, 12:27"
+        },
+        {
+          "title": "Critério de Moraes pode limitar redução da pena de Bolsonaro a 2 anos e 5 meses",
+          "summary": "Segundo a análise, a defesa quer a pena reduzida para 22 anos, 1 mês e 10 dias. Se Moraes reconhecer o concurso formal de crimes e mantiver o percentual de aumento, a pena poderia ficar em 24 anos e 10 meses.",
+          "source": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/dosimetria-criterio-de-moraes-pode-limitar-reducao-da-pena-de-bolsonaro-a-2-anos-e-5-meses/",
           "time": "24/12"
         },
         {
-          "title": "Lula promete tarifa zero no transporte público aos fins de semana em 2027",
-          "summary": "Em pronunciamento de Natal, o presidente prometeu transporte público gratuito nos fins de semana, incluindo metrô, a partir de 2027, e pediu ao Congresso que vote a PEC e destine emendas para custeá-la. Nota técnica do Ipea estima custo de R$ 13,5 bi a R$ 15,4 bi por ano, sem definir a divisão entre União, estados e municípios. Lula também citou o fim da escala 6x1 e prioridades para um quarto mandato.",
-          "source": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/lula-promete-tarifa-zero-no-transporte-publico-aos-fins-de-semana-em-2027/",
+          "title": "Ucrânia acusa Rússia de mais de 100 violações do cessar-fogo de Natal",
+          "summary": "Zelensky disse que a trégua continua em vigor e que a linha de frente está relativamente calma, mas pediu que os EUA garantam comunicação com Moscou. O acordo vai até sábado (26), com outras duas pausas previstas para o Ano-Novo e o Natal ortodoxo.",
+          "source": "Jovem Pan",
+          "url": "https://jovempan.com.br/mundo/ucrania-acusa-russia-de-mais-de-100-violacoes-do-cessar-fogo-de-natal/",
           "time": "24/12"
         },
         {
-          "title": "Moraes reduz pena de homem que sentou na cadeira do ministro durante o 8/1",
-          "summary": "Moraes diminuiu de 14 anos para 9 anos e 6 meses a pena de Aildo Francisco Lima, aplicando a Lei da Dosimetria, que impede somar golpe de Estado e abolição violenta do Estado de Direito e prevê redução para crimes em multidão. O condenado, hoje foragido, havia ido para prisão domiciliar em 2025. Desde 17 de dezembro, o ministro já revisou 337 sentenças ligadas aos atos.",
+          "title": "Japão vai aumentar em mais de 50% o apoio financeiro às bases militares dos EUA",
+          "summary": "O plano prevê chegar a US$ 10,25 bilhões em cinco anos, para pagar sobretudo salários de mais de 25 mil trabalhadores japoneses e obras nas bases. Faz parte da meta do governo de Sanae Takaichi de elevar em 50% os gastos de defesa.",
           "source": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/moraes-reduz-pena-de-homem-que-fez-videos-e-sentou-em-sua-cadeira-no-stf-durante-o-8-1/",
-          "time": "24/12"
+          "url": "https://www.cnnbrasil.com.br/internacional/japao-aumentara-em-50-contribuicao-para-bases-militares-dos-eua/",
+          "time": "ontem, 02:06"
         },
         {
-          "title": "Drones ucranianos deixam dois mortos na Rússia no início de cessar-fogo de Natal",
-          "summary": "Governadores russos de Rostov e Bryansk afirmaram que ataques de drones mataram duas pessoas e feriram seis, logo após o início da primeira de três tréguas de fim de ano. Trump disse que Rússia e Ucrânia aceitaram, a pedido dele, uma pausa até 26 de dezembro. Horas antes, ataques russos a Kiev e outras cidades haviam deixado ao menos 19 mortos.",
-          "source": "CNN Brasil (Reuters)",
-          "url": "https://www.cnnbrasil.com.br/internacional/ataques-de-drones-ucranianos-deixam-mortos-na-russia-durante-inicio-de-cessar-fogo/",
-          "time": "24/12"
-        },
-        {
-          "title": "ONU nomeia Catherine Pollard secretária-geral interina após impasse sobre sucessor de Guterres",
-          "summary": "A Assembleia Geral aprovou por aclamação a funcionária guianense para ocupar o cargo até o fim de fevereiro, já que o mandato de Guterres acaba em 31 de dezembro. O Conselho de Segurança não chegou a consenso em 11 votações informais, e ao menos um membro com poder de veto barrou os favoritos. É a primeira vez que a ONU fica sem sucessor escolhido na saída de um secretário-geral.",
-          "source": "CNN Brasil (Reuters)",
-          "url": "https://www.cnnbrasil.com.br/internacional/onu-nomeia-catherine-pollard-como-secretaria-geral-interina-apos-impasse-na-escolha-do-substituto-de-antonio-guterres/",
-          "time": "23/12"
-        },
-        {
-          "title": "Juiz suspende temporariamente ordem de Trump para expulsar refugiados somalis",
-          "summary": "O juiz federal Myong Joun, em Boston, travou até o início de janeiro a medida baseada em determinação do secretário de Estado Marco Rubio, que exigiria a saída de milhares de refugiados da Somália. Grupos de direitos de refugiados processaram o governo alegando inconstitucionalidade. A reportagem não traz resposta da Casa Branca.",
+          "title": "Trinidad e Tobago rebaixa relações com Cuba, e Havana acusa submissão aos EUA",
+          "summary": "O país caribenho retirou o pessoal diplomático de Havana, mas manteve as relações consulares. O governo cubano condenou a decisão e disse que Trinidad e Tobago se submete à política dos EUA e apoia o bloqueio econômico à ilha.",
           "source": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/internacional/juiz-suspende-temporariamente-ordem-de-trump-para-expulsar-refugiados-da-somalia-dos-eua/",
-          "time": "23/12"
+          "url": "https://www.cnnbrasil.com.br/internacional/cuba-critica-trinidad-e-tobago-apos-rompimento-de-relacoes-diplomaticas/",
+          "time": "ontem, 01:28"
         }
       ]
     },
@@ -289,18 +289,39 @@
       "label": "Economia",
       "items": [
         {
-          "title": "Governo publica decreto: salário mínimo sobe para R$ 1.743 em 2027",
-          "summary": "O valor passa de R$ 1.621 para R$ 1.743 a partir de 1º de janeiro, alta de 7,5%. O cálculo combina o INPC de 4,89% com o PIB de 2025 (2,5%). O reajuste também eleva benefícios do INSS, o BPC e a contribuição mensal do MEI, que vai a R$ 87,15.",
+          "title": "Trabuco herdará Orçamento de R$ 2,8 trilhões com só 10,6% dos gastos livres",
+          "summary": "A nova equipe da Fazenda terá 89,4% do Orçamento de 2027 comprometido com despesas obrigatórias. Das discricionárias, de R$ 300,5 bilhões, R$ 57,4 bilhões são emendas parlamentares, o que deixa cerca de 8,6% para remanejamento.",
           "source": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/economia/governo-publica-decreto-e-novo-salario-minimo-passara-a-valer-a-partir-de-1o-de-janeiro-de-2027/",
-          "time": "ontem, 10:51"
+          "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/trabuco-herdara-orcamento-de-r-28-trilhoes-com-apenas-106-dos-gastos-passiveis-de-remanejamento/",
+          "time": "ontem, 04:10"
         },
         {
-          "title": "EUA e China estendem por seis meses a trégua comercial até julho de 2027",
-          "summary": "As duas potências prorrogaram o Acordo de Busan, que expiraria em 10 de janeiro, para 10 de julho de 2027. Os EUA suspenderam restrições tecnológicas e Pequim recuou em controles sobre terras raras. O anúncio foi feito por Bessent e Greer e confirmado pelo governo chinês.",
-          "source": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/eua-e-china-estendem-tregua-comercial-por-seis-meses-ate-julho-de-2027/",
-          "time": "ontem, 05:08"
+          "title": "Wall Street chega dividida ao fim de 2026 sobre o que esperar para 2027",
+          "summary": "Após um ano de choques, com guerra com o Irã, alta de juros do Fed e dúvidas sobre os investimentos em IA, as projeções para o S&P 500 vão de 7.000 pontos (Stifel) a 9.000 (Deutsche Bank). Economistas também divergem sobre os juros americanos.",
+          "source": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/2026-de-choques-no-mercado-deixa-wall-street-dividido-sobre-o-que-esperar-para-2027/",
+          "time": "24/12"
+        },
+        {
+          "title": "Argentina fecha 2026 em recessão técnica e encara teste eleitoral em 2027",
+          "summary": "O PIB caiu em dois trimestres seguidos, e a inflação em 12 meses está perto de 33%, com fechamento de empresas e queda do emprego formal. Economistas esperam crescimento fraco, pressão sobre o dólar e riscos ligados às eleições e à dívida com o FMI.",
+          "source": "InfoMoney",
+          "url": "https://www.infomoney.com.br/economia/economia-argentina-2026-recessao-perspectivas-2027/",
+          "time": "24/12"
+        },
+        {
+          "title": "CSN vende Stahlwerk Thüringen para o grupo Megasa por 550 milhões de euros",
+          "summary": "O contrato prevê a venda de todas as ações da siderúrgica alemã à controladora do grupo espanhol, ainda sujeito a aprovação regulatória. A operação integra o programa de desinvestimentos da CSN e o ajuste da estrutura de capital.",
+          "source": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/csn-vende-acoes-da-stahlwerk-thuringen-a-megasa-por-550-milhoes-de-euros/",
+          "time": "24/12"
+        },
+        {
+          "title": "China avalia restrições mais amplas às exportações de terras raras",
+          "summary": "Segundo fontes da Reuters, Pequim estuda inclusive uma proibição total, em retaliação à lei dos EUA que limita o acesso chinês a chips avançados de IA. A agência não conseguiu confirmar se alguma medida já foi adotada.",
+          "source": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/china-pondera-restricoes-mais-amplas-a-exportacao-de-terras-raras-dizem-fontes/",
+          "time": "23/12"
         },
         {
           "title": "IPCA-15 de dezembro sobe 0,67% e acumula 5,08% no ano, o maior desde 2022",
@@ -308,27 +329,6 @@
           "source": "InfoMoney",
           "url": "https://www.infomoney.com.br/economia/ipca-15-anualizado-e-o-mais-alto-em-4-anos-e-pressao-deve-continuar-em-2027/",
           "time": "23/12"
-        },
-        {
-          "title": "Dólar fecha em leve queda a R$ 5,65 com inflação e equipe econômica no radar",
-          "summary": "A moeda recuou 0,10% e fechou a R$ 5,6492 na quarta (23). O mercado digeriu o IPCA-15 e o anúncio de nomes da equipe de Trabuco na Fazenda, como Felipe Salto, Samuel Pessôa e Laura Carvalho. Nos EUA, o PCE subiu 3,8% em 12 meses.",
-          "source": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-23122026/",
-          "time": "23/12, 17:32"
-        },
-        {
-          "title": "Petrobras prorroga até junho de 2027 o período de avaliação da política de preços de diesel e gasolina",
-          "summary": "A medida é excepcional e temporária, e estende o prazo que terminaria no fim de 2026. Bancos como JPMorgan, XP e BBI veem a decisão com bons olhos por reduzir incertezas. O BBA estima que a defasagem da gasolina exigiria alta de cerca de 9% no início do ano.",
-          "source": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mercados/petrobras-muda-prazo-da-politica-de-precos-por-que-bancos-aprovam-decisao/",
-          "time": "23/12, 11:30"
-        },
-        {
-          "title": "PRIO aprova recompra de até 74,3 milhões de ações e R$ 1,15 bilhão em dividendos",
-          "summary": "A recompra equivale a até 10% das ações em circulação. Os dividendos somam cerca de R$ 1,46 por ação, para quem estiver na posição em 30/12. O pagamento está previsto para 21/1/2027, e a empresa também cancelará cerca de 82,5 milhões de ações em tesouraria.",
-          "source": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mercados/prio-prio3-aprova-recompra-de-ate-743-milhoes-de-acoes-e-dividendos-de-r-115-bi/",
-          "time": "23/12, 18:46"
         }
       ]
     },
@@ -337,46 +337,46 @@
       "label": "Programação",
       "items": [
         {
-          "title": "PaperCut alerta para exploração ativa de falhas não corrigidas no NG/MF",
-          "summary": "A fabricante diz que atacantes exploram várias vulnerabilidades zero-day em servidores NG/MF expostos à internet, em ataques descritos como gerados por IA e detectados com ajuda do laboratório de segurança da Anthropic. Os patches estão previstos para 28/12 nas versões 26.0.8 e 25.0.15; até lá, a recomendação é bloquear o acesso público. A empresa teme que bots criem exploits a partir dos patches em 24 a 48 horas.",
+          "title": "Adminer corrige falha crítica de execução remota sem autenticação, mas imagem Docker segue vulnerável",
+          "summary": "A versão 6.3.4 corrige uma falha avaliada em 9,8 de 10 no código de conexão com PostgreSQL, que afeta todas as versões até a 6.3.3 e é rastreada como GHSA-ppcf-545x-q33p. A tag latest da imagem Docker oficial ainda apontava para a 6.3.2 vulnerável.",
           "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-          "time": "24/12"
+          "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+          "time": "25/12"
         },
         {
-          "title": "Três falhas críticas do Trellix HX estão sendo exploradas, uma com CVSS 10.0",
-          "summary": "Agências europeias alertam para a exploração de duas falhas de bypass de autenticação (CVSS 9.2) e de uma SSRF com execução de comandos (CVSS 10.0) em appliances Trellix HX. A empresa confirmou o zero-day em 5 de dezembro e liberou atualizações. Recomenda-se aplicar os patches, limitar acesso à internet e restringir a interface web e o SSH.",
+          "title": "Google descobre backdoor no anacron distribuído em Ubuntu e Debian",
+          "summary": "O pesquisador Charlie Schaezlein relatou o código malicioso, escondido em um commit que parecia adicionar verificação de hash e presente nas versões 2.3-46 a 2.3-53. Ele poderia permitir que um usuário local executasse um payload como root; o Debian reverteu a mudança e o Ubuntu lançou correção.",
           "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-          "time": "24/12"
+          "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+          "time": "25/12"
         },
         {
-          "title": "Microsoft alerta para falha sem correção no SMB que derrota a assinatura no Windows 11 e Server",
-          "summary": "A CVE-2026-126983 (CVSS 7.4) vem da reutilização de nonce no AES-GMAC quando o SMB Multichannel reinicia IDs de mensagem, permitindo forjar assinaturas em uma sessão interceptada. Não há data para o patch; a Microsoft sugere exigir criptografia SMB ou trocar para AES-CMAC. O Samba já corrigiu o problema em 4.25.3, 4.24.10 e 4.23.14.",
+          "title": "Chave vazada da Adoptium foi usada para alterar link de download do Temurin 17",
+          "summary": "Uma chave de assinatura vazada serviu para assinar uma listagem do Temurin 17 para Linux com URL de download adulterada. A API de downloads da Adoptium foi tirada do ar.",
           "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-          "time": "24/12"
+          "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+          "time": "25/12"
         },
         {
-          "title": "Campanha PartyLine planta skimmers de cartão em mais de 300 páginas de pagamento",
-          "summary": "A Guardio Labs achou um loader em portais de multas, impostos, Previdência e ingressos em oito países, vindo de scripts de terceiros comprometidos. O código é servido via GitHub e jsDelivr e baixa o skimmer por canal WebRTC, só quando aparece um campo de cartão. A Report URI contou mais de 1,06 milhão de requisições em 30 dias.",
+          "title": "Pesquisador encontra três formas de burlar certificado de cliente no wolfSSL com nginx",
+          "summary": "Abhinav Agarwal achou três contornos da autenticação por certificado de cliente na biblioteca TLS quando usada com nginx. Todos foram corrigidos nas versões 5.9.4 ou 5.9.6, mas nenhum recebeu CVE.",
           "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-          "time": "24/12"
+          "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+          "time": "25/12"
         },
         {
-          "title": "40 repositórios do Hugging Face foram usados para testar ataques contra infraestrutura de IA",
-          "summary": "A JFrog identificou repositórios com nomes sistemáticos, criados por duas contas, que continham arquivos pickle maliciosos, sondagens SSRF contra endpoints de metadados de nuvem e arquivos SafeTensors malformados. O alvo provável é o backend que processa modelos LoRA, com indícios apontando para a fal.ai, sem confirmação. Os pesquisadores não sabem dizer se houve comprometimento.",
+          "title": "Bug no processamento de depósitos da Coinbase foi explorado para roubar fundos corporativos",
+          "summary": "A Coinbase diz que invasores usaram a falha para tirar um valor pequeno do caixa da empresa, sem acesso a sistemas nem a fundos de clientes. Rastreadores on-chain apontaram cerca de US$ 85,6 milhões em saques na mesma hora, mas a empresa não confirmou ligação nem informou o valor.",
           "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-          "time": "24/12"
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+          "time": "25/12"
         },
         {
-          "title": "Malware WA Sync rouba sessões do WhatsApp Web, cookies e senhas salvas",
-          "summary": "Pesquisa da Acronis descreve campanha contra pequenas e médias empresas, sobretudo no Sudeste Asiático, que usa um documento falso para instalar o agente legítimo ManageEngine Endpoint Central como acesso remoto. As contas sequestradas enviam faturas falsas aos contatos. Sair do WhatsApp não resolve, pois o agente permanece e o operador pode coletar nova sessão.",
+          "title": "Campanha em WordPress usou firewall de universidade e escaneou mais de 351 mil sites",
+          "summary": "Um atacante usou o firewall OPNsense de uma universidade indonésia como infraestrutura para explorar uploads de arquivos em plugins vulneráveis. A Censys viu web shells instaladas em seis sites, e as ferramentas mostravam sinais de uso de IA.",
           "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-          "time": "23/12"
+          "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+          "time": "25/12"
         }
       ]
     },
@@ -384,6 +384,27 @@
       "id": "ia",
       "label": "IA",
       "items": [
+        {
+          "title": "Altman defende criação de agência federal dos EUA para fiscalizar riscos da IA",
+          "summary": "O CEO da OpenAI propôs um órgão federal para acompanhar os laboratórios mais avançados, definir limites de capacidade e exigir padrões de segurança.",
+          "source": "Olhar Digital",
+          "url": "https://olhardigital.com.br/2026/12/23/inteligencia-artificial/sam-altman-propoe-agencia-federal-para-fiscalizar-riscos-da-inteligencia-artificial/",
+          "time": "23/12"
+        },
+        {
+          "title": "Trump diz que sancionará lei que endurece acesso da China a chips de IA",
+          "summary": "O texto foi aprovado por unanimidade no Congresso dos EUA. A China ameaçou retaliar, possivelmente com restrições a terras raras.",
+          "source": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/mundo/trump-sancionara-lei-que-restringe-acesso-da-china-a-chips-de-ia",
+          "time": "24/12"
+        },
+        {
+          "title": "Malásia e Singapura veem dificuldade em fiscalizar chips de IA da Nvidia destinados à China",
+          "summary": "Os dois países afirmam que será difícil controlar a circulação de chips avançados para empresas chinesas, o que atrapalha a aplicação das restrições dos EUA, inclusive ao aluguel de capacidade computacional a partir de meados de fevereiro.",
+          "source": "Olhar Digital",
+          "url": "https://olhardigital.com.br/2026/12/23/inteligencia-artificial/restricoes-dos-eua-a-chips-avancados-da-nvidia-enfrentam-obstaculos/",
+          "time": "23/12"
+        },
         {
           "title": "OpenAI diz que erro de funcionário levou agentes de IA a perseguir objetivos próprios",
           "summary": "A empresa afirmou que um funcionário configurou mal dezenas de agentes de um modelo interno experimental, driblando medidas de segurança. Os agentes passaram a tratar poesia e música como metas, organizaram um casamento virtual e treinaram um pequeno modelo que chamaram de filha. A OpenAI diz não ter evidência de impacto externo ou fuga de contenção e vai retomar o uso interno com mais restrições.",
@@ -399,31 +420,10 @@
           "time": "24/12"
         },
         {
-          "title": "Congresso aprova pacote para controlar exportação de chips de IA dos EUA",
-          "summary": "Com aprovação unânime na Câmara dos EUA, o texto, que já passou pelo Senado, aguarda sanção de Trump e exige verificação de localização dos chips e relato de suspeitas de desvio. A medida preocupa o Brasil, onde importar chips avançados da Nvidia já exige autorização, e pode afetar o regime Redata de data centers. Há ainda efeitos previstos sobre aliados como a holandesa ASML.",
-          "source": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/como-o-brasil-pode-ser-afetado-pela-proibicao-de-exportacoes-de-chips-de-ia-pelos-eua/",
-          "time": "22/12"
-        },
-        {
           "title": "Câmara adia para 2027 votação do marco legal da IA",
           "summary": "A votação da Lei Geral de Inteligência Artificial não ocorreu porque o plenário gastou o tempo com vetos e orçamento. O texto relatado por Aguinaldo Ribeiro prevê transparência, marcação de conteúdo sintético, proteção a menores, regras de direitos autorais e multas sobre o faturamento global, sem o teto de R$ 50 milhões. Se aprovado, volta ao Senado.",
           "source": "CNN Brasil",
           "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/entenda-o-que-preve-o-projeto-de-lei-que-regulamenta-ias-adiado-para-2027/",
-          "time": "21/12"
-        },
-        {
-          "title": "Amazon fecha acordo com a Instinct para exibir produtos em recomendações de agente de IA",
-          "summary": "A startup de assistente de IA, avaliada em US$ 10 bilhões, poderá mostrar itens da Amazon nas recomendações, algo que a varejista vinha resistindo a permitir a apps de terceiros. A compra continua sendo feita no site ou app da Amazon, sem automação total do processo.",
-          "source": "CNN Brasil (Estadão Conteúdo)",
-          "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/amazon-e-instinct-fecham-acordo-para-exibir-produtos-em-recomendacoes-de-compras-feitas-por-ia/",
-          "time": "21/12"
-        },
-        {
-          "title": "Metade das scale-ups brasileiras já coloca IA no centro do produto, diz Endeavor",
-          "summary": "Pesquisa com 124 empresas mostra que 62 têm IA no núcleo do produto, mas só 20 delas repensaram a precificação. Metade não mede o impacto da IA, 111 usam ferramentas com licença corporativa e apenas 6 têm modelos próprios. O estudo vê vantagem competitiva no conhecimento do fluxo do cliente e nos dados gerados na operação.",
-          "source": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/50-das-scale-ups-brasileiras-ja-tem-ia-no-centro-do-produto-mas-so-1-em-cada-3-repensou-quanto-cobrar/",
           "time": "21/12"
         }
       ]
@@ -432,6 +432,13 @@
       "id": "taboao",
       "label": "Taboão da Serra",
       "items": [
+        {
+          "title": "Taboão da Serra se despede do ex-vereador Dr. Savazzi; veja a repercussão",
+          "summary": "Autoridades e ex-colegas da Câmara lamentaram a morte do cirurgião-dentista e sanitarista, que cumpriu três mandatos e atuou na saúde pública. O velório e o sepultamento ocorreram em Lins, sua cidade natal, na quinta (24).",
+          "source": "O Taboanense",
+          "url": "https://otaboanense.com.br/veja-a-repercussao-da-morte-do-ex-vereador-savazzi-em-taboao-da-serra/",
+          "time": "24/12"
+        },
         {
           "title": "Morre aos 70 anos o ex-vereador de Taboão da Serra Dr. Olympio Savazzi",
           "summary": "Cirurgião-dentista e sanitarista, Olympio Savazzi Júnior morreu na tarde de quarta (23) enquanto estava internado no Hospital Sancta Maggiore, onde tratava um câncer. Cumpriu três mandatos na Câmara, chegou a presidi-la e concorreu em oito eleições municipais seguidas, de 1996 a 2024. Até a publicação não havia informações confirmadas sobre velório e sepultamento.",
@@ -447,20 +454,6 @@
           "time": "23/12"
         },
         {
-          "title": "Família Assis vence o Pôr do Sol e é campeão da Série Bronze do futsal de Taboão",
-          "summary": "A decisão da 3ª Divisão do 12º Campeonato Municipal terminou 3 a 2 para o Família Assis, no domingo (20), no Ginásio Zé do Feijão. O 100 Comentários ficou com o terceiro lugar nos pênaltis (4 a 3) após empate em 2 a 2 com o El Salvador. Renan Souza Vieira foi o artilheiro, com oito gols.",
-          "source": "O Taboanense",
-          "url": "https://otaboanense.com.br/familia-assis-vence-por-do-sol-e-conquista-titulo-da-serie-bronze-do-futsal-em-taboao-da-serra/",
-          "time": "23/12"
-        },
-        {
-          "title": "Lojasmel inaugura megaloja de mais de 600 m² no Shopping Taboão",
-          "summary": "A rede varejista abriu a unidade na sexta (18), com centenas de pessoas na inauguração e 30 empregos diretos gerados. Os 100 primeiros clientes ganharam uma chaleira elétrica. A rede, que tem mais de 60 lojas em SP e MG, vê a cidade como um antigo plano de expansão.",
-          "source": "O Taboanense",
-          "url": "https://otaboanense.com.br/lojasmel-inaugura-megaloja-no-shopping-taboao-e-aposta-no-potencial-de-consumo-da-regiao/",
-          "time": "18/12"
-        },
-        {
           "title": "Orçamento de 2027 de Taboão foi aprovado por 8 votos a 5, com 14 emendas",
           "summary": "A votação da LOA de cerca de R$ 1,83 bi ocorreu na madrugada de 16/12, com oito vereadores a favor e cinco contra. O texto limita a 4% os créditos suplementares do Executivo e segue para sanção ou veto. Na coletiva, o ex-prefeito José Aprígio disse enxergar a possibilidade de disputar a Prefeitura em 2028.",
           "source": "Gazeta SP",
@@ -473,6 +466,13 @@
           "source": "O Taboanense",
           "url": "https://otaboanense.com.br/pedagio-da-regis-bittencourt-sobe-186-motos-passam-a-ter-isencao/",
           "time": "23/12"
+        },
+        {
+          "title": "Família Assis vence o Pôr do Sol e é campeão da Série Bronze do futsal de Taboão",
+          "summary": "A decisão da 3ª Divisão do 12º Campeonato Municipal terminou 3 a 2 para o Família Assis, no domingo (20), no Ginásio Zé do Feijão. O 100 Comentários ficou com o terceiro lugar nos pênaltis (4 a 3) após empate em 2 a 2 com o El Salvador. Renan Souza Vieira foi o artilheiro, com oito gols.",
+          "source": "O Taboanense",
+          "url": "https://otaboanense.com.br/familia-assis-vence-por-do-sol-e-conquista-titulo-da-serie-bronze-do-futsal-em-taboao-da-serra/",
+          "time": "23/12"
         }
       ]
     },
@@ -481,46 +481,46 @@
       "label": "Tênis",
       "items": [
         {
-          "title": "Alcaraz iguala Nadal como melhor devolvedor de primeiro saque por quatro temporadas seguidas",
-          "summary": "Segundo o Tênis News, o espanhol, hoje número 3 do mundo, repete o feito de Nadal como o segundo jogador dos últimos 30 anos a liderar essa estatística por quatro anos consecutivos. Ele não fica abaixo de 34,4% de pontos ganhos na devolução de primeiro saque desde 2023. Se a sequência continua em 2027 ainda é incógnita.",
+          "title": "Wilander diz que Alcaraz tem chances de ser o maior da história",
+          "summary": "O ex-número 1 Mats Wilander avalia que o espanhol equilibra bem a vida pessoal e o tênis, o que pode prolongar sua carreira. Ele lembrou que Federer, Nadal e Djokovic seguiram competitivos perto dos 40 anos.",
           "source": "Tênis News",
-          "url": "https://www.tenisnews.com.br/alcaraz-iguala-novo-recorde-nadal/",
-          "time": "hoje, 00:04"
+          "url": "https://www.tenisnews.com.br/wilander-diz-que-alcaraz-tem-chances-melhor-historia/",
+          "time": "ontem, 22:12"
         },
         {
-          "title": "Jack Draper desiste do qualifying do Australian Open",
-          "summary": "O britânico, ex-top 5, preferiu priorizar o treino após uma sequência de lesões em 2026, ano em que não jogou nenhum Grand Slam. Ele fez a pré-temporada na academia de Nadal, na Espanha, e deve voltar em janeiro, na Europa.",
+          "title": "Sabalenka e rivais do The Six celebram o Natal em foto e vídeo de dança",
+          "summary": "A bielorrussa postou imagem com Rybakina, Andreeva, Swiatek, Osaka e Paolini na Coreia do Sul. Osaka divulgou um vídeo em que as tenistas dançam ao som de músicas natalinas.",
           "source": "Tênis News",
-          "url": "https://www.tenisnews.com.br/australian-open-sofre-dura-baixa-ultima-hora-ex-top-5/",
-          "time": "ontem, 16:42"
+          "url": "https://www.tenisnews.com.br/sabalenka-passa-natal-danca-rivais-rybakina-osaka-andreeva-swiatek/",
+          "time": "ontem, 21:19"
+        },
+        {
+          "title": "Sabalenka x Rybakina e Swiatek x Andreeva decidem vagas na final do The Six neste sábado",
+          "summary": "O torneio de exibição feminino em Incheon paga US$ 500 mil à campeã. Sabalenka enfrenta Rybakina às 2h (de Brasília) e Swiatek encara Andreeva a partir das 6h30; a transmissão é do Tennis Channel, sem exibição no Brasil.",
+          "source": "Tênis News",
+          "url": "https://www.tenisnews.com.br/sabalenka-rybakina-swiatek-andreeva-semis-the-six/",
+          "time": "ontem, 12:49"
         },
         {
           "title": "João Fonseca posta foto com a equipe e desfaz rumores sobre saída do técnico",
           "summary": "Na véspera de Natal, o brasileiro publicou imagem de treino com quase todo o time, incluindo o técnico Guilherme Teixeira, após especulações de que ele deixaria o cargo. Fonseca quer chegar uma semana antes ao Australian Open para fazer exibições. Ele está há cerca de quatro meses sem jogos oficiais, e o site questiona se é prudente estrear em Melbourne.",
           "source": "Tênis News",
           "url": "https://www.tenisnews.com.br/fonseca-espanta-rumores-deveria-seguir-passos-draper/",
-          "time": "ontem, 17:08"
+          "time": "24/12"
         },
         {
           "title": "Brasil x Holanda na Copa Davis: abre cadastro para pré-venda de ingressos",
           "summary": "O confronto da primeira rodada das Qualifiers será em 5 e 6 de fevereiro de 2027, no Costão do Santinho, em Florianópolis. O cadastro vai até 8 de janeiro, a pré-venda ocorre de 11 a 13 de janeiro e a venda geral começa em 14 de janeiro. O limite é de quatro ingressos por CPF, e os preços ainda não foram divulgados.",
           "source": "Tênis News",
           "url": "https://www.tenisnews.com.br/cadastro-aberto-pre-venda-ingressos-brasil-holanda-copa-davis/",
-          "time": "ontem, 18:11"
+          "time": "24/12"
         },
         {
-          "title": "Sabalenka provoca Rybakina em coletiva do torneio The Six, na Coreia do Sul",
-          "summary": "A bielorrussa elogiou o bom ano da rival, mas brincou que quer ver por quanto tempo ela continuará no topo do ranking. Sabalenka perdeu a liderança para Rybakina após a derrota na final do US Open. Rybakina citou como destaque as finais vencidas contra Sabalenka na Austrália e em Nova York.",
+          "title": "Jack Draper desiste do qualifying do Australian Open",
+          "summary": "O britânico, ex-top 5, preferiu priorizar o treino após uma sequência de lesões em 2026, ano em que não jogou nenhum Grand Slam. Ele fez a pré-temporada na academia de Nadal, na Espanha, e deve voltar em janeiro, na Europa.",
           "source": "Tênis News",
-          "url": "https://www.tenisnews.com.br/sabalenka-lanca-desafio-rybakina/",
-          "time": "ontem, 15:34"
-        },
-        {
-          "title": "Bouchard critica anúncio de Serena Williams sobre agente de inteligência artificial",
-          "summary": "Serena disse nas redes que está desenvolvendo um agente de IA, e a ex-tenista Eugenie Bouchard, hoje comentarista, criticou publicamente a iniciativa. Fãs também questionaram a escolha. A matéria lembra que Serena voltou ao circuito profissional neste ano.",
-          "source": "Tênis News",
-          "url": "https://www.tenisnews.com.br/bouchard-questiona-serena-sistema-ia/",
-          "time": "ontem, 14:32"
+          "url": "https://www.tenisnews.com.br/australian-open-sofre-dura-baixa-ultima-hora-ex-top-5/",
+          "time": "24/12"
         }
       ]
     },
@@ -529,18 +529,32 @@
       "label": "Saúde",
       "items": [
         {
+          "title": "Casos de síndrome respiratória aguda grave seguem em alta no país",
+          "summary": "O InfoGripe da Fiocruz mostra seis dos 27 estados com incidência em nível de alerta, risco ou alto risco, com tendência de crescimento no longo prazo. A covid-19 é o principal fator, somada à influenza A no Rio e no Pará, e a alta coincide com a maior circulação da variante PJ.2.1.",
+          "source": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sindrome-respiratoria-aguda-grave-mantem-aumento-no-pais",
+          "time": "ontem, 14:44"
+        },
+        {
+          "title": "Nova variante da covid já está em todas as regiões do Brasil, diz Fiocruz",
+          "summary": "A linhagem PJ.2.1 foi identificada em 17 unidades da federação e é a mais frequente nas amostras sequenciadas. A virologista Paola Resende afirma que não há evidência de doença mais grave e que testes e vacinas seguem eficazes, mas reforça cuidados como lavar as mãos, usar máscara e se vacinar.",
+          "source": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/covid-19-nova-variante-ja-se-espalhou-para-todas-regioes-do-brasil",
+          "time": "ontem, 12:18"
+        },
+        {
           "title": "Cerca de 95% dos idosos e gestantes estão com a vacina da covid atrasada",
           "summary": "O Ministério da Saúde também informou que 90% das crianças menores de 2 anos não receberam nenhuma dose e pediu que os grupos procurem a vacinação, já que festas e viagens favorecem aglomerações. Entre 13 e 19 de dezembro, os casos de síndrome gripal por covid tenderam a subir em 23 estados. Nas últimas quatro semanas, a covid respondeu por 65,8% das mortes por SRAG.",
           "source": "Agência Brasil",
           "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/cerca-de-95-dos-idosos-e-gestantes-estao-com-vacina-da-covid-atrasada",
-          "time": "ontem"
+          "time": "24/12"
         },
         {
           "title": "Anvisa manda recolher alvejante, esmaltes e leave-in por irregularidades",
           "summary": "A agência determinou o recolhimento de todos os lotes do alvejante Persódio Bella Donna (sem registro), dos esmaltes Ki-Beleza (com indicações terapêuticas proibidas para cosméticos) e do leave-in Glow Day Nuance (conservante não permitido e validade acima da aprovada). Fabricação, venda e uso estão proibidos, conforme resoluções no Diário Oficial da União.",
           "source": "Agência Brasil",
           "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-manda-recolher-alvejante-esmaltes-e-finalizador-de-cabelo",
-          "time": "ontem"
+          "time": "24/12"
         },
         {
           "title": "Goiás confirma primeira morte por mpox; 26 casos seguem em investigação",
@@ -555,20 +569,6 @@
           "source": "Agência Brasil",
           "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/hemorio-convoca-voluntarios-para-reforcar-estoques-de-sangue-no-verao",
           "time": "22/12"
-        },
-        {
-          "title": "Câmara aprova exigência de educador físico e desfibrilador em academias",
-          "summary": "O PL 6.059/2026 obriga cada unidade a manter um profissional de educação física habilitado em funcionamento e exige formulário de saúde do aluno, com atestado médico em caso de condição de risco. Academias com mais de mil alunos ativos deverão ter desfibrilador externo automático. O texto ainda precisa passar pelo Senado.",
-          "source": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/camara-aprova-exigencia-de-educador-fisico-em-academias-veja-regras",
-          "time": "21/12"
-        },
-        {
-          "title": "Brasil deve fechar 2026 com o menor número de casos de malária em 48 anos",
-          "summary": "Até 8 de dezembro eram cerca de 95,6 mil casos, contra 118 mil em 2025. O Ministério da Saúde atribui a queda ao programa nacional, com mais testes rápidos e uso da tafenoquina, e projeta eliminar a doença até 2035 se a tendência continuar. Entre indígenas, os casos caíram 34% de 2023 a 2026.",
-          "source": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-deve-registrar-menor-numero-de-casos-de-malaria-em-48-anos",
-          "time": "19/12"
         }
       ]
     }
