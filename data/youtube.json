@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T11:31:04.650Z",
+  "updatedAt": "2026-12-28T13:49:26.132Z",
   "channels": [
     {
       "handle": "@renansantosmbl",
@@ -9,6 +9,13 @@
       "ok": true,
       "method": "api",
       "videos": [
+        {
+          "id": "MLpkRvxkoqk",
+          "title": "Mensagem.MP4",
+          "url": "https://www.youtube.com/watch?v=MLpkRvxkoqk",
+          "published": "2026-12-28T03:12:59Z",
+          "description": "Entre no Valete+ http://valete.org.br Entre nos grupos de zap! http://zap.renansantosmbl.com/ Siga no Instagram http://instagram.com/renansantosmbl Twitter http://x.com/renansantosmbl Tiktok http://tiktok.com/@renansantosmbl Whatsapp https://whatsapp.com/channel/0029Val4r3qHrDZXLe3VFm1e"
+        },
         {
           "id": "phzFK53tjr8",
           "title": "Flávio DESTRUIU Lula!!!",
@@ -70,13 +77,6 @@
           "title": "Quem não apoia JBL na praia é racista",
           "url": "https://www.youtube.com/watch?v=W9yBNiUanqU",
           "published": "2026-12-15T19:30:19Z",
-          "description": "Entre no Valete+ http://valete.org.br Entre nos grupos de zap! http://zap.renansantosmbl.com/ Siga no Instagram http://instagram.com/renansantosmbl Twitter http://x.com/renansantosmbl Tiktok http://tiktok.com/@renansantosmbl Whatsapp https://whatsapp.com/channel/0029Val4r3qHrDZXLe3VFm1e"
-        },
-        {
-          "id": "X-lQGgtpmp8",
-          "title": "Kimi Antonelli é fascista!",
-          "url": "https://www.youtube.com/watch?v=X-lQGgtpmp8",
-          "published": "2026-12-15T14:15:23Z",
           "description": "Entre no Valete+ http://valete.org.br Entre nos grupos de zap! http://zap.renansantosmbl.com/ Siga no Instagram http://instagram.com/renansantosmbl Twitter http://x.com/renansantosmbl Tiktok http://tiktok.com/@renansantosmbl Whatsapp https://whatsapp.com/channel/0029Val4r3qHrDZXLe3VFm1e"
         }
       ]
@@ -250,6 +250,13 @@
       "method": "api",
       "videos": [
         {
+          "id": "PEf5kqRD6gY",
+          "title": "SESTARO E HOC TRETARAM AO VIVO",
+          "url": "https://www.youtube.com/watch?v=PEf5kqRD6gY",
+          "published": "2026-12-27T15:27:20Z",
+          "description": "📚 Quero Entender de Política - com o Arthur do Val 94 aulas que explicam a política do jeito mais simples: desde as ideias que criaram o Estado à história do Brasil. Tem aula nova toda semana. 👉 Comece agora: https://mamaefalei.com.br Seja membro deste canal e ganhe benefícios: https://www.youtube.com/channel/UCkSjy-IOEq-eMtarZl2uH1Q/join Inscreva-se no canal: https://www.youtube.com/mamaefalei?sub_confirmation=1 Me siga em: https://arthurdoval.com.br/"
+        },
+        {
           "id": "CZcH7xHFGxY",
           "title": "A NOTA DE R$50,00 VAI SER PROIBIDA",
           "url": "https://www.youtube.com/watch?v=CZcH7xHFGxY",
@@ -311,13 +318,6 @@
           "url": "https://www.youtube.com/watch?v=fNqF7T2f_hA",
           "published": "2026-12-20T00:20:05Z",
           "description": "Seja membro deste canal e ganhe benefícios: https://www.youtube.com/channel/UCkSjy-IOEq-eMtarZl2uH1Q/join Inscreva-se no canal: https://www.youtube.com/mamaefalei?sub_confirmation=1 Me siga em: https://arthurdoval.com.br/"
-        },
-        {
-          "id": "0ytRmxTmOzo",
-          "title": "Brasil vs Chile: Quem leva a melhor?",
-          "url": "https://www.youtube.com/watch?v=0ytRmxTmOzo",
-          "published": "2026-12-19T18:25:32Z",
-          "description": "📚 Quero Entender de Política - com o Arthur do Val 94 aulas que explicam a política do jeito mais simples: desde as ideias que criaram o Estado à história do Brasil. Tem aula nova toda semana. 👉 Comece agora: https://mamaefalei.com.br Encontrei o Edgar no Chile, e 21 anos de amizade renderam muita história. Fomos de carro a Rancagua e Graneros, andamos por Santiago de madrugada e vimos os Andes do Templo Bahá’í. Capítulos 00:00 Abertura 00:44 Chegada ao Chile e reencontro com o Edgar 10:07 Histórias de 21 anos de amizade 22:43 O Chile explicado pelo Edgar 41:22 Passeio a pé por Vitacura 46:5"
         }
       ]
     },
