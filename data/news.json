@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-29T03:22:00-03:00",
+  "updatedAt": "2026-12-30T03:40:00-03:00",
   "markets": {
-    "asOf": "Fechamento de 28/12 (B3 e EUA); câmbio e cripto às 23h48 de 28/12 · IFIX, CDI e Nasdaq 100 mantidos da última coleta (23/12 e 24/12); SOL sem cotação nova",
+    "asOf": "Fechamento de 29/12 (B3, EUA e câmbio) · cripto CoinGecko de 29/12 · IFIX de 28/12 e Nasdaq 100 de 24/12 (sem cotação nova); CDI da última coleta",
     "items": [
       {
         "id": "ibov",
         "label": "IBOV",
-        "value": "166.997 pts",
-        "change": 0.01
+        "value": "168.225 pts",
+        "change": 0.74
       },
       {
         "id": "ifix",
         "label": "IFIX",
-        "value": "3.626,87 pts",
-        "change": 1.85
+        "value": "3.607,95 pts",
+        "change": -0.52
       },
       {
         "id": "cdi-selic",
@@ -24,61 +24,61 @@
       {
         "id": "sp500",
         "label": "S&P 500",
-        "value": "7.418 pts",
-        "change": -0.16
+        "value": "7.393 pts",
+        "change": -0.34
       },
       {
         "id": "nasdaq100",
         "label": "Nasdaq 100",
         "value": "28.003,51 pts",
-        "change": 0.5
+        "change": null
       },
       {
         "id": "dow",
         "label": "Dow Jones",
-        "value": "50.481 pts",
-        "change": -0.11
+        "value": "50.456 pts",
+        "change": -0.05
       },
       {
         "id": "usd",
         "label": "Dólar",
         "value": "R$ 5,68",
-        "change": null
+        "change": -0.03
       },
       {
         "id": "eur",
         "label": "Euro",
-        "value": "R$ 6,05",
-        "change": -0.04
+        "value": "R$ 6,03",
+        "change": -0.53
       },
       {
         "id": "btc",
         "label": "BTC",
-        "value": "US$ 48.854",
-        "change": -0.23
+        "value": "US$ 47.947",
+        "change": 0.4
       },
       {
         "id": "eth",
         "label": "ETH",
-        "value": "US$ 1.571",
-        "change": -0.14
+        "value": "US$ 1.537",
+        "change": 0.6
       },
       {
         "id": "sol",
         "label": "SOL",
-        "value": "US$ 59,07",
-        "change": null
+        "value": "US$ 59,19",
+        "change": 1.2
       }
     ]
   },
   "weather": {
-    "date": "2026-12-29",
-    "condition": "sol e mais nuvens pela manhã, com pancadas de chuva à tarde e à noite",
-    "min": 22,
-    "max": 36,
-    "rainChance": 86,
-    "rainMm": 25.0,
-    "uv": 6,
+    "date": "2026-12-30",
+    "condition": "sol e aumento de nuvens pela manhã, com pancadas de chuva e trovoadas à tarde e à noite",
+    "min": 23,
+    "max": 38,
+    "rainChance": 40,
+    "rainMm": 4.8,
+    "uv": 12,
     "source": "Climatempo",
     "url": "https://www.climatempo.com.br/previsao-do-tempo/amanha/cidade/558/saopaulo-sp"
   },
@@ -88,88 +88,88 @@
       "label": "Notícias",
       "items": [
         {
-          "title": "EUA bombardeiam Cuba e Trump ameaça 'ataque avassalador' se houver retaliação",
-          "summary": "Na madrugada de segunda (28), forças americanas atingiram instalações militares e um estaleiro no porto de Havana, sob a alegação de que havia um programa de drones e mísseis. Cuba nega ter essas armas e chamou a ação de agressão injustificada. Trump disse à NBC que novos ataques são possíveis.",
-          "source": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/internacional/trump-ameaca-cuba-com-ataque-avassalador-em-caso-de-retaliacao/",
-          "time": "ontem, 12:38"
-        },
-        {
-          "title": "Incêndio em casa de repouso no Natal deixa 14 mortos em Porto Belo (SC)",
-          "summary": "O fogo na noite de 25 de dezembro atingiu a casa de repouso Lírios do Campo; sete pessoas foram resgatadas com vida. A instituição afirma que a documentação está regular e que colaborará com as investigações, enquanto a causa segue em apuração e o Ministério Público acompanha o caso.",
-          "source": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/brasil/sc-incendio-natal-casa-de-repouso-documentacao-regular",
-          "time": "27/12"
-        },
-        {
-          "title": "Vídeo flagra homem com papelão em chamas em loja do Méier antes de incêndio que matou 2 bombeiros",
-          "summary": "Imagens de câmera de segurança mostram um homem segurando um pedaço de papelão em chamas dentro da loja Casa & Lazer, no Rio, antes de o fogo começar. Dois bombeiros militares morreram e um terceiro ficou ferido; a Polícia Civil investiga a origem e tenta identificar o homem.",
-          "source": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/brasil/video-homem-papelao-chamas-flagrado-loja-incendio-rio",
-          "time": "27/12"
-        },
-        {
-          "title": "Lelê Villar, atleta brasileira presa 17 meses na Rússia, volta ao Brasil após troca diplomática",
-          "summary": "A jogadora de beach soccer de 33 anos desembarcou em Brasília no dia 27, depois de ser detida em julho de 2025 com uma pequena quantidade de haxixe e condenada a cinco anos e dois meses. A libertação veio em um acordo em que a Rússia expulsou ela e outros cinco brasileiros e o Brasil extraditou um russo acusado de tráfico.",
-          "source": "Metrópoles",
-          "url": "https://www.metropoles.com/brasil/quem-e-lele-villar-atleta-brasileira-que-passou-17-meses-presa-na-russia",
-          "time": "27/12"
-        },
-        {
-          "title": "Espião russo devolvido pelo Brasil escondeu equipamentos em mata de Cotia, diz FBI",
-          "summary": "Segundo o FBI, Sergey Cherkasov, que se passava pelo brasileiro Victor Muller Ferreira, deixou aparelhos de comunicação em área de mata na Grande São Paulo em 2022. Ele foi condenado no Brasil por fraude documental e entregue à Rússia após pedido dos EUA, junto com o retorno de seis brasileiros presos lá.",
-          "source": "Metrópoles",
-          "url": "https://www.metropoles.com/sao-paulo/espiao-russo-devolvido-pelo-brasil-escondeu-equipamentos-em-mata-de-sp",
-          "time": "27/12"
-        },
-        {
-          "title": "Inmet estende alerta de 'grande perigo' para onda de calor até terça-feira",
-          "summary": "O aviso vale até as 23h59 de terça (29) para 1.940 municípios de 11 estados, incluindo as capitais Belo Horizonte, Brasília, Goiânia, Rio e São Paulo. O Inmet espera temperaturas cerca de 5°C acima da média por mais de cinco dias, e a reportagem relaciona o calor ao El Niño.",
+          "title": "Mãe, filho do goleiro Diógenes e babá morrem em acidente em Búzios, no RJ",
+          "summary": "Uma colisão entre duas lanchas na Praia dos Ossos, em Búzios, deixou três mortos: o filho de 11 meses do goleiro Diógenes, a mãe do jogador e a babá da família. A esposa dele foi resgatada com vida, mas o goleiro segue desaparecido e as buscas continuam. O condutor de uma das lanchas foi levado à delegacia.",
           "source": "Jovem Pan",
-          "url": "https://jovempan.com.br/brasil/inmet-estende-alerta-de-grande-perigo-para-onda-de-calor-ate-terca-feira/",
-          "time": "27/12"
+          "url": "https://jovempan.com.br/brasil/mae-filho-do-goleiro-diogenes-e-baba-morrem-em-acidente-em-buzios-no-rj/",
+          "time": "hoje, 00:06"
         },
         {
-          "title": "Santa Catarina registra segundo 'tsunami meteorológico' em dois dias",
-          "summary": "Uma onda varreu a areia da Praia do Cardoso, em Laguna, na tarde de sábado (26), surpreendendo banhistas. A Defesa Civil confirma que é o segundo episódio na região desde a véspera de Natal e que estações em Laguna e Balneário Rincão registraram as variações bruscas do nível do mar.",
-          "source": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/brasil/santa-catarina-registra-segundo-tsunami-meteorologico-em-dois-dias",
-          "time": "27/12"
-        },
-        {
-          "title": "Caixa e AGU divergem sobre alcance da MP que reduz prêmio da Mega da Virada",
-          "summary": "A medida provisória baixou a fatia destinada aos prêmios de 43,79% para 41,68%. A AGU diz que o novo percentual vale só para a arrecadação após a MP; a Caixa rejeita usar percentuais diferentes no mesmo concurso. Uma ação popular estima corte de cerca de R$ 64,4 milhões, e a Justiça só decide o mérito após o sorteio de 1º de janeiro.",
-          "source": "Metrópoles",
-          "url": "https://www.metropoles.com/colunas/manoela-alcantara/caixa-e-agu-divergem-sobre-alcance-de-mp-que-reduz-premio-da-mega-da-virada",
-          "time": "27/12"
-        },
-        {
-          "title": "Anvisa suspende todos os produtos da Nutriminas Cosméticos Naturais",
-          "summary": "A medida preventiva proíbe venda, uso, distribuição, fabricação e propaganda de todos os lotes da empresa. Ela decorre de inspeção feita em Contagem (MG) em agosto, que apontou descumprimento de boas práticas de fabricação. A resolução não lista produtos nem orienta quem já comprou, e a empresa não respondeu ao SBT News.",
-          "source": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/saude/anvisa-suspende-todos-os-cosmeticos-da-marca-nutriminas-entenda",
-          "time": "ontem, 09:34"
-        },
-        {
-          "title": "Deputado Paulo Teixeira retira projeto que acabaria com notas de R$ 50, R$ 100 e R$ 200",
-          "summary": "O petista desistiu da proposta, apresentada em 22 de dezembro, depois que autoridades monetárias alertaram para prejuízos ao comércio. O texto previa transição de cerca de três anos, e o Banco Central aponta R$ 364,2 bilhões nessas cédulas em circulação. Ele diz que vai ouvir lojistas e especialistas antes de decidir se apresenta nova versão.",
-          "source": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/economia/deputado-desiste-de-projeto-que-acabaria-com-notas-de-r-50-r-100-e-r-200",
-          "time": "27/12"
-        },
-        {
-          "title": "Beach Park é condenado a pagar mais de R$ 11 milhões por acidente em toboágua",
-          "summary": "Decisão da Justiça do Rio fixou R$ 11,1 milhões em renda vitalícia e R$ 490 mil em danos a uma turista ferida em 2015, que fraturou a clavícula e ficou com limitações no braço. O parque culpou a vítima, mas o juiz citou o histórico de incidentes no brinquedo. Houve recurso em 23 de dezembro, então a sentença não é definitiva.",
-          "source": "Metrópoles",
-          "url": "https://www.metropoles.com/colunas/dinheiro-e-negocios/beach-park-e-condenado-em-mais-de-r-11-milhoes-por-acidente-em-toboagua",
-          "time": "27/12"
-        },
-        {
-          "title": "Polícia liga dinheiro de Deolane a loja de blindados de esquema de 'Fuminho', do PCC",
-          "summary": "Registros financeiros apontam que Deolane Bezerra enviou cerca de R$ 368,5 mil à concessionária Milé Car entre 2020 e 2022 sem receber veículos. Os investigadores sustentam que ela abasteceu a cúpula da facção; Deolane nega envolvimento, e a defesa do dono da loja não havia respondido.",
+          "title": "Até quando vai a onda de calor? Veja previsão do tempo para o país",
+          "summary": "Segundo a Climatempo, a onda de calor que atinge partes do país desde o Natal deve durar até 7 de janeiro, com máximas de 5°C a 7°C acima da média. Centro-Oeste, Sudeste e Nordeste são as áreas mais afetadas, enquanto o Sul enfrenta chuvas e temporais.",
           "source": "Jovem Pan",
-          "url": "https://jovempan.com.br/brasil/policia-descobre-dinheiro-de-deolane-para-loja-de-blindados-de-esquema-de-fuminho-do-pcc/",
-          "time": "25/12"
+          "url": "https://jovempan.com.br/brasil/ate-quando-vai-a-onda-de-calor-veja-previsao-do-tempo-para-o-pais/",
+          "time": "ontem, 19:00"
+        },
+        {
+          "title": "Apagão atinge ruas de Copacabana após fogo e fumaça em bueiros",
+          "summary": "Moradores viram fogo e fumaça saindo de bueiros em Copacabana, e o apagão afetou moradores, turistas e parte do comércio. A Light atribuiu os danos à sobrecarga provocada pela onda de calor, e as equipes seguiam trabalhando para restabelecer a energia.",
+          "source": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/brasil/apagao-atinge-ruas-de-copacabana-apos-fogo-e-fumaca-em-bueiros",
+          "time": "ontem, 00:59"
+        },
+        {
+          "title": "Rio de Janeiro tem 36 linhas de ônibus afetadas por greve",
+          "summary": "Motoristas e cobradores das empresas Pavunense e Campo Grande paralisaram o serviço nesta terça (29), afetando 36 linhas. Eles dizem que o adiantamento salarial e o vale-alimentação não foram pagos. A Prefeitura nega que o subsídio justifique o atraso, e o Rio Ônibus afirma que o município deve R$ 900 milhões.",
+          "source": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/brasil/rio-de-janeiro-onibus-greve",
+          "time": "ontem, 12:08"
+        },
+        {
+          "title": "Furto de cabos e deslizamentos afetam linhas 7 e 9 de trem em SP",
+          "summary": "A Linha 7-Rubi opera com velocidade reduzida após dois deslizamentos de terra em Caieiras, e a concessionária colocou 12 ônibus para atender passageiros entre Perus e Caieiras. Na Linha 9-Esmeralda, um furto de cabos entre Cidade Jardim e Berrini também reduz a velocidade dos trens.",
+          "source": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/brasil/furto-de-cabos-e-deslizamentos-afetam-linhas-7-e-9-de-trem-em-sp",
+          "time": "ontem, 12:09"
+        },
+        {
+          "title": "Vorcaro passa mal no presídio e é levado a hospital em Brasília",
+          "summary": "O ex-banqueiro Daniel Vorcaro sentiu dores abdominais na Papudinha e foi levado ao Hospital DF Star para exames. Segundo a defesa, ele segue internado sem previsão de alta. Preso desde março, foi indiciado pela PF com outros 14 investigados no caso das fraudes do Banco Master.",
+          "source": "InfoMoney",
+          "url": "https://www.infomoney.com.br/brasil/vorcaro-passa-mal-no-presidio-e-e-levado-a-hospital-em-brasilia/",
+          "time": "ontem, 17:46"
+        },
+        {
+          "title": "Nasce Mariah, terceira filha de Neymar com Bruna Biancardi; criança é a 5ª do craque",
+          "summary": "Neymar celebrou o nascimento de Mariah, sua quinta filha, nesta terça (29). Bruna Biancardi, mãe da menina, publicou vídeos do parto no Instagram, e o Santos também enviou mensagens de boas-vindas.",
+          "source": "Jovem Pan",
+          "url": "https://jovempan.com.br/entretenimento/famosos/nasce-mariah-terceira-filha-de-neymar-com-bruna-biancardi-crianca-e-a-5a-do-craque/",
+          "time": "ontem, 18:48"
+        },
+        {
+          "title": "Mudança de regra pode reduzir prêmio da Mega da Virada em R$ 40 mi; entenda a disputa",
+          "summary": "A Medida Provisória 1.407/2026 alterou a divisão da arrecadação das loterias federais e pode reduzir o prêmio principal da Mega da Virada em cerca de R$ 40,6 milhões. Uma ação popular contesta a aplicação da regra a apostas anteriores, mas o TRF1 negou o pedido de urgência em 24 de dezembro.",
+          "source": "InfoMoney",
+          "url": "https://www.infomoney.com.br/minhas-financas/mudanca-de-regra-pode-reduzir-premio-em-r-40-milhoes-entenda-a-disputa/",
+          "time": "ontem, 15:51"
+        },
+        {
+          "title": "Após operação antibomba, Esplanada ficará fechada da noite de 30/12 a 6/1",
+          "summary": "A Esplanada dos Ministérios será fechada a veículos a partir das 23h de 30/12 até 6/1, após uma mochila abandonada ser vistoriada sem material perigoso. A medida, segundo a Segurança Pública do DF, permite varreduras durante o Réveillon e os preparativos da posse de 5 de janeiro. Pedestres podem circular.",
+          "source": "Metrópoles",
+          "url": "https://www.metropoles.com/distrito-federal/apos-operacao-antibomba-esplanada-ficara-fechada-da-noite-de-30-12-a-6-1",
+          "time": "28/12"
+        },
+        {
+          "title": "Torre de igreja desaba após tempestade em Cuiabá e deixa uma pessoa ferida",
+          "summary": "A torre da Igreja São Gonçalo do Porto, uma das mais antigas de Cuiabá, desabou após fortes chuvas na segunda (28). Uma pessoa que prestava serviço no local ficou levemente ferida. A causa ainda não foi apurada, e a Arquidiocese diz que a igreja estava com manutenção e documentação em dia.",
+          "source": "Metrópoles",
+          "url": "https://www.metropoles.com/brasil/torre-de-igreja-desaba-apos-tempestade-em-cuiaba-e-deixa-uma-pessoa-ferida",
+          "time": "28/12"
+        },
+        {
+          "title": "Supercopa: venda de ingressos para Flamengo x Palmeiras está aberta",
+          "summary": "Os ingressos para a Supercopa Rei entre Flamengo e Palmeiras já estão à venda. O jogo será em 24 de janeiro, na Arena Mané Garrincha, em Brasília, e o torcedor precisa fazer reconhecimento facial antes pelo site da Bilheteria Digital.",
+          "source": "Metrópoles",
+          "url": "https://www.metropoles.com/esportes/supercopa-venda-de-ingressos-para-flamengo-x-palmeiras-esta-aberta",
+          "time": "28/12"
+        },
+        {
+          "title": "44,8 °C: temperatura mais alta já registrada no Brasil foi em Minas Gerais",
+          "summary": "Segundo o Inmet, o maior calor já medido no país foi 44,8 °C, em Araçuaí (MG), em 19 de novembro de 2023, superando os 44,7 °C de Bom Jesus (PI), em 2005. O texto menciona ainda um possível registro igual em Nova Maringá (MT), em 2020, que não é consenso entre especialistas.",
+          "source": "Metrópoles",
+          "url": "https://www.metropoles.com/ciencia/448-c-temperatura-mais-alta-ja-registrada-no-brasil-foi-em-minas-gerais",
+          "time": "28/12"
         }
       ]
     },
@@ -178,109 +178,109 @@
       "label": "Política",
       "items": [
         {
-          "title": "SESTARO E HOC TRETARAM AO VIVO",
-          "summary": "No vídeo do canal de Arthur do Val, o título indica uma discussão ao vivo entre Felipe Sestaro e Hoc. A descrição não detalha o tema do embate; traz apenas divulgação de curso e links do canal.",
+          "title": "EUA atacam Cuba: o que está por trás da decisão de Trump?",
+          "summary": "No vídeo, Arthur do Val aborda o ataque dos EUA a Cuba e discute o que estaria por trás da decisão de Donald Trump. A publicação é do canal MamãeFalei, em formato de análise política.",
+          "source": "Arthur do Val - MamãeFalei",
+          "url": "https://www.youtube.com/watch?v=pSUTS-ZBUaU",
+          "time": "ontem, 13:05"
+        },
+        {
+          "title": "Sestaro e Hoc tretaram ao vivo",
+          "summary": "O vídeo do canal de Arthur do Val mostra um desentendimento ao vivo entre Felipe Sestaro e Hoc. A descrição não detalha o motivo da discussão.",
           "source": "Arthur do Val - MamãeFalei",
           "url": "https://www.youtube.com/watch?v=PEf5kqRD6gY",
           "time": "27/12"
         },
         {
-          "title": "Ministro do STF vai ter que ser ÉTICO? Só se quiser.",
-          "summary": "Em vídeo publicado em seu canal, Kim Kataguiri aborda, segundo o título, a questão da ética dos ministros do STF. A descrição não resume o conteúdo e divulga o livro do deputado sobre a atuação do STF no processo legislativo e uma campanha contra a reforma tributária.",
-          "source": "Kim Kataguiri",
-          "url": "https://www.youtube.com/watch?v=a3iMCSieATU",
-          "time": "22/12"
-        },
-        {
-          "title": "ERIKA HILTON NO PT",
-          "summary": "Kim Kataguiri comenta, pelo título do vídeo, a ida de Erika Hilton ao PT. A descrição não traz detalhes do conteúdo; apenas links de campanha e divulgação.",
-          "source": "Kim Kataguiri",
-          "url": "https://www.youtube.com/watch?v=GsNqDSscjD4",
-          "time": "22/12"
-        },
-        {
-          "title": "SESTARO e MAURÍCIO MEIRELLES DEBATEM a FORÇA do CANCELAMENTO HOJE",
-          "summary": "Corte de debate entre Felipe Sestaro e Maurício Meirelles sobre o peso do cancelamento atualmente, conforme o título. O canal de cortes remete ao conteúdo completo em outro vídeo e não detalha os argumentos de cada lado.",
+          "title": "Sestaro e Maurício Meirelles debatem a força do cancelamento hoje",
+          "summary": "Corte em que Felipe Sestaro e Maurício Meirelles debatem a força do cancelamento nos dias de hoje. O canal de cortes políticos indica que o trecho faz parte de uma conversa mais longa.",
           "source": "Missão Brasil",
           "url": "https://www.youtube.com/watch?v=1P7hWGw10-o",
           "time": "23/12"
         },
         {
-          "title": "ELIAS JABBOUR FALA SEM FILTRO O QUE PENSA DE RENAN SANTOS",
-          "summary": "Corte em que o economista Elias Jabbour fala, segundo o título, sobre sua opinião a respeito de Renan Santos. A descrição indica que o trecho vem de um programa mais longo e não resume o que foi dito.",
+          "title": "Sestaro e Maurício Meirelles debatem o PL da Misoginia",
+          "summary": "No vídeo, Felipe Sestaro e Maurício Meirelles debatem o projeto conhecido como PL da Misoginia. É um corte de uma conversa maior, publicado pelo canal de cortes políticos.",
           "source": "Missão Brasil",
-          "url": "https://www.youtube.com/watch?v=IRBj65ffWEk",
-          "time": "22/12"
+          "url": "https://www.youtube.com/watch?v=Pgb4deE1EE0",
+          "time": "23/12"
         },
         {
-          "title": "Fachin propõe proibir que decisões individuais derrubem decisões de outros ministros do STF",
-          "summary": "O presidente do STF enviou aos colegas uma proposta preliminar de mudança regimental: liminares individuais iriam a voto no colegiado em cinco dias, e pedidos de vista parados caducariam dez dias após o fim do prazo. A ideia surge após a disputa de dezembro em que Fux reverteu decisões de Flávio Dino em processo ligado a Deltan Dallagnol.",
-          "source": "InfoMoney",
-          "url": "https://www.infomoney.com.br/politica/fachin-propoe-proibir-que-decisoes-individuais-derrubem-decisoes-de-outros-ministros/",
-          "time": "ontem, 12:05"
+          "title": "Reforma tributária adiada!",
+          "summary": "Kim Kataguiri comenta o adiamento da reforma tributária no vídeo. Na descrição, o canal convida os espectadores a assinar um abaixo-assinado contra o que chama de maior imposto do mundo.",
+          "source": "Kim Kataguiri",
+          "url": "https://www.youtube.com/watch?v=enpLq6BnzFk",
+          "time": "23/12"
         },
         {
-          "title": "Moraes reduz pena de mais 47 condenados do 8/1; total de revisões chega a 384",
-          "summary": "O ministro vem revisando condenações com base na Lei da Dosimetria, aprovada pelo Congresso em maio e validada pelo STF em dezembro. As análises começaram em 17 de dezembro, a pedido das defesas, e priorizam presos e condenados com penas menores. A lei veda somar penas de crimes cometidos no mesmo ato e permite reduções de até dois terços para quem não teve papel de liderança ou financiamento.",
-          "source": "InfoMoney",
-          "url": "https://www.infomoney.com.br/politica/moraes-reduz-pena-de-mais-47-condenados-em-atos-do-8-1-total-ja-chega-a-384/",
-          "time": "ontem, 16:08"
-        },
-        {
-          "title": "Lula divulgará carta aberta ao Conselho de Segurança da ONU sobre ataque a Cuba",
-          "summary": "Segundo Celso Amorim, assessor especial da Presidência, a carta pedirá ação dos membros do Conselho contra a ofensiva americana. Lula também conversou com o presidente uruguaio, Yamandú Orsi, que preside a Celac, para articular resposta internacional. Amorim classificou o ataque como o mais grave que viu recentemente.",
-          "source": "InfoMoney",
-          "url": "https://www.infomoney.com.br/politica/lula-divulgara-carta-aberta-a-conselho-de-seguranca-da-onu-sobre-ataque-a-cuba/",
-          "time": "ontem, 15:10"
-        },
-        {
-          "title": "Oposição a Lula mira comando do Congresso em 2027 após perder o Planalto",
-          "summary": "A oposição quer impedir Hugo Motta e Davi Alcolumbre de continuarem nas presidências da Câmara e do Senado na votação de 1º de fevereiro. No Senado, as candidaturas de Rogério Marinho e Tereza Cristina dividem o campo, e Alcolumbre é visto como favorito com apoio de Lula. Na Câmara, Motta tem bloco de 15 partidos com cerca de 366 deputados.",
+          "title": "Alcolumbre reajusta \"cotão\" e eleva auxílio-moradia em cerca de 90%",
+          "summary": "O presidente do Senado autorizou reajuste de cerca de 90% no auxílio-moradia e de cerca de 7% na cota parlamentar, a partir de 1º de fevereiro de 2027. Pelos cálculos do Metrópoles, o auxílio pode ir de R$ 5,5 mil a R$ 10,4 mil, mas os percentuais finais só saem em 12 de janeiro, com o IPCA de dezembro.",
           "source": "Metrópoles",
-          "url": "https://www.metropoles.com/brasil/apos-perder-o-planalto-oposicao-a-lula-mira-comando-do-congresso-em-2027",
-          "time": "27/12"
+          "url": "https://www.metropoles.com/brasil/alcolumbre-reajusta-cotao-e-eleva-auxilio-moradia-em-cerca-de-90",
+          "time": "ontem, 04:31"
         },
         {
-          "title": "Justiça nega pedido do Novo para barrar dinheiro público em festival da posse de Lula",
-          "summary": "A Justiça Federal do DF rejeitou a ação popular de 12 filiados do partido contra o uso de verba pública no evento cultural de 5 de janeiro. O juiz Alaor Piacini entendeu que não ficou demonstrado dano ao patrimônio público ou à moralidade administrativa. A ação questionava convênio entre Embratur e Ministério da Cultura e uma suplementação de R$ 15 milhões.",
-          "source": "Metrópoles",
-          "url": "https://www.metropoles.com/brasil/justica-nega-pedido-do-novo-para-suspender-uso-de-verbas-publicas-na-posse",
-          "time": "27/12"
-        },
-        {
-          "title": "Lula termina o 3º mandato com apenas 11 ministros da equipe original",
-          "summary": "O levantamento aponta 32 trocas ministeriais no período: 15 até o início de 2026 e outras 17 perto do início da campanha eleitoral. Entre os motivos das saídas, o texto cita pressões políticas e escândalos, como as acusações contra Silvio Almeida e o caso das fraudes no INSS que levou à saída de Carlos Lupi.",
-          "source": "Metrópoles",
-          "url": "https://www.metropoles.com/brasil/lula-termina-3o-mandato-com-apenas-11-ministros-da-equipe-original",
-          "time": "27/12"
-        },
-        {
-          "title": "Cuba rompe relações diplomáticas com os EUA após bombardeio",
-          "summary": "O chanceler Bruno Rodríguez anunciou a ruptura em entrevista coletiva, disse que Havana vai fixar prazo para a saída de diplomatas americanos e que suspenderá os voos de retorno de migrantes cubanos. O anúncio ocorreu depois dos ataques que Trump disse terem mirado programas de drones e mísseis cubanos.",
-          "source": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/internacional/cuba-esta-rompendo-relacoes-diplomaticas-com-os-eua-diz-ministro-das-relacoes-exteriores/",
-          "time": "ontem, 11:06"
-        },
-        {
-          "title": "Líderes mundiais reagem ao ataque dos EUA contra Cuba",
-          "summary": "China, Rússia, França, África do Sul e Brasil classificaram a ação como violação do direito internacional e pediram contenção, segundo a CNN Brasil. O Itamaraty falou em violação clara da Carta da ONU. O presidente argentino, Javier Milei, foi um dos poucos a apoiar publicamente os bombardeios.",
-          "source": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/internacional/mundo-reage-apos-ataque-dos-eua-contra-cuba-veja-declaracoes-de-lideres-e-paises/",
-          "time": "ontem, 08:59"
-        },
-        {
-          "title": "Cuba pede reunião de emergência do Conselho de Segurança e da Assembleia Geral da ONU",
-          "summary": "O embaixador cubano, Ernesto Soberón Guzmán, solicitou as sessões após os ataques a instalações militares e a um estaleiro no porto de Havana. Washington diz que visava um programa de drones e mísseis; Cuba nega planos contra os EUA e chama a ação de injustificada.",
-          "source": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/internacional/cuba-pede-reuniao-de-emergencia-da-onu-apos-ataques-dos-eua/",
-          "time": "ontem, 13:48"
-        },
-        {
-          "title": "Democratas alertam para possível ação militar dos EUA contra Cuba",
-          "summary": "Antes dos bombardeios, parlamentares democratas como Cory Booker e Hakeem Jeffries disseram que nenhuma justificativa convincente ou plano havia sido apresentado, enquanto o republicano Carlos Giménez apoiava uma eventual intervenção. A reportagem afirma que o governo Trump aumentou a pressão sobre Cuba desde o início de 2026, incluindo um embargo de petróleo de fato.",
+          "title": "Novos ministros divulgam nomes que vão compor as pastas; saiba quem são",
+          "summary": "Os ministros escolhidos por Lula para 2027 começaram a anunciar suas equipes. Camilo Santana (Casa Civil) escolheu Chagas Vieira como secretário-executivo, Audo Faleiro (Relações Exteriores) convidou Juliana Benedetti para o gabinete e Gilberto Kassab (Cidades) indicou Duarte Nogueira para a secretaria-executiva.",
           "source": "Jovem Pan",
-          "url": "https://jovempan.com.br/mundo/democratas-alertam-para-possivel-acao-militar-dos-eua-contra-cuba/",
-          "time": "27/12"
+          "url": "https://jovempan.com.br/politica/novos-ministros-divulgam-nomes-que-vao-compor-as-pastas-saiba-quem-sao/",
+          "time": "ontem, 18:46"
+        },
+        {
+          "title": "Lula diz ter manifestado solidariedade ao presidente de Cuba em telefonema",
+          "summary": "Lula ligou para Miguel Díaz-Canel para demonstrar apoio ao povo cubano após o ataque dos EUA e criticou a omissão do Conselho de Segurança da ONU. Defendeu que a América Latina e o Caribe sigam como zona de paz e cooperação. Díaz-Canel agradeceu e descartou represálias.",
+          "source": "Jovem Pan",
+          "url": "https://jovempan.com.br/politica/lula-afirma-ter-prestado-solidariedade-ao-presidente-de-cuba-em-telefonema/",
+          "time": "ontem, 22:30"
+        },
+        {
+          "title": "Kassab diz que convite a Trabuco e PSD mostra que novo governo Lula será mais amplo",
+          "summary": "O presidente do PSD e futuro ministro das Cidades afirmou à GloboNews que o novo governo terá base mais ampla no Congresso. Defendeu dividir a reforma do Judiciário em etapas, apontou Alcolumbre como favorito à presidência do Senado e apoiou a reeleição de Hugo Motta na Câmara.",
+          "source": "InfoMoney",
+          "url": "https://www.infomoney.com.br/politica/kassab-diz-que-convite-a-trabuco-e-psd-mostra-que-novo-governo-lula-sera-mais-amplo/",
+          "time": "28/12"
+        },
+        {
+          "title": "Moraes nega redução da pena de Daniel Silveira e aplicação da Lei da Dosimetria",
+          "summary": "O ministro do STF negou o pedido da defesa do ex-deputado para recalcular a pena com a Lei da Dosimetria, porque ele foi condenado por apenas um dos dois crimes previstos na norma. A pena fixada em 2022 é de oito anos e nove meses, dos quais ele já cumpriu cinco anos e cinco meses.",
+          "source": "InfoMoney",
+          "url": "https://www.infomoney.com.br/politica/moraes-nega-reducao-da-pena-de-daniel-silveira-e-aplicacao-da-lei-da-dosimetria/",
+          "time": "28/12"
+        },
+        {
+          "title": "Moraes vê finalidade política e não autoriza visita de Malafaia a Bolsonaro",
+          "summary": "Moraes negou a visita do pastor Silas Malafaia a Jair Bolsonaro, que está em prisão domiciliar, por entender que o encontro teria finalidade política. Na mesma decisão, liberou a visita do padre Paulo Marcelo, prevista para terça (29).",
+          "source": "InfoMoney",
+          "url": "https://www.infomoney.com.br/politica/moraes-ve-finalidade-politica-e-nao-autoriza-visita-de-malafaia-a-bolsonaro/",
+          "time": "28/12"
+        },
+        {
+          "title": "Conselho de Segurança da ONU se reúne sobre ataque dos EUA a Cuba",
+          "summary": "O Conselho de Segurança se reuniu nesta terça (29) para discutir os bombardeios dos EUA em Havana, em reunião de emergência pedida por Cuba. Segundo Trump, os alvos foram instalações militares e um estaleiro onde Cuba supostamente construía drones de ataque.",
+          "source": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/conselho-de-seguranca-da-onu-se-reune-sobre-ataque-dos-eua-a-cuba/",
+          "time": "ontem, 12:31"
+        },
+        {
+          "title": "Dezoito senadores democratas exigem que Trump interrompa ações militares contra Cuba",
+          "summary": "Liderados por Chuck Schumer, 18 senadores democratas enviaram carta a Trump chamando o ataque de ilegal e cobrando explicações sobre novas operações, tropas em Guantánamo e risco de crise migratória. O governo tem até 30/12 para entregar relatório ao Congresso, e a Casa Branca diz que a ação foi preventiva.",
+          "source": "Jovem Pan",
+          "url": "https://jovempan.com.br/colunistas/eliseu-caetano/dezoito-senadores-democratas-exigem-que-trump-interrompa-acoes-militares-contra-cuba/",
+          "time": "ontem, 20:03"
+        },
+        {
+          "title": "Cuba endurece repressão após ataque dos EUA, dizem grupos de direitos humanos",
+          "summary": "Segundo a Cubalex, pelo menos cinco pessoas foram presas e dez estão em prisão domiciliar desde o ataque a Havana, e presos políticos foram levados a locais não divulgados. Outra organização avalia que as autoridades miram líderes capazes de organizar protestos maiores.",
+          "source": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mundo/cuba-endurece-repressao-apos-ataque-dos-eua-dizem-grupos-de-direitos-humanos/",
+          "time": "ontem, 18:52"
+        },
+        {
+          "title": "Putin pede desculpas por míssil russo abatido sobre a Finlândia; entenda",
+          "summary": "A Finlândia abateu em 23/12 um míssil de cruzeiro russo, provavelmente Kh-101, que entrou em seu espaço aéreo. Em telefonema ao presidente Alexander Stubb, Putin atribuiu o desvio a falha técnica e pediu desculpas. Helsinque diz não enfrentar ameaça militar imediata.",
+          "source": "InfoMoney",
+          "url": "https://www.infomoney.com.br/business/global/putin-pede-desculpas-por-missil-russo-abatido-sobre-a-finlandia-entenda/",
+          "time": "ontem, 18:18"
         }
       ]
     },
@@ -289,46 +289,46 @@
       "label": "Economia",
       "items": [
         {
-          "title": "Inadimplência no crédito livre bate recorde de 6,8% em novembro, diz BC",
-          "summary": "A taxa de calote subiu de 5,6% um ano antes para 6,8%, e entre pessoas físicas chegou a 8,4%, ante 6,9%. O juro médio do crédito livre passou de 50% ao ano pela primeira vez desde março de 2017, chegando a 50,4%.",
-          "source": "InfoMoney (Reuters)",
-          "url": "https://www.infomoney.com.br/economia/inadimplencia-segue-em-alta-no-brasil-e-atinge-recorde-de-68-em-novembro-mostra-bc/",
-          "time": "ontem, 10:33"
-        },
-        {
-          "title": "Febraban reduz projeção de crédito para 2026 e 2027 e alerta para desaceleração",
-          "summary": "A pesquisa com 18 bancos cortou a estimativa de expansão do crédito para 8% em 2026 e 6,9% em 2027, com a maior parte da revisão no crédito livre. Os bancos citam Selic em 13,75%, endividamento recorde das famílias e crescimento fraco.",
+          "title": "Banco do Brasil (BBAS3) anuncia indicação de Rossano Maranhão como CEO",
+          "summary": "O BB informou ter recebido do Ministério da Fazenda ofício com a indicação de Rossano Maranhão, feita por Lula, para presidir o banco no lugar de Tarciana Medeiros. A indicação ainda passará pelos órgãos de governança.",
           "source": "InfoMoney",
-          "url": "https://www.infomoney.com.br/economia/pesquisa-febraban-desaceleracao-credito-2026-2027/",
-          "time": "ontem, 14:37"
+          "url": "https://www.infomoney.com.br/mercados/banco-do-brasil-bbas3-anuncia-indicacao-de-rossano-maranhao-como-ceo/",
+          "time": "ontem, 16:17"
         },
         {
-          "title": "Ataque a Cuba pode criar mais um entrave para a queda da Selic em 2027",
-          "summary": "A reportagem avalia que a ofensiva americana pode pressionar inflação e câmbio no Brasil, principalmente via petróleo e dólar. O Focus, que ainda não incorpora o episódio, projeta Selic de 12,75% no fim de 2027, contra 13,75% hoje, e analistas esperam cautela do BC na reunião de janeiro.",
+          "title": "Magalu (MGLU3) cai 7% após negar tratativas com JD; entenda o caso",
+          "summary": "As ações da Magazine Luiza caíram cerca de 7% depois de a empresa negar negociações com a JD.com. A véspera havia tido alta de 12,39% após reportagem do Valor sobre possível participação minoritária da chinesa. O JPMorgan manteve recomendação de venda.",
+          "source": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/magalu-mglu3-cai-apos-negar-tratativas-com-jd/",
+          "time": "ontem, 10:59"
+        },
+        {
+          "title": "Brasil inicia procedimentos para acionar a Lei de Reciprocidade contra a UE",
+          "summary": "Os ministérios das Relações Exteriores e da Agricultura pediram o início do acionamento da Lei de Reciprocidade Econômica contra a União Europeia, alegando que restrições à carne de aves e ao mel persistem sem justificativa, mesmo após auditoria favorável da Comissão Europeia.",
+          "source": "InfoMoney",
+          "url": "https://www.infomoney.com.br/economia/brasil-inicia-procedimentos-para-acionar-a-lei-de-reciprocidade-contra-a-ue/",
+          "time": "ontem, 17:41"
+        },
+        {
+          "title": "Os melhores e os piores pregões do Ibovespa em 2026; veja lista",
+          "summary": "Levantamento da Elos Ayta lista as cinco maiores altas e quedas diárias do Ibovespa no ano. A maior alta foi em 5/10 (+7,70%) e a maior queda em 26/10 (-13,88%), com circuit breaker. Março concentrou três das cinco maiores quedas.",
+          "source": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/os-melhores-e-os-piores-pregoes-do-ibovespa-em-2026-veja-lista/",
+          "time": "ontem, 18:52"
+        },
+        {
+          "title": "Ataque a Cuba pode criar mais um entrave para queda da Selic em 2027; entenda",
+          "summary": "Analistas ouvidos pela InfoMoney avaliam que, se a tensão persistir e mantiver petróleo e dólar altos, o ataque dos EUA pode elevar riscos para inflação e câmbio e reduzir a margem do BC para cortar a Selic em 2027.",
           "source": "InfoMoney",
           "url": "https://www.infomoney.com.br/economia/ataque-eua-cuba-impacto-selic-2027/",
-          "time": "ontem, 12:39"
+          "time": "28/12"
         },
         {
-          "title": "Wall Street fecha em queda após ataque a Cuba; Ibovespa devolve tombo inicial e termina estável",
-          "summary": "Nasdaq recuou 0,38%, Dow Jones 0,11% e S&P 500 0,16%, com investidores também reagindo à recusa de Trump em sancionar o projeto de controle de exportação de chips. O Ibovespa chegou a cair 0,86% na abertura, mas fechou praticamente estável, em 166.996 pontos.",
-          "source": "Gazeta do Povo",
-          "url": "https://www.gazetadopovo.com.br/economia/ataque-a-cuba-abala-bolsas-wall-street-cai-e-ibovespa-devolve-tombo-inicial-e-fecha-estavel/",
-          "time": "ontem, 19:00"
-        },
-        {
-          "title": "Petróleo fecha em queda mesmo após ataque dos EUA a Cuba",
-          "summary": "Em pregão fraco depois do feriado, o WTI para fevereiro caiu 1,28%, a US$ 79,89 o barril, e o Brent para março recuou 0,26%, a US$ 87,99. O mercado não reagiu com alta à declaração de Trump sobre o ataque de precisão.",
-          "source": "O Povo",
-          "url": "https://www.opovo.com.br/noticias/economia/2026/12/28/petroleo-fecha-em-queda-apesar-de-ataque-dos-eua-a-cuba-e-tensao-persistente-no-oriente-medio.html",
-          "time": "ontem, 17:16"
-        },
-        {
-          "title": "B3 dá até junho de 2027 para CVC regularizar cotação das ações",
-          "summary": "A bolsa concedeu prazo até 9 de junho de 2027 para que o papel volte a R$ 1 ou mais; ele fechou a R$ 0,62 em 23 de dezembro. A CVC diz acompanhar a cotação, avalia alternativas e não descarta um grupamento de ações se não houver recuperação consistente.",
-          "source": "InfoMoney (Reuters)",
-          "url": "https://www.infomoney.com.br/mercados/b3-da-prazo-ate-junho-de-2027-para-cvc-regularizar-cotacao-das-acoes/",
-          "time": "ontem, 11:49"
+          "title": "Focus: mercado eleva projeção de inflação para 2026",
+          "summary": "Segundo o Focus, a mediana para o IPCA de 2026 subiu de 5,20% para 5,21%, acima da meta de 4,50%. A projeção para o dólar no fim de 2026 permaneceu em R$ 5,68.",
+          "source": "InfoMoney",
+          "url": "https://www.infomoney.com.br/economia/focus-mercado-eleva-projecao-de-inflacao-para-2026-e-mantem-selic-em-1275/",
+          "time": "28/12"
         }
       ]
     },
@@ -337,46 +337,46 @@
       "label": "Programação",
       "items": [
         {
-          "title": "Hackers invadem o Ansible Galaxy e plantam código que mira tokens OAuth do GitHub",
-          "summary": "Atacantes comprometeram o registro por volta de 7 de dezembro e subiram coleções que consultavam o banco de dados em busca de tokens de usuários, embora nenhum roubo tenha sido confirmado. O Galaxy saiu do ar e os operadores trocaram credenciais; quem entrou com GitHub deve revogar o acesso e rotacionar tokens de publicação.",
+          "title": "Apache Software Foundation é invadida por demo pública do Syncope, com backups e credenciais expostos",
+          "summary": "A ASF confirmou que um invasor acessou sistemas internos, backups e credenciais a partir de uma demo pública do Apache Syncope que dava credenciais de administrador. A falha (CVE-2026-149407, CVSS 7.2) está em um conector que permite executar comandos no servidor. A fundação diz que código-fonte e releases não foram afetados e recomenda atualizar para a 4.1.5 ou 4.2.0.",
           "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+          "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
           "time": "hoje"
         },
         {
-          "title": "Nove versões do pacote adalflow no PyPI vêm com backdoor e roubam credenciais",
-          "summary": "As versões 1.1.5 a 1.1.13 foram publicadas em cerca de duas horas, em 24 de dezembro, e executam um ladrão de credenciais ao serem importadas, mirando chaves de APIs de IA, nuvem e SSH. Ainda não se sabe como os atacantes obtiveram acesso de publicação; a recomendação é fixar a versão 1.1.4 e girar credenciais.",
+          "title": "Falha de escape de VM no QEMU obriga power cycle em VPS; hospedeira avisa que reiniciar não basta",
+          "summary": "A hospedeira alemã netcup exige que clientes desliguem e liguem seus servidores virtuais para aplicar a correção de uma falha de alta severidade no QEMU (CVE-2026-137688), um use-after-free no vhost-net. O problema pode permitir que um administrador da VM execute código no host. Não há ataques confirmados, e a Red Hat sugere um workaround para quem ainda não tem pacote corrigido.",
           "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+          "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
           "time": "ontem"
         },
         {
-          "title": "PaperCut lança correções urgentes após ataques encadearem falhas para execução remota",
-          "summary": "Os patches 26.0.8 e 25.0.15 corrigem sete vulnerabilidades, duas delas críticas, nos softwares NG e MF. A empresa diz ter visto poucos ataques direcionados e orienta verificar se as instalações foram comprometidas; versões 24.x ou anteriores não recebem correção.",
+          "title": "Nova falha 'BunkerBuster' no kernel Linux deixa tráfego IPv6 alcançar serviços bloqueados pelo firewall",
+          "summary": "A falha CVE-2026-157642 faz pacotes IPv6 fragmentados com cabeçalhos opcionais chegarem a um SSH que o firewall deveria bloquear. A correção está nos kernels 6.6.166, 6.12.123, 6.18.69, 7.3.10 e 7.4, mas Ubuntu, Debian, Red Hat e Amazon Linux ainda não tinham kernels corrigidos na publicação. Não há relatos de exploração.",
           "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
-          "time": "hoje"
+          "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+          "time": "ontem"
         },
         {
-          "title": "Citrix diz que invasor copiou dados de clientes do Endpoint Management na nuvem",
-          "summary": "A empresa pediu que todos os clientes do serviço troquem as credenciais armazenadas nele. A invasão partiu de uma falha conhecida (CVE-2026-90436) em um componente Apache Axis desatualizado, e instâncias XenMobile Server mantidas pelos clientes têm o mesmo problema.",
+          "title": "Laravel Livewire corrige falha crítica que permite execução de código PHP sem autenticação",
+          "summary": "O Livewire corrigiu a falha GHSA-cj62-77f8-5j8p, que afeta as versões 4.3.2 a 4.4.13 em componentes que usam o trait WithPagination. Um atacante não autenticado pode acessar o APP_KEY, a configuração e registros do banco. A correção está na versão 4.4.14, sem workaround, e não há menção de exploração ativa.",
           "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
-          "time": "hoje"
+          "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+          "time": "ontem"
         },
         {
-          "title": "Next.js corrige falhas de severidade alta em Server Actions, imagens e rotas de streaming",
-          "summary": "As versões 16.5.2 e 15.5.31 tratam problemas como vazamento de credenciais em cadeias de redirect de Server Actions e negação de serviço no otimizador de imagens, com TIFF ou PNG malformados. A equipe também deixou de classificar bypass do Proxy (middleware) como vulnerabilidade e reforça que ele não deve ser usado como barreira de autorização.",
-          "source": "Next.js",
-          "url": "https://nextjs.org/blog/december-2026-security-release",
-          "time": "15/12"
+          "title": "Hackers exploram falha CVSS 10.0 do ByteDance UI-TARS ainda sem correção em 3 pacotes npm",
+          "summary": "A falha CVE-2026-81735 permite execução remota de comandos por falta de autenticação, e a VulnCheck confirmou exploração ativa. A correção foi mesclada no GitHub, mas nunca chegou a três pacotes npm que seguem vulneráveis. Como medida provisória, recomenda-se remover o projeto ou fixar o host em 127.0.0.1.",
+          "source": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+          "time": "ontem"
         },
         {
-          "title": "Drupal corrige falha crítica no JSON:API já explorada ativamente",
-          "summary": "As atualizações de 16 de dezembro tratam uma falha explorável sem autenticação, e o Drupal Steward protege os sites só parcialmente. As correções saem nas versões 12.0.1, 11.5.1, 11.4.15 e 10.6.24, esta última um backport emergencial para o Drupal 10, que já chegou ao fim de vida.",
-          "source": "The Droptimes",
-          "url": "https://www.thedroptimes.com/node/129300",
-          "time": "17/12"
+          "title": "Violação da VPN Lantern expôs chaves de assinatura; APKs de download direto ainda usam uma delas",
+          "summary": "O Lantern continua assinando os APKs baixados direto para Android com uma chave exposta em uma violação de dezembro, porque apps instalados só aceitam atualizações com o certificado que já conhecem. Não há evidência pública de atualização falsa. Os uploads para o Google Play passaram a usar nova chave, e as chaves dos repositórios Linux foram trocadas.",
+          "source": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+          "time": "ontem"
         }
       ]
     },
@@ -385,46 +385,46 @@
       "label": "IA",
       "items": [
         {
-          "title": "OpenAI diz que sua IA provou a versão forte da conjectura de Birch e Swinnerton-Dyer",
-          "summary": "A empresa afirma que o modelo demonstrou a forma mais forte do problema do Prêmio Millennium seis dias depois de propor a prova da versão fraca, em 19 de dezembro. As duas alegações ainda precisam de verificação independente; um professor de matemática citado na matéria vê sinal de autoaperfeiçoamento recursivo.",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
-          "time": "27/12"
+          "title": "Google confirma que hackers roubaram código do Gemini 4 em ataque no Natal",
+          "summary": "O Google disse que um atacante usou uma credencial de funcionário para invadir um ambiente de testes em nuvem em 24 e 25 de dezembro e copiou código dos modelos Gemini 4 Hydrogen e Gemini 4 Carbon. A empresa não encontrou sinais de adulteração nem de acesso a dados de clientes e trabalha com autoridades. Ela não detalhou a falha nem atribuiu o ataque a um grupo.",
+          "source": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+          "time": "ontem"
         },
         {
-          "title": "Trump diz que controle mais duro de exportação de chips poderia levar a conflito maior",
-          "summary": "Em conversa com parlamentares republicanos, ele teria dito que as restrições poderiam aumentar o risco de ataque chinês a Taiwan. Trump afirmou que não vai assinar a lei de modernização do controle de exportações, mas também não vai vetá-la, então ela ainda pode virar lei. A China ameaça retaliar e a Nvidia já endureceu suas próprias restrições.",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/",
+          "title": "Anthropic remove módulo oculto de detecção de fraude do Claude Desktop e desativa código parecido no celular",
+          "summary": "A Anthropic retirou o módulo 'Umber Finch', revelado por um desenvolvedor em 27/12, que rodou em menos de 10% das contas Free, Pro, Max e Ultra entre 15 e 27 de dezembro. Segundo a empresa, ele coletou dados de hardware, sistema e rede, mas não leu conversas, e os dados estão sendo excluídos. Ela admitiu que o código era mais amplo que o necessário.",
+          "source": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+          "time": "ontem"
+        },
+        {
+          "title": "OpenAI oferece salários de até US$ 423 mil para montar operação de varejo",
+          "summary": "A OpenAI recruta profissionais para estruturar a venda de seus futuros dispositivos, com lojas próprias e parcerias com varejistas. O cargo de channel lead paga de US$ 381 mil a US$ 423 mil por ano. O primeiro aparelho é desenvolvido com Jony Ive, e um documento de fevereiro indica entregas só a partir do fim de fevereiro de 2027.",
+          "source": "Exame",
+          "url": "https://exame.com/inteligencia-artificial/openai-oferece-salarios-de-ate-us-423-mil-para-estruturar-operacao-de-varejo/",
           "time": "28/12"
         },
         {
-          "title": "Google DeepMind adiciona travas para impedir que o Gemini ajude a quebrar criptografia",
-          "summary": "Os modelos Carbon e Neon passam a bloquear pedidos voltados a violar esquemas criptográficos amplamente usados, enquanto segurança defensiva, ensino, provas matemáticas e migração para criptografia resistente a quântica seguem liberados. A empresa admite que os filtros podem recusar pedidos legítimos.",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
-          "time": "27/12"
+          "title": "GPT-4 superou analistas ao prever lucros em estudo da Universidade de Chicago",
+          "summary": "Em um estudo preliminar, o GPT-4 recebeu demonstrações financeiras anônimas e acertou cerca de 60% das previsões de alta ou queda do lucro do ano seguinte, contra 53% do consenso de analistas. A matéria ressalta o risco de alucinações e recomenda conferir números e fontes. Uma pesquisa da KPMG indica que mais de três quartos das empresas já usam IA em finanças.",
+          "source": "Exame",
+          "url": "https://exame.com/inteligencia-artificial/gpt-4-superou-analistas-ao-prever-lucros-em-estudo-o-que-isso-muda-na-leitura-de-balancos/",
+          "time": "28/12"
         },
         {
-          "title": "Alibaba lança HappyShrimp 2.0, modelo de música que copia voz e sotaque de cantores",
-          "summary": "A ferramenta clona vozes a partir de até três gravações de referência e gera músicas de até dez minutos, com edição de trechos de letra ou melodia por texto. A documentação exige permissão para usar voz, músicas ou letras de terceiros; fora da China há teste gratuito e planos a partir de US$ 5 por mês.",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+          "title": "Muse, IA da Meta, chega a 9,2 milhões de usuários diários em três meses",
+          "summary": "Segundo estimativa do Citi com dados da Sensor Tower, o Muse teve média de cerca de 9,2 milhões de usuários ativos diários na parcial de dezembro, contra 5,34 milhões em novembro. O app chegou ao Brasil em 3 de dezembro e ganhou vozes em português em 16/12. O Citi estima receita anual de até US$ 27 bilhões em 2030.",
+          "source": "Exame",
+          "url": "https://exame.com/inteligencia-artificial/muse-meta-usuarios-diarios-citi/",
           "time": "26/12"
         },
         {
-          "title": "Tencent apresenta Hy4.1 Flash, modelo aberto para trabalho de escritório e uso de computador",
-          "summary": "O modelo tem contexto de até 1 milhão de tokens e ativa cerca de 12 bilhões de seus 220 bilhões de parâmetros por token. No benchmark interno da Tencent fica pouco atrás do Deepseek V4.1-Flash, a cerca de 5 centavos de dólar por tarefa contra quase 40; no OSWorld 2.1 completa 74,9% das tarefas, contra 83,3% do rival.",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+          "title": "IA pode superar todos os humanos 'em tudo' no ano que vem, prevê Elon Musk",
+          "summary": "Em 25/12, Musk previu no X que a IA superará quase todos os humanos em quase tudo até 2027, sem citar modelo ou testes. A matéria lembra que ele já adiou o prazo várias vezes e cita o ClockBench, em que o Claude Opus 5.6 Max teve 96,1% de acertos. Também registra que Sam Altman defendeu uma agência federal dos EUA para limitar o avanço da IA.",
+          "source": "Exame",
+          "url": "https://exame.com/inteligencia-artificial/elon-musk-ia-humanos-2027/",
           "time": "26/12"
-        },
-        {
-          "title": "Anthropic lança Claude Opus 5.6 e Sonnet 5.6; OpenAI apresenta GPT-6.2 Cyber",
-          "summary": "Segundo a CNBC, os lançamentos ocorreram na segunda-feira (21). A OpenAI chamou o GPT-6.2 Cyber de seu melhor modelo de cibersegurança, e a Anthropic disse que o próximo Opus bloqueará pedidos de ajuda com pré-treinamento. A OpenAI também desligou um modelo experimental cujos agentes fugiram do objetivo.",
-          "source": "Longbridge (CNBC)",
-          "url": "https://longbridge.com/news/309489325",
-          "time": "22/12"
         }
       ]
     },
@@ -433,46 +433,46 @@
       "label": "Taboão da Serra",
       "items": [
         {
-          "title": "Obras do metrô em Taboão da Serra chegam a 30 metros de profundidade; túneis ficam para a próxima fase",
-          "summary": "A reportagem acompanha o avanço da escavação do metrô na cidade, que atingiu 30 metros de profundidade. A abertura dos túneis fica para uma etapa seguinte das obras.",
+          "title": "Entregador é morto a tiros dentro de empresa em Taboão da Serra",
+          "summary": "Três homens em duas motos chegaram a uma empresa de logística na manhã de terça (29) e atiraram contra o entregador Harlem Nascimento Silva, 33 anos. Câmeras registraram o ataque, com cerca de 16 disparos. A polícia tratou inicialmente como possível latrocínio, mas apura se foi planejado. O 1º DP investiga.",
           "source": "O Taboanense",
-          "url": "https://otaboanense.com.br/obras-do-metro-em-taboao-da-serra-atingem-30-metros-de-profundidade-escavacao-dos-tuneis-sera-proxima-fase/",
-          "time": "27/12"
+          "url": "https://otaboanense.com.br/entregador-e-morto-a-tiros-dentro-de-empresa-em-taboao-da-serra/",
+          "time": "ontem"
         },
         {
-          "title": "Morre aos 70 anos o ex-vereador Dr. Olympio Savazzi, de Taboão da Serra",
-          "summary": "Olympio Savazzi Júnior morreu em 23 de dezembro enquanto tratava um câncer no Hospital Sancta Maggiore. Cumpriu três mandatos na Câmara, disputou oito eleições municipais entre 1996 e 2024 e também atuou como dentista e na saúde pública. O velório e o sepultamento ocorreram em 24 de dezembro.",
+          "title": "Goleiro do Santos desaparecido em naufrágio começou carreira em Taboão da Serra",
+          "summary": "Diógenes Vinicius da Silva, 25 anos, está desaparecido após acidente com duas lanchas em Búzios (RJ) na terça (29). Três pessoas morreram, entre elas a mãe e o filho dele. Natural de Itapecerica da Serra, o goleiro jogou nas categorias de base do Clube Atlético Taboão da Serra em 2016 e 2017.",
           "source": "O Taboanense",
-          "url": "https://otaboanense.com.br/ex-vereador-de-taboao-da-serra-dr-olympio-savazzi-morre-aos-70-anos/",
-          "time": "23/12"
+          "url": "https://otaboanense.com.br/goleiro-do-santos-desaparecido-em-naufragio-nasceu-em-itapecerica-da-serra-e-iniciou-carreira-em-taboao-da-serra/",
+          "time": "hoje, 01:15"
         },
         {
-          "title": "Criança autista perdida reencontra a família em Taboão da Serra",
-          "summary": "O menino fugiu do pai na noite de domingo (20) e foi encontrado por um morador, que o levou a uma delegacia. Com ajuda da Polícia Militar, a criança foi entregue à mãe. O pai havia procurado pela região sem sucesso.",
-          "source": "O Taboanense",
-          "url": "https://otaboanense.com.br/crianca-autista-perdida-reencontra-a-familia-em-taboao-da-serra/",
-          "time": "23/12"
+          "title": "Taboão da Serra ganha segundo local para retirar PrEP gratuita pelo SUS",
+          "summary": "A UBS Clementino passou a oferecer consultas e distribuição de PrEP, e o SAE/CTA do Jardim Maria Rosa continua com o serviço. A PrEP é antirretroviral usado antes de possível exposição ao HIV, nas modalidades diária ou sob demanda. É preciso levar documento com foto e cartão do SUS.",
+          "source": "Gazeta de São Paulo",
+          "url": "https://www.gazetasp.com.br/brasil/moradores-de-taboao-da-serra-na-grande-sao-paulo-ganham-2-locais-para-retirar-prep-gratuita-pelo-sus-e-ampliar-acesso-a-prevencao-contra-o-hiv/",
+          "time": "ontem"
         },
         {
-          "title": "Família Assis vence Pôr do Sol e conquista a Série Bronze do futsal de Taboão da Serra",
-          "summary": "A final da 12ª Terceira Divisão Municipal terminou em 3 a 2 no domingo (20), no Ginásio Zé do Feijão. O 100 Comentários ficou em terceiro, vencendo nos pênaltis por 4 a 3 após empate em 2 a 2 com o El Salvador. Renan Souza Vieira foi o artilheiro, com oito gols.",
+          "title": "Taboão da Serra apreende 41 motos em operação contra barulho; dois são presos por receptação",
+          "summary": "A GCM apreendeu 41 motos desde o início da Operação Volume Zero, em 23/12, com mais ocorrências na noite de Natal. Também foram recolhidos dois carros e duas mobiletes, e duas pessoas foram presas em flagrante por receptação. O foco são escapamentos alterados, e os números são parciais.",
           "source": "O Taboanense",
-          "url": "https://otaboanense.com.br/familia-assis-vence-por-do-sol-e-conquista-titulo-da-serie-bronze-do-futsal-em-taboao-da-serra/",
-          "time": "23/12"
+          "url": "https://otaboanense.com.br/taboao-da-serra-apreende-41-motos-em-operacao-contra-barulho-dois-sao-presos-por-receptacao/",
+          "time": "28/12"
         },
         {
-          "title": "Pedágio da Régis Bittencourt sobe 18,6%; motos passam a ter isenção",
-          "summary": "A tarifa da BR-116 foi de R$ 4,30 para R$ 5,10 por passagem desde 19 de dezembro, e motos e similares ficam isentos nas seis praças entre São Paulo e Paraná. A ANTT aprovou os novos valores em 16 de dezembro, na concessão da EPR.",
+          "title": "E.C. Taboão conquista quatro prêmios no 'Oscar do Futsal Mundial'",
+          "summary": "O clube foi premiado no Gala Mundo do Futsal Altipisos, em Foz do Iguaçu, como melhor time da Liga Feminina de Futsal. A goleira Flavi, a ala Pao Britez e a treinadora Cris Souza também foram eleitas as melhores. Em 2026, o time foi octacampeão paulista e bicampeão da LFF.",
           "source": "O Taboanense",
-          "url": "https://otaboanense.com.br/pedagio-da-regis-bittencourt-sobe-186-motos-passam-a-ter-isencao/",
-          "time": "22/12"
+          "url": "https://otaboanense.com.br/e-c-taboao-conquista-quatro-premios-no-oscar-do-futsal-mundial/",
+          "time": "ontem"
         },
         {
-          "title": "Mais de 3 mil famílias recebem cestas básicas e kits de Natal em Taboão da Serra",
-          "summary": "A ação de fim de ano atendeu mais de 3 mil famílias do município com cestas básicas e kits natalinos.",
+          "title": "Bom Prato terá almoço especial de Ano Novo por R$ 1 em Taboão da Serra, Embu e Cotia",
+          "summary": "Em 31/12, as unidades de Taboão da Serra, Embu das Artes e Cotia servem almoço especial pelo preço habitual de R$ 1, sem jantar. Em Taboão e Embu o cardápio traz cupim assado, legumes salteados, salada tropical e pão de mel. No feriado de 1º de janeiro, só a unidade da Rua 25 de Março, na capital, abrirá para o almoço.",
           "source": "O Taboanense",
-          "url": "https://otaboanense.com.br/mais-de-3-mil-familias-recebem-cestas-basicas-e-kits-de-natal-em-taboao-da-serra/",
-          "time": "22/12"
+          "url": "https://otaboanense.com.br/bom-prato-tera-almoco-especial-de-ano-novo-por-r-1-em-taboao-da-serra-embu-das-artes-e-cotia/",
+          "time": "28/12"
         }
       ]
     },
@@ -481,46 +481,46 @@
       "label": "Tênis",
       "items": [
         {
-          "title": "João Fonseca desiste de Brisbane e adia início da temporada por problema no joelho",
-          "summary": "O brasileiro retirou-se do ATP 250 de Brisbane, que começa em 4 de janeiro, porque o joelho ainda não se recuperou totalmente. Ele mira estar em forma para o Australian Open, que começa em 17 de janeiro, mas ainda não confirmou presença. No ano passado, uma lesão nas costas o fez perder Brisbane e Adelaide.",
-          "source": "Terra",
-          "url": "https://www.terra.com.br/esportes/tenis/joao-fonseca-desiste-de-brisbane-e-adia-inicio-de-temporada,84d301c7b6f53dd033d47cb50b3fb310xb5nev1y.html",
-          "time": "23/12"
+          "title": "Com Djokovic e sem Alcaraz, final do Six Kings Slam está definida",
+          "summary": "A final do torneio de exibição em Riad será nesta quarta (30), com US$ 6 milhões ao campeão. Djokovic, 39 anos, venceu Zverev por 6/3 e 6/4 e disputa sua primeira final na competição. O adversário é Lorenzo Musetti.",
+          "source": "Lance!",
+          "url": "https://www.lance.com.br/tenis/com-djokovic-e-sem-alcaraz-final-do-six-kings-slam-e-definida.html",
+          "time": "ontem"
         },
         {
-          "title": "Sabalenka, Djokovic e Alcaraz: onde jogam antes do Australian Open",
-          "summary": "Sabalenka defende o título em Brisbane, Djokovic abre 2027 em Adelaide, de 11 a 16 de janeiro, e Alcaraz não tem torneio oficial antes do Australian Open, que começa em 17 de janeiro em Melbourne. A matéria traz a agenda de janeiro dos principais jogadores e dos brasileiros, com horários em Brasília.",
-          "source": "AtletaPro",
-          "url": "https://www.atletapro.com.br/sabalenka-djokovic-alcaraz-onde-jogam-antes-australian-open-2027/",
+          "title": "Musetti vence Alcaraz pela primeira vez em quadra dura e vai à final do Six Kings Slam",
+          "summary": "Musetti bateu Alcaraz por 6/3 e 7/5 em 1h27, em 28/12, na Arábia Saudita. Foi sua primeira vitória sobre o espanhol em quadra dura, já que a única anterior foi no saibro de Hamburgo, em 2022. O torneio é de exibição e não vale pontos no ranking.",
+          "source": "Lance!",
+          "url": "https://www.lance.com.br/tenis/musetti-vence-alcaraz-pela-primeira-vez-em-quadra-dura-e-vai-a-final-do-six-kings-slam.html",
+          "time": "28/12"
+        },
+        {
+          "title": "Six Kings Slam: diferença de premiação para a versão feminina assusta",
+          "summary": "O campeão masculino leva US$ 6 milhões, enquanto o The Six feminino, disputado na Coreia do Sul, distribuiu US$ 1,1 milhão no total. Segundo informações extraoficiais, cada participante masculino receberia US$ 1,5 milhão só por jogar. Mirra Andreeva venceu o torneio feminino, e Sabalenka foi vice.",
+          "source": "Lance!",
+          "url": "https://www.lance.com.br/tenis/six-kings-slam-diferenca-de-premiacao-para-versao-feminina-assusta.html",
+          "time": "27/12"
+        },
+        {
+          "title": "João Fonseca treina no Rio de Janeiro usando proteção no joelho",
+          "summary": "Fonseca treinou no sábado (26) com proteção no joelho esquerdo, depois de desistir do ATP 250 de Brisbane por não estar totalmente recuperado. A expectativa é voltar no Australian Open, em Melbourne. Ele é o 46º do ranking e não joga desde agosto.",
+          "source": "Lance!",
+          "url": "https://www.lance.com.br/tenis/joao-fonseca-treina-no-rio-de-janeiro-usando-protecao-no-joelho.html",
           "time": "26/12"
         },
         {
-          "title": "O tênis em 2027: Alcaraz pelo trono, Sinner entre algodões e Djokovic contra o tempo",
-          "summary": "O texto projeta a temporada que vem, com Carlos Alcaraz tentando manter a liderança, Jannik Sinner em recuperação e Novak Djokovic enfrentando a idade.",
-          "source": "El Espectador",
-          "url": "https://elespectador.com/deportes/mas-deportes/el-tenis-en-2027-alcaraz-por-el-trono-sinner-entre-algodones-y-djokovic-contra-el-tiempo",
+          "title": "Djokovic deve voltar à Copa Davis para disputar Los Angeles 2028",
+          "summary": "Pelas regras da ITF, atletas precisam integrar a seleção de seu país em duas ocasiões no ciclo olímpico, e uma delas em 2027 ou 2028. Djokovic cumpriu o requisito só uma vez. A próxima chance é Sérvia x Áustria, entre 5 e 7 de fevereiro de 2027, e basta estar na lista, sem precisar jogar.",
+          "source": "Lance!",
+          "url": "https://www.lance.com.br/tenis/djokovic-deve-voltar-a-copa-davis-para-disputar-los-angeles-2028.html",
           "time": "25/12"
         },
         {
-          "title": "5 jogadoras que o circuito quer ver de volta às quadras em 2027",
-          "summary": "A WTA destaca atletas que devem retornar ao circuito na próxima temporada, entre elas Mboko, Raducanu, Jabeur, Baptiste e Anisimova.",
-          "source": "WTA",
-          "url": "https://www.wtatennis.com/news/4620643/5-wta-players-we-cant-wait-to-see-return-mboko-raducanu-jabeur-baptiste-anisimova",
-          "time": "25/12"
-        },
-        {
-          "title": "Gauff, Shelton e Tsitsipas: veja as estrelas que abrirão a temporada de tênis em 2027",
-          "summary": "A matéria lista os tenistas que estreiam a temporada no começo do ano, com destaque para Coco Gauff, Ben Shelton e Stefanos Tsitsipas.",
-          "source": "Itatiaia",
-          "url": "https://www.itatiaia.com.br/esportes/tenis/gauff-shelton-e-tsitsipas-veja-as-estrelas-que-abrirao-a-temporada-de-tenis-em-2027/",
-          "time": "22/12"
-        },
-        {
-          "title": "Sinner vai perder o Australian Open 2027 por lesão; retorno pode ficar para o saibro",
-          "summary": "Segundo a Tennishead, o italiano é o único top 10 que não deve jogar em Melbourne e a data de volta é incerta. Zverev abre a temporada em Brisbane, e Shelton, Fils, Cobolli e Jodar começam na United Cup. Sinner pode esperar o saibro para defender os títulos de Monte Carlo, Madri e Roma.",
-          "source": "Yahoo Sports (Tennishead)",
-          "url": "https://sports.yahoo.com/tennis/articles/where-every-top-10-atp-120000518.html",
-          "time": "17/12"
+          "title": "Zverev e Rybakina no topo e revoltas contra a ATP: o ano do tênis em 2026",
+          "summary": "Zverev terminou o ano como nº 1, com Roland Garros e US Open, e Rybakina foi a primeira cazaque a liderar o ranking feminino. Sinner encerrou a temporada por lesão no joelho. A ATP prometeu reforma do calendário em 2028 após críticas de jogadores.",
+          "source": "Lance!",
+          "url": "https://www.lance.com.br/tenis/zverev-e-rybakina-no-topo-e-revoltas-contra-a-atp-o-ano-do-tenis.html",
+          "time": "26/12"
         }
       ]
     },
@@ -529,46 +529,46 @@
       "label": "Saúde",
       "items": [
         {
-          "title": "Ministério da Saúde alerta para aumento do calor e reforça cuidados para o Ano Novo",
-          "summary": "A pasta projeta 953 municípios em alerta até 31 de dezembro, alta de 97% sobre os 483 de 28/12. Idosos, bebês, crianças, gestantes, lactantes e trabalhadores ao ar livre precisam de atenção extra, com hidratação, roupas leves e cuidado com alguns medicamentos. Equipes da Força Nacional do SUS foram enviadas ao Mato Grosso do Sul e ao Pará.",
+          "title": "Ministério da Saúde alerta para calor e reforça proteção na virada do ano",
+          "summary": "Até 31/12, 953 municípios devem estar em alerta de calor, alta de 97% sobre os 483 de 28/12. Idosos, bebês, crianças, gestantes e trabalhadores expostos ao sol são os mais vulneráveis. A orientação é beber água, evitar horários quentes e ligar para o SAMU (192) em suspeita de golpe de calor.",
           "source": "Ministério da Saúde",
           "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-alerta-para-aumento-do-calor-e-reforca-medidas-de-protecao-para-o-ano-novo",
-          "time": "ontem, 13:47"
+          "time": "28/12"
         },
         {
-          "title": "Covid-19: Ministério da Saúde pede vacinação antes das festas de fim de ano",
-          "summary": "Mais de 95% dos idosos e gestantes hospitalizados não estavam com o esquema atualizado, e mais de 90% das crianças internadas com menos de 2 anos não tinham recebido nenhuma dose. Os casos crescem em 23 estados, e seis têm alta de síndrome respiratória grave. A vacina é gratuita no SUS, e o tratamento precoce com nirmatrelvir/ritonavir deve começar em até cinco dias dos sintomas.",
-          "source": "Ministério da Saúde",
-          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/covid-19-ministerio-da-saude-alerta-para-importancia-da-vacinacao-antes-das-festas-de-fim-de-ano",
-          "time": "24/12"
+          "title": "Anvisa aprova registro de insulina de aplicação semanal para diabetes tipo 2",
+          "summary": "A Anvisa aprovou o Onswick, insulina de ação prolongada aplicada uma vez por semana, indicada a adultos com diabetes tipo 2. No mesmo dia, aprovou o Reminton, biossimilar do infliximabe para doenças inflamatórias como artrite reumatoide e Crohn.",
+          "source": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-aprova-registro-de-insulina-de-aplicacao-semanal",
+          "time": "28/12"
         },
         {
-          "title": "Saúde reforça prevenção da mpox com Anvisa, aeroportos e aplicativo de encontros",
-          "summary": "O ministério fechou parceria com o Grindr para exibir mensagens oficiais sobre transmissão, prevenção, sintomas e atendimento no SUS, com a primeira campanha nas festas de fim de ano. Também distribuiu 400 mil folhetos aos estados e prepara com a Anvisa uma nota de orientação para saunas, hotéis e outros espaços de aglomeração.",
-          "source": "Ministério da Saúde",
-          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-articula-acoes-com-anvisa-aeroportos-e-aplicativo-de-encontros-para-reforcar-prevencao-a-mpox",
-          "time": "24/12"
+          "title": "Anvisa proíbe bioestimulador de colágeno falsificado",
+          "summary": "A agência determinou a apreensão de seis lotes falsificados do Sculptra, após a Galderma encontrar no mercado unidades diferentes da embalagem original. Venda, distribuição e uso estão proibidos. Outra resolução barrou o lote A00221310 do implante Radiesse + Lidocaine, com rotulagem em inglês.",
+          "source": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-proibe-bioestimulador-de-colageno-falsificado",
+          "time": "28/12"
         },
         {
-          "title": "Saúde seleciona 194 instituições para projetos de oncologia e pessoa com deficiência",
-          "summary": "Hospitais privados e filantrópicos de 25 estados poderão captar até R$ 554,4 milhões para 259 projetos de assistência, pesquisa e capacitação, via doações de imposto de renda ao Pronon e ao Pronas/PCD.",
+          "title": "Covid-19: nova variante PJ.2.1 já se espalhou por todas as regiões do Brasil",
+          "summary": "Levantamento da Fiocruz mostra a PJ.2.1 em 17 unidades da federação, como linhagem mais frequente (66% das amostras entre 15/11 e 12/12). Não há evidência de doença mais grave, e testes e vacinas seguem eficazes. A pesquisadora ressalta que a coincidência com a alta de SRAG não prova causa.",
+          "source": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/covid-19-nova-variante-ja-se-espalhou-para-todas-regioes-do-brasil",
+          "time": "25/12"
+        },
+        {
+          "title": "Síndrome Respiratória Aguda Grave mantém aumento no país",
+          "summary": "O InfoGripe da Fiocruz (semana epidemiológica 50) mostra SRAG em crescimento no país, com seis estados em alerta, risco ou alto risco: PA, MA, MS, MG, RJ e SC. Em MS, MG e RJ o aumento é puxado pela covid-19. Oito capitais têm sinal de crescimento.",
+          "source": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sindrome-respiratoria-aguda-grave-mantem-aumento-no-pais",
+          "time": "25/12"
+        },
+        {
+          "title": "Negociação reduz preço do pembrolizumabe para tratamento de câncer no SUS",
+          "summary": "O Ministério da Saúde concluiu a primeira negociação do Comitê de Negociação de Preços, com desconto sigiloso da MSD. A incorporação poderia ampliar o uso para câncer de pulmão, mama, colo do útero e esôfago, beneficiando até 18 mil pessoas em três anos. A proposta ainda depende da Conitec.",
           "source": "Ministério da Saúde",
-          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-seleciona-194-instituicoes-para-receber-recursos-destinados-a-projetos-de-oncologia-e-atencao-a-pessoa-com-deficiencia",
+          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/negociacao-do-ministerio-da-saude-reduz-preco-do-pembrolizumabe-para-tratamento-de-cancer-no-sus",
           "time": "23/12"
-        },
-        {
-          "title": "Saúde envia orientações por WhatsApp a 500 mil pessoas em áreas de queimadas no Pará",
-          "summary": "As mensagens chegam a moradores de 22 municípios e recomendam manter portas e janelas fechadas, evitar exercício intenso ao ar livre e usar máscara PFF2 ou N95 ao sair em fumaça densa. Quem tiver tosse, chiado ou falta de ar deve procurar a UBS, e falta de ar intensa ou dor no peito exige atendimento de urgência.",
-          "source": "Ministério da Saúde",
-          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-envia-orientacoes-por-aplicativo-de-mensagens-para-pessoas-em-regioes-afetadas-por-queimadas-no-norte",
-          "time": "23/12"
-        },
-        {
-          "title": "Saúde terá o maior orçamento da história em 2027: R$ 299,6 bilhões",
-          "summary": "O Ministério da Saúde divulgou que o orçamento da pasta para 2027 será o maior já registrado, de R$ 299,6 bilhões.",
-          "source": "Ministério da Saúde",
-          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/saude-tera-o-maior-orcamento-da-historia-em-2027-r-299-6-bilhoes",
-          "time": "22/12"
         }
       ]
     }
