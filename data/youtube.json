@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T12:49:05.012Z",
+  "updatedAt": "2027-01-01T13:19:58.034Z",
   "channels": [
     {
       "handle": "@renansantosmbl",
@@ -250,6 +250,13 @@
       "method": "api",
       "videos": [
         {
+          "id": "EjH2EVbkrmc",
+          "title": "2027 será pior que 2026",
+          "url": "https://www.youtube.com/watch?v=EjH2EVbkrmc",
+          "published": "2026-12-31T14:00:33Z",
+          "description": "📚 Quero Entender de Política - com o Arthur do Val 94 aulas que explicam a política do jeito mais simples: desde as ideias que criaram o Estado à história do Brasil. Tem aula nova toda semana. 👉 Comece agora: https://mamaefalei.com.br Seja membro deste canal e ganhe benefícios: https://www.youtube.com/channel/UCkSjy-IOEq-eMtarZl2uH1Q/join Inscreva-se no canal: https://www.youtube.com/mamaefalei?sub_confirmation=1 Me siga em: https://arthurdoval.com.br/ 00:00 As três notícias da virada do ano 00:43 Quero Entender de Política 01:15 O caso do policial militar do Acre 01:39 Jornal da Band e imag"
+        },
+        {
           "id": "iZlX-K18Hbg",
           "title": "Auxílio moradia dos senadores | AUMENTO DE 90%",
           "url": "https://www.youtube.com/watch?v=iZlX-K18Hbg",
@@ -311,13 +318,6 @@
           "url": "https://www.youtube.com/watch?v=LkB_pkUoj1g",
           "published": "2026-12-24T00:06:47Z",
           "description": "Seja membro deste canal e ganhe benefícios: https://www.youtube.com/channel/UCkSjy-IOEq-eMtarZl2uH1Q/join Inscreva-se no canal: https://www.youtube.com/mamaefalei?sub_confirmation=1 Me siga em: https://arthurdoval.com.br/"
-        },
-        {
-          "id": "O2gfdeNtqKU",
-          "title": "Rubão vs Monark: O clima pesou no estúdio",
-          "url": "https://www.youtube.com/watch?v=O2gfdeNtqKU",
-          "published": "2026-12-23T12:00:06Z",
-          "description": "📚 Quero Entender de Política - com o Arthur do Val 94 aulas que explicam a política do jeito mais simples: desde as ideias que criaram o Estado à história do Brasil. Tem aula nova toda semana. 👉 Comece agora: https://mamaefalei.com.br Seja membro deste canal e ganhe benefícios: https://www.youtube.com/channel/UCkSjy-IOEq-eMtarZl2uH1Q/join Inscreva-se no canal: https://www.youtube.com/mamaefalei?sub_confirmation=1 Me siga em: https://arthurdoval.com.br/"
         }
       ]
     },
@@ -329,6 +329,13 @@
       "ok": true,
       "method": "api",
       "videos": [
+        {
+          "id": "pBVCBjR19go",
+          "title": "SESTARO RESPONDE JUNITO E DEFENDE CORONEL MELLO ARAÚJO",
+          "url": "https://www.youtube.com/watch?v=pBVCBjR19go",
+          "published": "2026-12-31T17:45:06Z",
+          "description": "📌 Canal de cortes políticos: trechos diretos, reação e análise sem enrolação. Inscreva-se no nosso canal: @brazilmissao #mbl #kimkataguiri #renansantos #arthurdoval"
+        },
         {
           "id": "6-6DpO5pmDs",
           "title": "RÉGIS TADEU SURTA AO FALAR DA M0RT3 DO GOLEIRO DO SANTOS",
@@ -390,13 +397,6 @@
           "title": "SESTARO e MAURÍCIO MEIRELLES DEBATEM a FORÇA do CANCELAMENTO HOJE",
           "url": "https://www.youtube.com/watch?v=1P7hWGw10-o",
           "published": "2026-12-23T14:00:01Z",
-          "description": "📌 Canal de cortes políticos: trechos diretos, reação e análise sem enrolação. Conteúdo completo: https://www.youtube.com/watch?v=Tx6URCOD2LE Inscreva-se no nosso canal: @brazilmissao #mbl #kimkataguiri #renansantos #arthurdoval"
-        },
-        {
-          "id": "Pgb4deE1EE0",
-          "title": "SESTARO e MAURICIO MEIRELLES DEBATEM O PL DA MISOGINIA",
-          "url": "https://www.youtube.com/watch?v=Pgb4deE1EE0",
-          "published": "2026-12-23T13:00:33Z",
           "description": "📌 Canal de cortes políticos: trechos diretos, reação e análise sem enrolação. Conteúdo completo: https://www.youtube.com/watch?v=Tx6URCOD2LE Inscreva-se no nosso canal: @brazilmissao #mbl #kimkataguiri #renansantos #arthurdoval"
         }
       ]
