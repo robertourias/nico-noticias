@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2027-01-01T03:24:00-03:00",
+  "updatedAt": "2027-01-02T03:20:00-03:00",
   "markets": {
-    "asOf": "Fechamento de 30/12 (Ibovespa, dólar) e 31/12 (Wall Street) · IFIX de 29/12 · euro (PTAX) de 30/12 · cripto de 31/12 às 18h (Brasília)",
+    "asOf": "Fechamento de 30/12 (Ibovespa, IFIX, dólar) e 31/12 (Wall Street) · euro (PTAX) de 30/12 · cripto de 31/12 às 18h (Brasília)",
     "items": [
       {
         "id": "ibov",
@@ -12,8 +12,8 @@
       {
         "id": "ifix",
         "label": "IFIX",
-        "value": "3.639,01 pts",
-        "change": 0.86
+        "value": "3.625,52 pts",
+        "change": -0.37
       },
       {
         "id": "cdi-selic",
@@ -71,17 +71,7 @@
       }
     ]
   },
-  "weather": {
-    "date": "2027-01-01",
-    "condition": "sol o dia todo, com bastante nebulosidade pela manhã e chuva isolada à noite",
-    "min": 24,
-    "max": 31,
-    "rainChance": null,
-    "rainMm": null,
-    "uv": null,
-    "source": "Space Money",
-    "url": "https://www.spacemoney.com.br/noticias/previsao-do-tempo-ano-novo-sao-paulo/"
-  },
+  "weather": null,
   "categories": [
     {
       "id": "noticias",
@@ -92,21 +82,21 @@
           "summary": "Ventos e chuvas atingem o Rio Grande do Sul desde segunda-feira (28). A Defesa Civil contabiliza duas mortes, 16 feridos e cerca de 195 mil pessoas afetadas. O palco do Réveillon de Porto Alegre caiu e a festa foi remarcada para domingo (3/1).",
           "source": "CNN Brasil",
           "url": "https://www.cnnbrasil.com.br/nacional/sul/rs/chuvas-no-rs-deixam-cerca-de-meio-milhao-de-imoveis-sem-energia-2-morreram-e-festa-de-reveillon-foi-cancela-em-porto-alegre/",
-          "time": "ontem, 11:25"
+          "time": "31/12"
         },
         {
           "title": "Temporal destrói parte de Foz do Iguaçu e cancela Réveillon",
           "summary": "Um temporal na quarta (30) derrubou árvores e postes e destelhou imóveis em Foz do Iguaçu. Segundo a Copel, quase 49 mil imóveis seguiam sem energia na manhã de quinta, e a prefeitura prepara decreto de emergência.",
           "source": "CNN Brasil",
           "url": "https://www.cnnbrasil.com.br/nacional/sul/pr/temporal-provoca-destruicao-em-foz-do-iguacu-pr-deixa-milhares-de-imoveis-sem-energia-e-cancela-reveillon/",
-          "time": "ontem, 12:19"
+          "time": "31/12"
         },
         {
           "title": "Abel Ferreira é eleito o melhor técnico da América do Sul pela segunda vez",
           "summary": "O treinador do Palmeiras levou o prêmio Rei da América, do jornal uruguaio El País, com 74% dos votos de 270 jornalistas. Ele superou Arruabarrena, do Boca Juniors, e Scaloni. A primeira honraria havia sido em 2021.",
           "source": "CNN Brasil",
           "url": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/abel-ferreira-e-eleito-o-melhor-tecnico-da-america-do-sul-pela-segunda-vez-na-carreira/",
-          "time": "ontem, 10:33"
+          "time": "31/12"
         },
         {
           "title": "Marinha abre inquérito sobre acidente de lancha que matou goleiro do Santos",
@@ -127,35 +117,35 @@
           "summary": "O aviso, de grau severo, valeu da 2h22 às 4h20 desta sexta, com previsão de chuva forte isolada, raios e ventos. Os municípios vizinhos também podem ser atingidos.",
           "source": "Jovem Pan",
           "url": "https://jovempan.com.br/brasil/defesa-civil-alerta-chuvas-intensas-sao-paulo-01-01-2027/",
-          "time": "hoje, 02:32"
+          "time": "ontem"
         },
         {
           "title": "Coalizão saudita diz que houthis lançaram minas navais no Mar Vermelho",
           "summary": "O porta-voz da coalizão afirmou que 26 minas já foram removidas no sul do Mar Vermelho e chamou a ação de terrorismo marítimo. A acusação ocorre em meio a uma nova escalada entre Arábia Saudita e houthis desde julho.",
           "source": "Jovem Pan",
           "url": "https://jovempan.com.br/mundo/coalizao-liderada-pela-arabia-saudita-diz-que-houthis-lancaram-minas-navais-no-mar-vermelho/",
-          "time": "ontem, 22:45"
+          "time": "31/12"
         },
         {
           "title": "Fogos e drones marcam a chegada de 2027 pelo mundo",
           "summary": "O ano novo começou por Kiribati e passou por Austrália, Japão, Coreia do Sul e Hong Kong com queimas de fogos e shows de drones. Sydney teve 12 minutos de pirotecnia, e o Japão exibiu 2.027 drones em Funabashi.",
           "source": "InfoMoney",
           "url": "https://www.infomoney.com.br/mundo/2027-ja-comecou-veja-imagens-da-chegada-do-ano-novo-pelo-mundo/",
-          "time": "ontem, 08:20"
+          "time": "31/12"
         },
         {
           "title": "Mega da Virada de R$ 1 bilhão não será afetada por nova MP",
           "summary": "AGU e Caixa informaram que a MP 1.407, que amplia repasses ao esporte olímpico, não muda o prêmio deste ano, calculado pelas regras de 3 de novembro. O sorteio será às 11h desta sexta, em São Paulo.",
           "source": "SBT News",
           "url": "https://sbtnews.sbt.com.br/noticia/economia/premio-de-r-1-bilhao-da-mega-da-virada-nao-sera-afetado-por-nova-mp",
-          "time": "ontem, 12:14"
+          "time": "31/12"
         },
         {
           "title": "Réveillon 2027: veja onde celebrar a virada em São Paulo",
           "summary": "A matéria reúne opções na capital, da festa gratuita na Avenida Paulista, com shows e fogos, a eventos pagos em rooftops e casas de música, alguns com open bar e jantar.",
           "source": "SBT News",
           "url": "https://sbtnews.sbt.com.br/noticia/brasil/reveillon-2027-confira-onde-celebrar-a-virada-do-ano-em-sao-paulo",
-          "time": "ontem, 00:01"
+          "time": "31/12"
         }
       ]
     },
@@ -163,6 +153,20 @@
       "id": "politica",
       "label": "Política",
       "items": [
+        {
+          "title": "2027 será pior que 2026",
+          "summary": "No vídeo, Arthur do Val comenta as três notícias da virada do ano, segundo a descrição, entre elas o caso do policial militar do Acre. O título indica uma avaliação pessimista para 2027.",
+          "source": "Arthur do Val - MamãeFalei",
+          "url": "https://www.youtube.com/watch?v=EjH2EVbkrmc",
+          "time": "31/12"
+        },
+        {
+          "title": "Sestaro responde Junito e defende coronel Mello Araújo",
+          "summary": "Corte do canal Missão Brasil em que, conforme o título, Felipe Sestaro responde a Junito e defende o coronel Mello Araújo. A descrição não detalha os argumentos.",
+          "source": "Missão Brasil",
+          "url": "https://www.youtube.com/watch?v=pBVCBjR19go",
+          "time": "31/12"
+        },
         {
           "title": "Auxílio-moradia dos senadores: aumento de 90%",
           "summary": "No vídeo, Arthur do Val comenta o aumento de 90% no auxílio-moradia dos senadores, tema anunciado no título do episódio.",
@@ -178,46 +182,32 @@
           "time": "30/12"
         },
         {
-          "title": "Jones Manoel vai impedir a invasão dos EUA a Cuba! kkkkkkk",
-          "summary": "Corte em tom de ironia sobre o influenciador Jones Manoel e a possível invasão americana a Cuba, segundo o título. O material vem de uma transmissão mais longa do canal.",
-          "source": "Missão Brasil",
-          "url": "https://www.youtube.com/watch?v=XjFhKbokbtc",
-          "time": "29/12"
-        },
-        {
-          "title": "EUA atacam Cuba: o que está por trás da decisão de Trump?",
-          "summary": "No vídeo, Arthur do Val discute o que motivaria a decisão de Donald Trump de atacar Cuba, conforme o título do episódio.",
-          "source": "Arthur do Val - MamãeFalei",
-          "url": "https://www.youtube.com/watch?v=pSUTS-ZBUaU",
-          "time": "28/12"
-        },
-        {
           "title": "Lula fecha Esplanada do quarto mandato com 14 parlamentares entre os 41 ministros",
           "summary": "Dos 41 ministérios, 14 serão comandados por congressistas: 11 deputados federais e 3 senadores (Camilo Santana, Renan Filho e Rui Costa). Por partido, são 5 do PT, 3 do MDB, 2 do União Brasil, 1 do PSD e 1 do Republicanos; as vagas passam a suplentes.",
           "source": "Fato Amazônico (com CNN Brasil)",
           "url": "https://fatoamazonico.com.br/lula-indica-14-parlamentares-para-a-esplanada-veja-quem-assume-vagas-no-congresso/",
-          "time": "ontem"
+          "time": "31/12"
         },
         {
           "title": "Centrão ameaça rebelião contra o governo por divisão de recursos do Orçamento de 2027",
           "summary": "Partidos do centrão reclamam de distribuição desigual de verbas e emendas entre aliados, apesar de comandarem 11 dos 41 ministérios. A reportagem diz que eles podem travar votações e complicar a pauta prioritária do governo, com o Orçamento previsto para ser votado em breve.",
           "source": "BRA1 Notícias",
           "url": "https://www.bra1.com.br/politica/id-764561/centrao_ameaca_rebeliar_e_orcamento_de_2027_pode_cair_no_congresso",
-          "time": "ontem, 15:05"
+          "time": "31/12"
         },
         {
           "title": "Fachin defende construir reforma do Judiciário 'com o Poder Judiciário, e não contra ele'",
           "summary": "O presidente do STF quer que os estudos de 2026 virem medidas concretas em 2027, com metas e prazos, construídas junto com Congresso, Executivo e sociedade. Um grupo de 19 especialistas trabalha nas propostas, que incluem mandato fixo para ministros e mudança regimental para impedir que um ministro suspenda sozinho decisão de outro; nada foi aprovado ainda.",
           "source": "A Crítica de Campo Grande",
           "url": "https://acritica.net/politica/fachin-reforma-judiciario-2027/",
-          "time": "ontem"
+          "time": "31/12"
         },
         {
           "title": "Direita mira anistia, mudanças no STF e maioridade penal no novo Congresso",
           "summary": "Com bancadas maiores (PL tem 121 deputados e 29 senadores), a direita quer voltar à anistia aos condenados do 8 de janeiro, apesar da Lei da Dosimetria, e avançar propostas de disciplina para ministros do STF. Uma comissão especial da Câmara também aprovou relatório que reduz a maioridade penal de 18 para 16 anos, que pode ir direto ao plenário.",
           "source": "Gazeta do Povo",
           "url": "https://www.gazetadopovo.com.br/republica/anistia-mudancas-no-stf-e-maioridade-penal-os-desafios-da-direita-no-congresso/",
-          "time": "ontem, 19:52"
+          "time": "31/12"
         },
         {
           "title": "De caso Master à vaga no STF: 2026 empurra grandes decisões para 2027",
@@ -231,7 +221,7 @@
           "summary": "Segundo a análise, o Congresso aprovou Orçamento de 2027 com R$ 57,4 bilhões em emendas, 28% acima da proposta do governo, e derrubou ao menos 17 vetos presidenciais. O Diap estima 124 deputados consistentemente governistas entre 513, e a disputa pelas presidências da Câmara e do Senado em fevereiro será um teste para o governo.",
           "source": "Congresso NEWS",
           "url": "https://www.congressonews.com.br/2026/12/lula-4-e-o-teste-do-congresso-os.html",
-          "time": "ontem"
+          "time": "31/12"
         },
         {
           "title": "Lula ainda precisa anunciar ministros e avisa que partido que não votar com o governo deixará a base",
@@ -245,14 +235,14 @@
           "summary": "Após telefonema entre Putin e Trump, o assessor Yuri Ushakov disse que os enviados americanos Witkoff e Kushner trabalham por conversas em Abu Dhabi já em janeiro. Putin disse querer um acordo de paz abrangente, e não uma trégua de curto prazo; a primeira rodada, em novembro, não teve avanço. No mesmo dia, Moscou e Kiev trocaram 350 prisioneiros cada.",
           "source": "Reuters (via The Star)",
           "url": "https://www.thestar.com.my/news/world/2026/12/31/us-working-on-new-round-of-russia-ukraine-peace-talks-in-january-kremlin-says",
-          "time": "ontem"
+          "time": "31/12"
         },
         {
           "title": "Trégua de Ano Novo entre Rússia e Ucrânia entra em vigor por 48 horas",
           "summary": "O cessar-fogo começou às 21h01 GMT de quarta e vai até 21h01 GMT de sexta, sendo o último de três feriados com trégua de 48 horas. Os dois lados relataram queda de ataques de longo alcance, mas se acusam de violações, e a agência observa que é difícil verificar os números de forma independente.",
           "source": "Anadolu Agency",
           "url": "https://aa.com.tr/en/russia-ukraine-war/new-years-ceasefire-between-russia-ukraine-goes-into-effect/4176306",
-          "time": "ontem"
+          "time": "31/12"
         },
         {
           "title": "Ataque dos EUA a Cuba: Reino Unido, China e Eslováquia reagem",
@@ -286,35 +276,35 @@
           "summary": "Decreto publicado no Diário Oficial reduz o abatimento de tributos federais de R$ 0,89 para R$ 0,79 por litro. O PIS/Cofins do etanol hidratado segue zerado e a subvenção ao diesel foi renovada por mais 30 dias.",
           "source": "Jovem Pan",
           "url": "https://jovempan.com.br/politica/desoneracao-de-tributos-sobre-gasolina-e-prorrogada-ate-31-de-janeiro-com-novo-valor/",
-          "time": "ontem, 23:20"
+          "time": "31/12"
         },
         {
           "title": "Indústria de defesa do Brasil bate recorde de exportações em 2026",
           "summary": "As autorizações de vendas ao exterior somaram US$ 3,42 bilhões, acima dos US$ 3,38 bilhões de 2025, segundo o Ministério da Defesa. Embraer, CBC e Taurus lideram, e os produtos já chegam a 113 países.",
           "source": "CNN Brasil",
           "url": "https://www.cnnbrasil.com.br/economia/money/negocios/em-meio-a-corrida-global-por-armamentos-industria-de-defesa-do-brasil-bate-recorde-de-exportacoes-em-2026/",
-          "time": "ontem, 03:56"
+          "time": "31/12"
         },
         {
           "title": "Juros, IA e petróleo: as perguntas que vão mover os mercados em 2027",
           "summary": "Coluna do NYT lista os temas-chave do ano: o fim do ciclo de alta de juros de bancos centrais, a queda do Brent de mais de US$ 110 para cerca de US$ 85 e o gasto de big techs em IA, estimado em US$ 1,2 trilhão. Também cita o impacto da IA no emprego.",
           "source": "InfoMoney",
           "url": "https://www.infomoney.com.br/business/global/juros-ia-e-petroleo-as-grandes-perguntas-que-vao-mover-os-mercados-em-2027/",
-          "time": "ontem, 05:00"
+          "time": "31/12"
         },
         {
           "title": "Após ano difícil, bitcoin pode seguir em baixa em 2027, dizem analistas",
           "summary": "O bitcoin caiu cerca de 42% em 2026, pior desempenho anual desde 2022, e ronda os US$ 50 mil. Bancos como Standard Chartered e TD Cowen cortaram projeções para 2027, embora vários analistas ainda esperem recuperação.",
           "source": "InfoMoney",
           "url": "https://www.infomoney.com.br/mercados/apos-ano-dificil-bitcoin-pode-seguir-em-baixa-em-2027-dizem-analistas/",
-          "time": "ontem, 17:17"
+          "time": "31/12"
         },
         {
           "title": "BRB suspende Pix após ocorrência de segurança interna",
           "summary": "O Banco de Brasília tirou o Pix do ar na quarta (30) e não confirma ataque hacker. Segundo o banco, contas, recursos e dados dos clientes estão íntegros e não houve prejuízo financeiro. O serviço deve ser normalizado no menor prazo.",
           "source": "SBT News",
           "url": "https://sbtnews.sbt.com.br/noticia/brasil/brb-suspende-pix-apos-ocorrencia-de-seguranca-interna",
-          "time": "ontem, 02:58"
+          "time": "31/12"
         }
       ]
     },
@@ -327,35 +317,35 @@
           "summary": "A GitHub revelou um problema de segurança no plano de controle que poderia permitir comprometer certos workflows do Actions, sem exigir ação dos usuários. O Actions teve disponibilidade reduzida enquanto a correção completa era aplicada; a empresa diz que o patch já foi concluído e promete um relatório detalhado, sem prazo.",
           "source": "The Hacker News",
           "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
-          "time": "ontem"
+          "time": "31/12"
         },
         {
           "title": "ZeroTier revela invasão ligada a suspeito zero-day e pede que usuários recriem suas redes",
           "summary": "Atacantes teriam explorado um suposto zero-day na plataforma Legacy Central entre 18 e 22 de dezembro, chegando a bancos de dados internos e possivelmente a repositórios de código. Chaves de controladores hospedados podem ter sido expostas, embora não haja evidência de acesso. A empresa recomenda recriar redes, redefinir MFA e auditar dispositivos.",
           "source": "The Hacker News",
           "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
-          "time": "ontem"
+          "time": "31/12"
         },
         {
           "title": "Google ativa TLS pós-quântico em dispositivos Android 12 ou superiores",
           "summary": "O Android passa a preferir a troca de chaves híbrida X25519MLKEM768 no TLS 1.3, com o lançamento se estendendo até janeiro de 2027. Se a negociação falhar, há fallback para P-384, X25519 e P-256. O Google também planeja deixar de confiar em raízes P-256 após a transição do Chrome em 15 de março de 2027.",
           "source": "The Hacker News",
           "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
-          "time": "ontem"
+          "time": "31/12"
         },
         {
           "title": "NSA e CISA pedem ação imediata sobre três sistemas criptográficos após descobertas de IA",
           "summary": "As agências citam DSA, grupos Diffie-Hellman obsoletos (IKE 22, 23 e 24) e criptografia baseada em emparelhamentos de curvas elípticas. Segundo o comunicado, descobertas matemáticas de laboratórios de IA dos EUA trazem algum risco à criptografia de chave pública tradicional. A orientação é migrar para criptografia aprovada ou adotar controles compensatórios.",
           "source": "The Hacker News",
           "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
-          "time": "ontem"
+          "time": "31/12"
         },
         {
           "title": "CISA inclui 8 falhas exploradas em Trellix HX, VMware vCenter e PaperCut no catálogo KEV",
           "summary": "Foram adicionadas três falhas no Trellix HX Console, uma no VMware vCenter (CVE-2026-149566) e quatro no PaperCut NG/MF. Agências civis federais dos EUA devem corrigir seis delas até 2 de janeiro de 2027, e as outras duas do PaperCut até 13 de janeiro.",
           "source": "The Hacker News",
           "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
-          "time": "ontem"
+          "time": "31/12"
         },
         {
           "title": "Novo malware RPG Stealer para macOS se disfarça de atualização do Chrome",
@@ -375,21 +365,21 @@
           "summary": "A Anthropic diz ter detectado e barrado tentativas de invasão parecidas com a que roubou código de dois modelos Gemini 4 do Google em 24 e 25 de dezembro. Não há evidência de impacto material: código-fonte, dados de clientes ou funcionários e pesos de modelos não foram acessados. Dario Amodei reconheceu o caso no X e não está claro se o mesmo grupo está por trás dos dois ataques.",
           "source": "The Hacker News",
           "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
-          "time": "ontem"
+          "time": "31/12"
         },
         {
           "title": "IA está criando matemática que até especialistas acham estranha",
           "summary": "A OpenAI teria usado agentes e um método de \"geometria de tensores\" para alegar uma prova da hipótese de Riemann, três semanas depois de um pesquisador da Anthropic anunciar outra prova com o Claude. As empresas disputam o crédito, e matemáticos como James Maynard e Terence Tao dizem não entender totalmente a abordagem.",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-          "time": "ontem"
+          "time": "31/12"
         },
         {
           "title": "Cemitério da IA: lista de projetos e startups que não sobreviveram em 2026",
           "summary": "A Character.ai entrou em falência e teve a plataforma de consumo vendida por mais de US$ 32 milhões. A startup Anything encerra seu construtor de apps em 4 de janeiro de 2027, e o Google descontinuou o Opal. A OpenAI reverteu o redesenho do ChatGPT, encerrou o app Sora e planeja aposentar o ChatGPT Classic em 30 de janeiro.",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-          "time": "ontem"
+          "time": "31/12"
         },
         {
           "title": "IA deve ficar mais barata de usar e mais cara de construir em 2027",
